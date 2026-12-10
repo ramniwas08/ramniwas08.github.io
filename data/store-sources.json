@@ -1,0 +1,22 @@
+{
+  "android": {
+    "developerId": "6815983645397372420",
+    "countries": [
+      "us",
+      "in"
+    ]
+  },
+  "apple": {
+    "artistId": 1872939489,
+    "countries": [
+      "us",
+      "in"
+    ]
+  },
+  "shopify": {
+    "profile": "https://apps.shopify.com/partners/ramniwassaharan",
+    "seedApps": [
+      "https://apps.shopify.com/packly-2"
+    ]
+  }
+}

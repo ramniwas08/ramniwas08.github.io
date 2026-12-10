@@ -1,7 +1,9 @@
-name: Publish personal website
+name: Sync apps and publish website
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -9,23 +11,59 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    outputs:
+      publish: ${{ steps.publish.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - run: npm test
+      - name: Discover public Android, iOS and Shopify apps
+        id: sync
+        run: npm run sync:apps
+      - name: Save last known good catalog and artwork
+        if: steps.sync.outputs.save == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/store-catalog.json data/sync-maintenance.json public/store-assets
+          git commit -m 'Update public app catalog [skip ci]'
+          git push origin HEAD:main
+      - name: Decide whether publishing is needed
+        id: publish
+        env:
+          CATALOG_CHANGED: ${{ steps.sync.outputs.changed }}
+          TRIGGER: ${{ github.event_name }}
+        run: |
+          if [ "$CATALOG_CHANGED" = 'true' ] || [ "$TRIGGER" != 'schedule' ]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+          fi
+      - run: npm run build && npm run check:export
+        if: steps.publish.outputs.publish == 'true'
       - uses: actions/configure-pages@v5
+        if: steps.publish.outputs.publish == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.publish.outputs.publish == 'true'
         with:
           path: out
   deploy:
+    if: needs.build.outputs.publish == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
