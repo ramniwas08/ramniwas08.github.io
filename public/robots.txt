@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramniwas08.github.io/sitemap.xml
+Sitemap: https://ramniwas08.github.io/packly/sitemap.xml

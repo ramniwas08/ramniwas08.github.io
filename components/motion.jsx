@@ -1,0 +1,3 @@
+'use client';
+import {useEffect} from 'react';
+export default function Motion(){useEffect(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;let lenis,frame,ctx,disposed=false;Promise.all([import('lenis'),import('gsap')]).then(([{default:Lenis},{gsap}])=>{if(disposed)return;lenis=new Lenis({duration:.8,anchors:true});const tick=(t)=>{lenis.raf(t);frame=requestAnimationFrame(tick)};frame=requestAnimationFrame(tick);ctx=gsap.context(()=>{gsap.from('.hero h1',{y:24,opacity:0,duration:.85,ease:'power2.out'});gsap.from('.portrait-composition',{y:20,opacity:0,duration:.9,delay:.1,ease:'power2.out'});});});return()=>{disposed=true;cancelAnimationFrame(frame);lenis?.destroy();ctx?.revert();}},[]);return null}
