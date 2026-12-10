@@ -27,3 +27,9 @@ Content was checked on 10 December 2026 against Ramniwas's GitHub profile and ex
 - Email: ramniwassharan902@gmail.com
 - Instagram: https://instagram.com/ramniwas_s08
 - WhatsApp: https://wa.me/917424891134
+
+## App directory
+
+The app catalog lives in `data/apps.js`. `/apps/` and five detail pages are statically generated with official store icons, screenshots, platform-specific names and listing links. School apps are described as published on the account rather than claiming sole authorship. `app/sitemap.js` generates the sitemap from the same catalog.
+
+Public developer accounts checked: Google Play `6815983645397372420` (three Android listings) and Apple `1872939489` (three iOS listings). ScratchGo on Android and TapCardo on iOS are presented together with their current platform-specific names.

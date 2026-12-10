@@ -1,0 +1,3 @@
+import AppCatalog from '../../components/app-catalog';
+export const metadata={title:'Android & iOS Apps — WatchCoins, Loot Hub, TapCardo and More',description:'Explore apps on Ramniwas Saharan’s public developer accounts: WatchCoins, Loot Hub, ScratchGo, TapCardo, HRJ School Bani and Dream Science School.',alternates:{canonical:'/apps/'},openGraph:{url:'/apps/',title:'Ramniwas Saharan — Android & iOS apps'}};
+export default function Apps(){return <><header className="detail-header wrap"><a href="/">← Ramniwas Saharan</a><a href="/#contact">Discuss a project ↗</a></header><main><AppCatalog/></main><footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer></>}

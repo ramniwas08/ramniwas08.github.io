@@ -1,0 +1,50 @@
+export const developerAccounts = {
+  android: 'https://play.google.com/store/apps/dev?id=6815983645397372420',
+  ios: 'https://apps.apple.com/in/developer/ramniwas-ramniwas/id1872939489',
+};
+export const apps = [
+  {
+    slug: 'watchcoins', name: 'WatchCoins', category: 'Rewards & entertainment', tone: 'sage',
+    summary: 'A virtual-coin app with rewarded videos, a daily spin and offer-based activities.',
+    description: 'WatchCoins brings several everyday activities into one coin-based experience. Users can watch rewarded ads, explore offers and keep track of their activity in a coin history.',
+    features: ['Rewarded videos and virtual coins', 'Daily spin activity', 'Offerwall tasks and surveys', 'Referral bonuses', 'Coin balance and activity history'],
+    note: 'The public listing describes its coins as entertainment rewards with no cash value.',
+    stores: [{platform:'Android',title:'WatchCoins',label:'Google Play',url:'https://play.google.com/store/apps/details?id=com.watchcoins.watchcoins'}],
+    screenshots: [1,2,3],
+  },
+  {
+    slug: 'loot-hub', name: 'Loot Hub', category: 'Games & daily activities', tone: 'sand',
+    summary: 'Casual mini-games, daily tasks and in-app coins in a single mobile experience.',
+    description: 'Loot Hub combines lightweight games with tasks and daily bonuses. A dashboard helps users follow their progress, while Google sign-in provides access to their account.',
+    features: ['Casual mini-games', 'Daily tasks and bonus activities', 'In-app coins and rewards', 'Progress dashboard', 'Google account sign-in'],
+    stores: [{platform:'Android',title:'Loot Hub',label:'Google Play',url:'https://play.google.com/store/apps/details?id=com.loot_hub.loot_hub'}],
+    screenshots: [1,2,3],
+  },
+  {
+    slug: 'tapcardo', name: 'TapCardo / ScratchGo', category: 'Rewards & daily engagement', tone: 'peach',
+    summary: 'TapCardo on iOS and ScratchGo on Android: scratch-card activities, virtual coins and gift-card redemption.',
+    description: 'The iOS listing is named TapCardo: Gift & Rewards; the Android listing currently uses ScratchGo. Their official store pages describe rewarded activities and virtual coins that can be collected toward gift cards.',
+    features: ['Scratch-card activities', 'Virtual-coin balance', 'Gift-card redemption options', 'Account sign-in', 'Additional daily games and challenges listed for TapCardo on iOS'],
+    note: 'Names and features differ between platforms. Follow the official listing for the current version, availability and reward terms.',
+    stores: [{platform:'Android',title:'ScratchGo',label:'Google Play — ScratchGo',url:'https://play.google.com/store/apps/details?id=com.scratchgo.rewards'},{platform:'iOS',title:'TapCardo: Gift & Rewards',label:'App Store — TapCardo',url:'https://apps.apple.com/in/app/tapcardo-gift-rewards/id6758565065'}],
+    screenshots: [1,2,3], website:'https://tapcardo.com',
+  },
+  {
+    slug: 'hrj-school-bani', name: 'HRJ School Bani', category: 'Education & school communication', tone: 'blue',
+    summary: 'An iPhone and iPad app connecting the HRJ School Bani community with school updates and academic information.',
+    description: 'Published on my Apple developer account, HRJ School Bani brings attendance, homework and school notices into one place for the school’s students, parents and staff.',
+    features: ['Attendance information', 'Homework and learning resources', 'Fee information and payment history', 'Online exams and results', 'Notices and school updates'],
+    note: 'Access is restricted to registered students, parents and staff. School login credentials are required. Listing credits and ownership are available on the App Store.',
+    stores: [{platform:'iOS',title:'HRJ School Bani',label:'App Store',url:'https://apps.apple.com/in/app/hrj-school-bani/id6775130586'}],
+    screenshots: [1,2,3],
+  },
+  {
+    slug: 'dream-science-school', name: 'Dream Science School', category: 'Education & school management', tone: 'lavender',
+    summary: 'A school-management app with academic updates, communication and dedicated access for different school roles.',
+    description: 'Published on my Apple developer account, Dream Science School provides a mobile space for school administration and day-to-day learning activities, with separate portals for students, parents, teachers and drivers.',
+    features: ['Attendance and QR-based check-in', 'Homework and online examinations', 'Fee information', 'School notices and messaging', 'Transport, library and hostel information'],
+    note: 'School services and access depend on the institution’s setup. Listing credits and ownership are available on the App Store.',
+    stores: [{platform:'iOS',title:'Dream Science School',label:'App Store',url:'https://apps.apple.com/in/app/dream-science-school/id6777655450'}],
+    screenshots: [1,2,3],
+  },
+];
