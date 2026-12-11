@@ -32,7 +32,7 @@ export function landingSchema({path, name, description, faqs, crumb, serviceType
   };
 }
 
-export function Landing({schema, eyebrow, h1, lead, hindi, offersTitle, offers, chips, workTitle, work, extra, faqs, faqTitle, current}) {
+export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, workTitle, work, extra, faqs, faqTitle, current}) {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g, '\\u003c')}}/>
     <header className="detail-header wrap"><a href="/">← Ramniwas Saharan</a><a href="https://wa.me/917424891134">WhatsApp +91 74248 91134 ↗</a></header>
@@ -42,7 +42,6 @@ export function Landing({schema, eyebrow, h1, lead, hindi, offersTitle, offers, 
           <p className="eyebrow"><MapPin size={13}/> {eyebrow}</p>
           <h1>{h1[0]} <span className="serif">{h1[1]}</span></h1>
           <p className="detail-lead">{lead}</p>
-          <p className="detail-lead" lang="hi" style={{marginTop: 14}}>{hindi}</p>
           <div className="detail-store-actions">
             <a className="button dark" href={wa}>Chat on WhatsApp <span className="button-arrow"><Arrow/></span></a>
             <a className="text-link" href="tel:+917424891134">Call +91 74248 91134 <Arrow/></a>

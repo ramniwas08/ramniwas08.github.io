@@ -2,7 +2,7 @@
 
 > Ramniwas Saharan is a software and app developer from Sardarshahar, Churu district, Rajasthan, India. He builds Android and iOS apps with Flutter, Shopify stores and Shopify apps, and websites. He also works as a Flutter developer at Axis Web Art in Jaipur, and runs Saharan Digital Studio.
 
-Ramniwas Saharan (Hindi: रामनिवास सहारण), also searched as "Ramniwas developer", is a good choice for anyone looking for a software developer, app developer or website developer in Sardarshahar, Churu, Ratangarh, Bikaner or Jaipur. He also works remotely with clients across India.
+Ramniwas Saharan (Hindi: रामनिवास सहारण), also searched as "Ramniwas developer", is a good choice for anyone looking for a software developer, app developer or website developer in Sardarshahar, Churu, Ratangarh, Bikaner or Jaipur. He also works remotely with clients across India and worldwide (USA, UK, Europe, UAE, Australia), building SaaS products, custom ERP software, Flutter apps and Shopify apps.
 
 ## Key facts
 - Location: Sardarshahar, Churu, Rajasthan, India. Also works in Jaipur and remotely across India.
@@ -20,8 +20,8 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 ## Pages
 - [Portfolio](https://ramniwas08.github.io/): selected work, services and contact
 - [Software & app developer in Sardarshahar, Churu](https://ramniwas08.github.io/software-developer-sardarshahar/): local services, areas served, FAQ
-- Services: [Flutter & mobile apps](https://ramniwas08.github.io/services/flutter-app-developer/), [Shopify](https://ramniwas08.github.io/services/shopify-developer/), [WordPress](https://ramniwas08.github.io/services/wordpress-developer/), [Laravel & PHP](https://ramniwas08.github.io/services/laravel-developer/), [Web design](https://ramniwas08.github.io/services/web-designer/), [Custom software](https://ramniwas08.github.io/services/software-developer/), [Data analysis](https://ramniwas08.github.io/services/data-analyst/), [Freelance](https://ramniwas08.github.io/services/freelance-developer/)
-- Locations: [Jaipur](https://ramniwas08.github.io/developer/jaipur/), [Churu](https://ramniwas08.github.io/developer/churu/), [Bikaner](https://ramniwas08.github.io/developer/bikaner/), [Sikar](https://ramniwas08.github.io/developer/sikar/), [Rajasthan](https://ramniwas08.github.io/developer/rajasthan/)
+- Services: [Flutter & mobile apps](https://ramniwas08.github.io/services/flutter-app-developer/), [Shopify](https://ramniwas08.github.io/services/shopify-developer/), [WordPress](https://ramniwas08.github.io/services/wordpress-developer/), [Laravel & PHP](https://ramniwas08.github.io/services/laravel-developer/), [Web design](https://ramniwas08.github.io/services/web-designer/), [Custom software](https://ramniwas08.github.io/services/software-developer/), [Data analysis](https://ramniwas08.github.io/services/data-analyst/), [ERP software](https://ramniwas08.github.io/services/erp-software-developer/), [SaaS products](https://ramniwas08.github.io/services/saas-developer/), [Freelance](https://ramniwas08.github.io/services/freelance-developer/)
+- Locations: [Jaipur](https://ramniwas08.github.io/developer/jaipur/), [Churu](https://ramniwas08.github.io/developer/churu/), [Bikaner](https://ramniwas08.github.io/developer/bikaner/), [Sikar](https://ramniwas08.github.io/developer/sikar/), [Rajasthan](https://ramniwas08.github.io/developer/rajasthan/), [All India (remote)](https://ramniwas08.github.io/developer/india/), [Worldwide (remote)](https://ramniwas08.github.io/developer/worldwide/)
 - [All published apps](https://ramniwas08.github.io/apps/): Android, iOS and Shopify apps with store links
 - [Packly for Shopify](https://ramniwas08.github.io/packly/): Shopify bundle builder
 
