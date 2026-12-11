@@ -41,8 +41,10 @@ const schema = {
       image: base + '/ramniwas-saharan.jpg',
       telephone: '+917424891134',
       email: 'ramniwassharan902@gmail.com',
-      address: {'@type': 'PostalAddress', addressLocality: 'Sardarshahar', addressRegion: 'Rajasthan', addressCountry: 'IN'},
-      geo: {'@type': 'GeoCoordinates', latitude: 28.44, longitude: 74.49},
+      address: {'@type': 'PostalAddress', streetAddress: 'Behind the Arjun Club Hospital', addressLocality: 'Sardarshahar', addressRegion: 'Rajasthan', postalCode: '331403', addressCountry: 'IN'},
+      geo: {'@type': 'GeoCoordinates', latitude: 28.4454781, longitude: 74.5037739},
+      hasMap: 'https://www.google.com/maps?cid=10036268359597450490',
+      openingHoursSpecification: {'@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '17:00'},
       areaServed: areas.slice(0, -1).map(name => ({'@type': 'City', name})).concat([{'@type': 'Country', name: 'India'}]),
       founder: {'@id': base + '/#person'},
       knowsLanguage: ['en', 'hi'],
@@ -51,7 +53,7 @@ const schema = {
         itemListElement: ['Android & iOS app development (Flutter)', 'Website & web app development', 'Shopify store & app development', 'School and business management apps']
           .map(name => ({'@type': 'Offer', itemOffered: {'@type': 'Service', name}})),
       },
-      sameAs: ['https://github.com/ramniwas08', 'https://www.linkedin.com/in/ramniwas-saharan', 'https://instagram.com/ramniwas_s08'],
+      sameAs: ['https://www.google.com/maps?cid=10036268359597450490', 'https://github.com/ramniwas08', 'https://www.linkedin.com/in/ramniwas-saharan', 'https://instagram.com/ramniwas_s08'],
     },
     {
       '@type': 'FAQPage',

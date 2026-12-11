@@ -6,6 +6,7 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 
 ## Key facts
 - Location: Sardarshahar, Churu, Rajasthan, India. Also works in Jaipur and remotely with clients across India and worldwide.
+- Google Business Profile: "Software Developer Ramniwas", Behind the Arjun Club Hospital, Sardarshahar, Rajasthan 331403 — https://www.google.com/maps?cid=10036268359597450490
 - Experience: 6+ years in software (web designer from 2019, Flutter since 2021), Senior Flutter Developer at Axis Web Art, Jaipur; 10+ client apps shipped.
 - Services: Android & iOS app development (Flutter, Kotlin, SwiftUI), WordPress and WooCommerce websites, Laravel/PHP APIs and admin panels, data analysis and dashboards, web design, website and web-app development (Next.js, React), Shopify store and app development, school and business management apps.
 - Published apps: 5 apps live on Google Play and the App Store. They are TapCardo / ScratchGo, WatchCoins, Loot Hub, HRJ School Bani and Dream Science School.
