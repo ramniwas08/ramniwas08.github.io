@@ -96,7 +96,7 @@ export default function Home() {
             <p>I started in 2019 as a web designer, moved into Flutter in 2021, and today lead the mobile team at Axis Web Art in Jaipur. Alongside client work I build my own products through Saharan Digital Studio — the same hands-on approach every time: understand the problem, make the interface clear, and carry the details through to launch.</p>
           </div>
           <ol className="timeline" data-stagger>{timeline.map(([when, role, where, text]) => <li key={role}><span className="when">{when}</span><div><h3>{role}</h3><p className="where">{where}</p><p>{text}</p></div></li>)}</ol>
-          <a className="text-link" href="https://www.linkedin.com/in/ramniwas-saharan">Full background on LinkedIn <Arrow size={16}/></a>
+          <div className="about-links"><a className="text-link" href="/about/">More about Ramniwas <Arrow size={16}/></a><a className="text-link" href="https://www.linkedin.com/in/ramniwas-saharan">LinkedIn <Arrow size={16}/></a></div>
         </div>
       </section>
 
@@ -135,7 +135,7 @@ export default function Home() {
         <div className="socials"><a href="https://github.com/ramniwas08" aria-label="GitHub"><Github size={18}/></a><a href="https://www.linkedin.com/in/ramniwas-saharan" aria-label="LinkedIn"><Linkedin size={18}/></a><a href="https://instagram.com/ramniwas_s08" aria-label="Instagram @ramniwas_s08"><Instagram size={18}/></a><a href="mailto:ramniwassharan902@gmail.com" aria-label="Email"><Mail size={18}/></a></div></div>
       <nav aria-label="Services"><h3>Services</h3>{services.map(s => <a key={s.slug} href={`/services/${s.slug}/`}>{s.name}</a>)}</nav>
       <nav aria-label="Locations"><h3>Locations</h3><a href="/software-developer-sardarshahar/">Sardarshahar</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}>{c.city}</a>)}</nav>
-      <nav aria-label="Work"><h3>Work</h3><a href="/apps/">All apps</a><a href="https://apps.shopify.com/packly-2">Packly</a><a href="https://tapcardo.com">TapCardo</a><a href="https://github.com/ramniwas08">GitHub</a></nav>
+      <nav aria-label="Work"><h3>Work</h3><a href="/about/">About Ramniwas</a><a href="/apps/">All apps</a><a href="https://apps.shopify.com/packly-2">Packly</a><a href="https://tapcardo.com">TapCardo</a><a href="https://github.com/ramniwas08">GitHub</a></nav>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} Ramniwas Saharan</span><a href="#main">Back to top ↑</a></div>
     </footer>
   </>;

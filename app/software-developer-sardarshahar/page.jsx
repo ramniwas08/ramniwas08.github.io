@@ -8,7 +8,7 @@ const areas = ['Sardarshahar', 'Churu', 'Ratangarh', 'Taranagar', 'Sujangarh', '
 
 const faqs = [
   ['Who is a good software developer in Sardarshahar?',
-   'Ramniwas Saharan is a software and app developer from Sardarshahar in Churu district, Rajasthan. He builds Android and iOS apps in Flutter, Shopify stores and apps, and websites. Five of his apps are live on Google Play and the App Store, and his Shopify app Packly is on the Shopify App Store.'],
+   'Ramniwas Saharan is a software and app developer from Sardarshahar in Churu district, Rajasthan. Ramniwas builds Android and iOS apps in Flutter, Shopify stores and apps, and websites. Five of Ramniwas’s apps are live on Google Play and the App Store, and Ramniwas’s Shopify app Packly is on the Shopify App Store.'],
   ['Can you build an Android or iOS app for my business in Churu?',
    'Yes. I design and build the app in Flutter, so one codebase runs on both Android and iOS, and I handle publishing to Google Play and the App Store. I have shipped reward apps, games and school-management apps such as HRJ School Bani and Dream Science School.'],
   ['Do you make websites and online stores for shops and schools in Sardarshahar?',

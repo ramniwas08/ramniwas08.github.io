@@ -327,3 +327,7 @@ main>.faq.section{border-top:1px solid var(--line)}
 }
 
 .monogram i{display:none}
+
+.fact-list{margin:0}.fact-list div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}.fact-list div:last-child{border-bottom:0}.fact-list dt{font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.fact-list dd{margin:0;font-size:15px;color:var(--text);line-height:1.55}.detail-features li a{display:inline-flex;align-items:center;gap:6px;transition:color .2s}.detail-features li a:hover{color:var(--grey)}
+@media (max-width:640px){.fact-list div{grid-template-columns:1fr;gap:2px}}
+.about-links{display:flex;flex-wrap:wrap;gap:22px}
