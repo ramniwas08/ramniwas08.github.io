@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:08:28.954Z",
+  "updatedAt": "2026-12-11T00:05:12.342Z",
   "listings": [
     {
       "id": "android:com.loot_hub.loot_hub",
@@ -206,8 +206,8 @@
       "platform": "Shopify",
       "title": "Packly: Bundle & Pack Builder",
       "url": "https://apps.shopify.com/packly-2",
-      "summary": "Sell packs and build-your-own bundles. Shoppers pick the size and colour of each item, and checkout keeps your stock correct.",
-      "description": "Sell packs and build-your-own bundles. Shoppers pick the size and colour of each item, and checkout keeps your stock correct.",
+      "summary": "Sell 3-packs, 6-packs and build-your-own boxes. Shoppers pick size and colour per item, and checkout splits each pack so your stock stays correct.",
+      "description": "Sell 3-packs, 6-packs and build-your-own boxes. Shoppers pick size and colour per item, and checkout splits each pack so your stock stays correct.",
       "category": "Shopify app",
       "icon": "https://cdn.shopify.com/app-store/listing_images/b0bfd5b90eda4e0801aa37bee2b16172/icon/CPDhgoWsmJgDEAE=.png",
       "screenshots": [
@@ -231,7 +231,7 @@
           "https://cdn.shopify.com/app-store/listing_images/b0bfd5b90eda4e0801aa37bee2b16172/desktop_screenshot/CMO1mprCupgDEAE=.jpeg"
         ]
       },
-      "updatedAt": "2026-12-10T07:08:28.954Z"
+      "updatedAt": "2026-12-11T00:05:12.342Z"
     }
   ]
 }
