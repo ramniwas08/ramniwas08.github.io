@@ -2,11 +2,12 @@ import {readFileSync,existsSync} from 'node:fs';
 import {load} from 'cheerio';
 import {curatedApps} from '../data/curated-apps.js';
 import {buildCatalog} from './catalog-core.mjs';
+import {services,cities} from '../data/seo-pages.js';
 const snapshot=JSON.parse(readFileSync('data/store-catalog.json','utf8'));
 const apps=buildCatalog(curatedApps,snapshot.listings);
 if(new Set(apps.map(a=>a.slug)).size!==apps.length)throw Error('Duplicate app page slugs');
 const sitemap=readFileSync('out/sitemap.xml','utf8');
-for(const route of ['/', '/apps/',...apps.map(a=>`/apps/${a.slug}/`)]){
+for(const route of ['/', '/software-developer-sardarshahar/',...services.map(s=>`/services/${s.slug}/`),...cities.map(c=>`/developer/${c.slug}/`), '/apps/',...apps.map(a=>`/apps/${a.slug}/`)]){
  const file='out'+route+'index.html';if(!existsSync(file))throw Error('Missing exported route '+route);
  const $=load(readFileSync(file,'utf8'));if($('h1').length!==1)throw Error('Expected one main heading: '+route);
  const canonical=$('link[rel=canonical]').attr('href');if(canonical!=='https://ramniwas08.github.io'+route)throw Error('Wrong canonical: '+route);
