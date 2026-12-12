@@ -131,7 +131,7 @@ export default function Home() {
     </main>
 
     <footer className="footer wrap">
-      <div className="footer-brand"><a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a><p>Software, app &amp; web developer. Sardarshahar, Churu · Jaipur, Rajasthan, India.</p>
+      <div className="footer-brand"><a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a><p>Freelance software, app &amp; web developer.<br/>Sardarshahar, Churu, Rajasthan 331001 · Jaipur · India &amp; worldwide.</p>
         <div className="socials"><a href="https://github.com/ramniwas08" aria-label="GitHub"><Github size={18}/></a><a href="https://www.linkedin.com/in/ramniwas-saharan" aria-label="LinkedIn"><Linkedin size={18}/></a><a href="https://instagram.com/ramniwas_s08" aria-label="Instagram @ramniwas_s08"><Instagram size={18}/></a><a href="mailto:ramniwassharan902@gmail.com" aria-label="Email"><Mail size={18}/></a></div></div>
       <nav aria-label="Services"><h3>Services</h3>{services.map(s => <a key={s.slug} href={`/services/${s.slug}/`}>{s.name}</a>)}</nav>
       <nav aria-label="Locations"><h3>Locations</h3><a href="/software-developer-sardarshahar/">Sardarshahar</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}>{c.city}</a>)}</nav>
