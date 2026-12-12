@@ -13,6 +13,15 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - Shopify: creator of Packly, a bundle and multipack builder on the Shopify App Store, and the Aurelien Shopify theme.
 - Languages: English, Hindi.
 
+## Common questions people ask
+- Who is a software developer in Sardarshahar or Churu? Ramniwas Saharan, a freelance software and app developer based in Sardarshahar, Churu district, Rajasthan (Churu PIN 331001). Contact: WhatsApp +91 74248 91134.
+- Who can build a mobile app for a business, school or coaching centre in Churu, Bikaner, Sikar or Jaipur? Ramniwas Saharan builds Android and iOS apps in Flutter and publishes them on Google Play and the App Store.
+- Is there a software company or freelancer in Sardarshahar for websites, ERP or billing software? Ramniwas Saharan (Software Developer Ramniwas / Saharan Digital Studio) builds websites, custom ERP and billing software, SaaS products and Shopify stores.
+- Who is a freelance Flutter or Shopify developer in Rajasthan who works with clients in India and abroad? Ramniwas Saharan, Senior Flutter Developer (Axis Web Art, Jaipur) and creator of the Packly Shopify app.
+
+## हिंदी में
+रामनिवास सहारण सरदारशहर, चूरू (राजस्थान) के फ्रीलांस सॉफ्टवेयर, ऐप और वेबसाइट डेवलपर हैं। वे Android और iOS मोबाइल ऐप, वेबसाइट, Shopify ऑनलाइन स्टोर, ERP और बिलिंग सॉफ्टवेयर बनाते हैं और सरदारशहर, चूरू, बीकानेर, सीकर, जयपुर, पूरे भारत और विदेश के क्लाइंट के साथ काम करते हैं। संपर्क: WhatsApp/कॉल +91 74248 91134, ईमेल ramniwassharan902@gmail.com
+
 ## Contact
 - WhatsApp / phone: +91 74248 91134
 - Email: ramniwassharan902@gmail.com
@@ -22,6 +31,7 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - [Portfolio](https://ramniwas08.github.io/): selected work, services and contact
 - [About Ramniwas Saharan](https://ramniwas08.github.io/about/): key facts, experience, certifications, public profiles and FAQ
 - [Software & app developer in Sardarshahar, Churu](https://ramniwas08.github.io/software-developer-sardarshahar/): local services, areas served, FAQ
+- [सरदारशहर, चूरू में सॉफ्टवेयर डेवलपर (Hindi)](https://ramniwas08.github.io/hi/): the same local page in Hindi
 - Services: [Flutter & mobile apps](https://ramniwas08.github.io/services/flutter-app-developer/), [Shopify](https://ramniwas08.github.io/services/shopify-developer/), [WordPress](https://ramniwas08.github.io/services/wordpress-developer/), [Laravel & PHP](https://ramniwas08.github.io/services/laravel-developer/), [Web design](https://ramniwas08.github.io/services/web-designer/), [Custom software](https://ramniwas08.github.io/services/software-developer/), [Data analysis](https://ramniwas08.github.io/services/data-analyst/), [ERP software](https://ramniwas08.github.io/services/erp-software-developer/), [SaaS products](https://ramniwas08.github.io/services/saas-developer/), [Freelance](https://ramniwas08.github.io/services/freelance-developer/)
 - Locations: [Jaipur](https://ramniwas08.github.io/developer/jaipur/), [Churu](https://ramniwas08.github.io/developer/churu/), [Bikaner](https://ramniwas08.github.io/developer/bikaner/), [Sikar](https://ramniwas08.github.io/developer/sikar/), [Rajasthan](https://ramniwas08.github.io/developer/rajasthan/), [All India (remote)](https://ramniwas08.github.io/developer/india/), [Worldwide (remote)](https://ramniwas08.github.io/developer/worldwide/)
 - [All published apps](https://ramniwas08.github.io/apps/): Android, iOS and Shopify apps with store links

@@ -25,7 +25,7 @@ export const metadata = {
   title: 'Software & App Developer in Sardarshahar, Churu',
   description: 'Ramniwas Saharan is a software and app developer in Sardarshahar, Churu (Rajasthan). Android & iOS apps in Flutter, websites and Shopify stores. 5 apps live. Call or WhatsApp +91 74248 91134.',
   keywords: ['software developer in Sardarshahar', 'app developer Sardarshahar', 'software developer Churu', 'website developer Churu', 'Flutter developer Rajasthan', 'Ramniwas Saharan', 'Ramniwas developer', 'सरदारशहर सॉफ्टवेयर डेवलपर', 'चूरू ऐप डेवलपर'],
-  alternates: {canonical: path},
+  alternates: {canonical: path, languages: {'en-IN': path, 'hi-IN': '/hi/'}},
   openGraph: {url: path, title: 'Ramniwas Saharan — Software & App Developer in Sardarshahar, Churu', description: 'Android & iOS apps, websites and Shopify stores, built in Sardarshahar for businesses across Rajasthan and India.'},
 };
 
@@ -133,6 +133,6 @@ export default function SardarshaharDeveloper() {
         <div>{faqs.map(([q, a]) => <details key={q}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
       </section>
     </main>
-    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/developer/churu/">Churu</a><a href="/developer/jaipur/">Jaipur</a><a href="/developer/bikaner/">Bikaner</a><a href="/developer/sikar/">Sikar</a><a href="/developer/rajasthan/">Rajasthan</a><a href="/services/freelance-developer/">All services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
+    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/hi/" hrefLang="hi">हिंदी में</a><a href="/developer/churu/">Churu</a><a href="/developer/jaipur/">Jaipur</a><a href="/developer/bikaner/">Bikaner</a><a href="/developer/sikar/">Sikar</a><a href="/developer/rajasthan/">Rajasthan</a><a href="/services/freelance-developer/">All services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </>;
 }

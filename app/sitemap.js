@@ -1,4 +1,4 @@
 import {apps,catalogUpdatedAt} from '../data/apps';
 import {services,cities} from '../data/seo-pages';
 export const dynamic='force-static';
-export default function sitemap(){const base='https://ramniwas08.github.io';return ['/', '/about/', '/software-developer-sardarshahar/',...services.map(s=>`/services/${s.slug}/`),...cities.map(c=>`/developer/${c.slug}/`), '/apps/',...apps.map(app=>`/apps/${app.slug}/`),'/packly/','/packly/support.html','/packly/privacy.html'].map(path=>({url:base+path,lastModified:path.startsWith('/apps/')?(apps.find(app=>path===`/apps/${app.slug}/`)?.updatedAt||catalogUpdatedAt):path==='/'?catalogUpdatedAt:'2026-12-11'}))}
+export default function sitemap(){const base='https://ramniwas08.github.io';return ['/', '/about/', '/software-developer-sardarshahar/','/hi/',...services.map(s=>`/services/${s.slug}/`),...cities.map(c=>`/developer/${c.slug}/`), '/apps/',...apps.map(app=>`/apps/${app.slug}/`),'/packly/','/packly/support.html','/packly/privacy.html'].map(path=>({url:base+path,lastModified:path.startsWith('/apps/')?(apps.find(app=>path===`/apps/${app.slug}/`)?.updatedAt||catalogUpdatedAt):path==='/'?catalogUpdatedAt:'2026-12-11'}))}
