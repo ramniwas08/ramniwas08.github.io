@@ -73,3 +73,10 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 30
+          URLS=$(curl -fsS https://ramniwas08.github.io/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          jq -n --argjson u "$URLS" '{host:"ramniwas08.github.io",key:"3ca1df13c272434f1c2acc5705d43a6d",keyLocation:"https://ramniwas08.github.io/3ca1df13c272434f1c2acc5705d43a6d.txt",urlList:$u}' > indexnow.json
+          curl -sS -o /dev/null -w 'IndexNow HTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @indexnow.json
