@@ -3,6 +3,14 @@ import HeroScene from '../components/hero-scene';
 import AppCatalog from '../components/app-catalog';
 import {services, cities} from '../data/seo-pages';
 
+const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+  ['What does Ramniwas Saharan build?', 'Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of his own products.'],
+  ['Is Ramniwas Saharan a freelancer or a software company?', 'Ramniwas Saharan is a freelance software, app and web developer who runs Saharan Digital Studio from Sardarshahar, Churu (Rajasthan). He takes projects directly from businesses, schools, startups and agencies in India and worldwide, and also works as a Senior Flutter Developer at Axis Web Art, Jaipur.'],
+  ['Do you work with clients in Sardarshahar, Churu and Jaipur?', 'Yes. Ramniwas is from Sardarshahar in Churu district (Rajasthan, PIN 331001) and works in Jaipur. He builds apps, websites and Shopify stores for businesses and schools in Churu, Jaipur, Bikaner, Sikar and across India.'],
+  ['How much does an app, website or software cost?', 'It depends on the features. Send the idea on WhatsApp at +91 74248 91134 and Ramniwas replies with a clear scope, timeline and quote.'],
+  ['How can we discuss a project?', 'Email ramniwassharan902@gmail.com or WhatsApp / call +91 74248 91134.'],
+].map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text}}))};
+
 const Arrow = ({size = 18}) => <ArrowUpRight size={size} aria-hidden="true"/>;
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to discuss a project');
 const icons = {'flutter-app-developer': Smartphone, 'shopify-developer': ShoppingBag, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase};
@@ -106,12 +114,15 @@ export default function Home() {
         <nav className="city-row" aria-label="Locations"><a href="/software-developer-sardarshahar/"><MapPin size={15}/> Sardarshahar</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}><MapPin size={15}/> {c.city}</a>)}<span>· remote clients in USA, UK, UAE, Australia &amp; more</span></nav>
       </section>
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}/>
       <section className="faq section wrap">
         <div data-reveal><p className="eyebrow">05 — Quick answers</p><h2>Good to <span className="serif">know.</span></h2></div>
         <div data-stagger>
-          <details><summary>What does Ramniwas Saharan build?<Plus size={18}/></summary><p>Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, and data dashboards. Packly and TapCardo are examples of my own products.</p></details>
+          <details><summary>What does Ramniwas Saharan build?<Plus size={18}/></summary><p>Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of my own products.</p></details>
+          <details><summary>Is Ramniwas Saharan a freelancer or a software company?<Plus size={18}/></summary><p>I’m a freelance software, app and web developer and run Saharan Digital Studio from Sardarshahar, Churu. I take projects directly from businesses, schools, startups and agencies in India and worldwide, and I also work as a Senior Flutter Developer at Axis Web Art, Jaipur.</p></details>
           <details><summary>Where can I try your live products?<Plus size={18}/></summary><p><a href="https://apps.shopify.com/packly-2">Packly is on the Shopify App Store</a>. Browse <a href="/apps/">all my published Android and iOS apps</a>, including WatchCoins, Loot Hub, ScratchGo, TapCardo, HRJ School Bani and Dream Science School.</p></details>
-          <details><summary>Do you work with clients in Sardarshahar, Churu and Jaipur?<Plus size={18}/></summary><p>Yes. I’m from Sardarshahar in Churu district and work in Jaipur, and I build apps, websites and Shopify stores for businesses and schools in <a href="/developer/churu/">Churu</a>, <a href="/developer/jaipur/">Jaipur</a>, <a href="/developer/bikaner/">Bikaner</a>, <a href="/developer/sikar/">Sikar</a> and across India.</p></details>
+          <details><summary>Do you work with clients in Sardarshahar, Churu and Jaipur?<Plus size={18}/></summary><p>Yes. I’m from Sardarshahar in Churu district (Rajasthan 331001) and work in Jaipur, and I build apps, websites and Shopify stores for businesses and schools in <a href="/developer/churu/">Churu</a>, <a href="/developer/jaipur/">Jaipur</a>, <a href="/developer/bikaner/">Bikaner</a>, <a href="/developer/sikar/">Sikar</a> and across India.</p></details>
+          <details><summary>How much does an app, website or software cost?<Plus size={18}/></summary><p>It depends on the features you need. Send your idea on <a href={wa}>WhatsApp (+91 74248 91134)</a> and I’ll reply with a clear scope, timeline and quote.</p></details>
           <details><summary>How can we discuss a project?<Plus size={18}/></summary><p>Email <a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a> or <a href={wa}>message me on WhatsApp</a> with what you’d like to build.</p></details>
         </div>
       </section>
