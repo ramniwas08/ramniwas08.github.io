@@ -1,5 +1,5 @@
 ---
-title: "Our Shopify cart transform failed at 20 bundles in JavaScript. Rust made it 7× cheaper."
+title: "Our Shopify cart transform failed at 20 bundles in JavaScript. Rust made it 7x cheaper."
 published: false
 description: "How I measured the Shopify Functions instruction budget for Packly's bundle cart transform, why micro-optimising the JavaScript didn't help, and what porting it to Rust changed."
 tags: shopify, rust, webassembly, javascript
