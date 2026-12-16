@@ -1,4 +1,4 @@
-import {ArrowUpRight, ArrowRight, Smartphone, ShoppingBag, Globe, Server, PenTool, Cpu, ChartColumn, Briefcase, Layers, Cloud, MessageCircle, Mail, Phone, Instagram, Github, Linkedin, MapPin, Plus} from 'lucide-react';
+import {ArrowUpRight, ArrowRight, Smartphone, ShoppingBag, Globe, Server, PenTool, Cpu, ChartColumn, Briefcase, Layers, Cloud, Code, MessageCircle, Mail, Phone, Instagram, Github, Linkedin, MapPin, Plus} from 'lucide-react';
 import HeroScene from '../components/hero-scene';
 import AppCatalog from '../components/app-catalog';
 import {services, cities} from '../data/seo-pages';
@@ -13,7 +13,7 @@ const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEnt
 
 const Arrow = ({size = 18}) => <ArrowUpRight size={size} aria-hidden="true"/>;
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to discuss a project');
-const icons = {'flutter-app-developer': Smartphone, 'shopify-developer': ShoppingBag, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase};
+const icons = {'flutter-app-developer': Smartphone, 'android-app-developer': Smartphone, 'ios-app-developer': Smartphone, 'website-developer': Globe, 'nextjs-developer': Code, 'shopify-developer': ShoppingBag, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase};
 const stack = ['Flutter', 'Dart', 'Kotlin', 'SwiftUI', 'Shopify', 'Liquid', 'WordPress', 'WooCommerce', 'Laravel', 'PHP', 'Next.js', 'React', 'Firebase', 'GraphQL', 'MySQL', 'Figma', 'GSAP', 'Three.js', 'SQL', 'Looker Studio'];
 const stats = [[6, '+', 'Years building software'], [10, '+', 'Client apps shipped'], [5, '', 'Own apps live on stores'], [1, '', 'App on the Shopify App Store']];
 const timeline = [
@@ -90,7 +90,7 @@ export default function Home() {
 
       <section className="section wrap" id="services">
         <div className="section-heading" data-reveal><div><p className="eyebrow">02 — Services</p><h2>One developer. <span className="serif">The whole stack.</span></h2></div><p>Apps, websites, stores, ERP, SaaS, backends and reports — one person to talk to, in English or Hindi.</p></div>
-        <div className="service-grid" data-stagger>{services.map((s, i) => { const Icon = icons[s.slug]; return <a key={s.slug} href={`/services/${s.slug}/`} className="card spot service-card"><span className="service-icon"><Icon size={22} strokeWidth={1.6}/></span><span className="service-num">0{i + 1}</span><h3>{s.name}</h3><p>{s.lead.split('. ')[0]}.</p><div className="chips">{s.stack.slice(0, 4).map(c => <span key={c}>{c}</span>)}</div><span className="service-more">Learn more <ArrowRight size={15}/></span></a>; })}</div>
+        <div className="service-grid" data-stagger>{services.map((s, i) => { const Icon = icons[s.slug]; return <a key={s.slug} href={`/services/${s.slug}/`} className="card spot service-card"><span className="service-icon"><Icon size={22} strokeWidth={1.6}/></span><span className="service-num">{String(i + 1).padStart(2, '0')}</span><h3>{s.name}</h3><p>{s.lead.split('. ')[0]}.</p><div className="chips">{s.stack.slice(0, 4).map(c => <span key={c}>{c}</span>)}</div><span className="service-more">Learn more <ArrowRight size={15}/></span></a>; })}</div>
       </section>
 
       <section className="section wrap about" id="about">
