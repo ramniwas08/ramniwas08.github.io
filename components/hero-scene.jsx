@@ -67,8 +67,15 @@ export default function HeroScene() {
     const el = mount.current; if (!el) return;
     let disposed = false, cleanup = () => {};
     const probe = document.createElement('canvas');
-    if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) { el.dataset.fallback = '1'; return; }
-    import('three').then(THREE => {
+    // Phones, slow CPUs and data-saver get the static fallback; everyone else loads the
+    // 3D scene only after the page has loaded and the browser is idle, so it never
+    // competes with first paint or input.
+    const lowEnd = navigator.connection?.saveData || (navigator.hardwareConcurrency || 8) <= 4 || window.innerWidth < 760;
+    if (lowEnd || !(probe.getContext('webgl2') || probe.getContext('webgl'))) { el.dataset.fallback = '1'; return; }
+    let idleId, timer;
+    const whenIdle = () => { idleId = 'requestIdleCallback' in window ? requestIdleCallback(start, {timeout: 3000}) : (timer = setTimeout(start, 1500)); };
+    if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle, {once: true});
+    function start() { if (disposed) return; import('three').then(THREE => {
       if (disposed) return;
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true, powerPreference: 'high-performance'});
@@ -79,7 +86,7 @@ export default function HeroScene() {
       const group = new THREE.Group(); scene.add(group);
 
       const uniforms = {uTime: {value: 0}, uMouse: {value: new THREE.Vector2()}};
-      const blobGeo = new THREE.IcosahedronGeometry(1.15, 64);
+      const blobGeo = new THREE.IcosahedronGeometry(1.15, 40);
       const blob = new THREE.Mesh(blobGeo, new THREE.ShaderMaterial({vertexShader: vertex, fragmentShader: fragment, uniforms}));
       group.add(blob);
 
@@ -134,8 +141,8 @@ export default function HeroScene() {
         [blob.material, shell.material, ring.material].forEach(m => m.dispose());
         renderer.dispose(); renderer.domElement.remove();
       };
-    });
-    return () => { disposed = true; cleanup(); };
+    }); }
+    return () => { disposed = true; window.removeEventListener('load', whenIdle); if (idleId && 'cancelIdleCallback' in window) cancelIdleCallback(idleId); clearTimeout(timer); cleanup(); };
   }, []);
   return <div ref={mount} className="hero-scene" aria-hidden="true"/>;
 }

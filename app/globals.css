@@ -2,7 +2,7 @@
 :root{
   --bg:#f4f3ee; --bg2:#ffffff; --surface:rgba(0,0,0,.025); --surface2:rgba(0,0,0,.05);
   --line:rgba(17,17,15,.08); --line2:rgba(17,17,15,.14);
-  --text:#11110f; --muted:#5c5c55; --dim:#8c8c84;
+  --text:#11110f; --muted:#5c5c55; --dim:#6c6c65;
   --violet:#11110f; --cyan:#11110f; --pink:#d9d8d0; --lime:#11110f; --lime-rgb:17,17,15; --grey:#6b6b63; --marker:#e3e1d7;
   --grad:linear-gradient(100deg,#11110f,#6b6b63);
   --radius:22px; --ease:cubic-bezier(.2,.8,.2,1);

@@ -28,7 +28,7 @@ export default function Home() {
   return <>
     <a className="skip" href="#main">Skip to content</a>
     <header className="header">
-      <a className="wordmark" href="/" aria-label="Ramniwas Saharan home"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a>
+      <a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a>
       <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#apps">Apps</a><a href="#services">Services</a><a href="#about">About</a><a href="/blog/">Blog</a></nav>
       <a href="#contact" className="nav-cta">Let’s talk <Arrow size={16}/></a>
     </header>

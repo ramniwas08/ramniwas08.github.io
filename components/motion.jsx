@@ -29,7 +29,7 @@ export default function Motion() {
         const tick = t => { lenis.raf(t); frame = requestAnimationFrame(tick); };
         frame = requestAnimationFrame(tick);
         ctx = gsap.context(() => {
-          if (document.querySelector('[data-hero]')) gsap.from('[data-hero] > *', {y: 34, opacity: 0, duration: 1, stagger: .09, ease: 'power3.out', delay: .1});
+          // The hero is left static: hiding it for an entrance animation delays the largest paint.
           gsap.utils.toArray('[data-reveal]').forEach(el => {
             gsap.fromTo(el, {y: 46, opacity: 0}, {y: 0, opacity: 1, duration: .95, ease: 'power3.out', scrollTrigger: {trigger: el, start: 'top 88%', once: true}});
           });
