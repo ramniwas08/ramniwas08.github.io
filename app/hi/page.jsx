@@ -123,6 +123,11 @@ export default function HindiDeveloper() {
         <div>{faqs.map(([q, a]) => <details key={q}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
       </section>
     </main>
+    <section className="app-detail-body wrap"><div><p className="eyebrow">लेख</p><h2>ऐप और वेबसाइट <span className="serif">गाइड</span></h2></div><div className="detail-features"><ul>
+      <li><a href="/blog/app-banwane-ka-kharcha/">मोबाइल ऐप बनवाने में कितना खर्च आता है?</a></li>
+      <li><a href="/blog/school-app-kaise-banwaye/">स्कूल और कोचिंग के लिए मोबाइल ऐप</a></li>
+      <li><a href="/blog/business-website-kaise-banwaye/">दुकान या बिज़नेस की वेबसाइट कैसे बनवाएं</a></li>
+    </ul></div></section>
     <footer className="detail-footer wrap"><a href="/">पोर्टफोलियो</a><a href="/software-developer-sardarshahar/">English</a><a href="/developer/churu/">Churu</a><a href="/developer/jaipur/">Jaipur</a><a href="/about/">About</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </div>;
 }

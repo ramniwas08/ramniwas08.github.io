@@ -17,7 +17,7 @@ export default function Blog() {
       <p className="eyebrow">BLOG · ENGINEERING NOTES</p>
       <h1>Notes from <span className="serif">building things.</span></h1>
       <p className="detail-lead">What I learn shipping Shopify apps, Flutter apps and websites: real measurements, real mistakes, and the fixes that worked.</p>
-      <ul className="post-list">{posts.map(p => <li key={p.slug}><a href={`/blog/${p.slug}/`}><time dateTime={p.date}>{p.date}</time><h2>{p.title}</h2><p>{p.description}</p></a></li>)}</ul>
+      <ul className="post-list">{posts.map(p => <li key={p.slug} lang={p.lang}><a href={`/blog/${p.slug}/`}><time dateTime={p.date}>{p.date}</time><h2>{p.title}</h2><p>{p.description}</p></a></li>)}</ul>
     </main>
     <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/about/">About</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </>;

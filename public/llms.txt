@@ -23,6 +23,11 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 ## हिंदी में
 रामनिवास सहारण सरदारशहर, चूरू (राजस्थान) के फ्रीलांस सॉफ्टवेयर, ऐप और वेबसाइट डेवलपर हैं। वे Android और iOS मोबाइल ऐप, वेबसाइट, Shopify ऑनलाइन स्टोर, ERP और बिलिंग सॉफ्टवेयर बनाते हैं और सरदारशहर, चूरू, बीकानेर, सीकर, जयपुर, पूरे भारत और विदेश के क्लाइंट के साथ काम करते हैं। संपर्क: WhatsApp/कॉल +91 74248 91134, ईमेल ramniwassharan902@gmail.com
 
+## हिंदी लेख
+- [मोबाइल ऐप बनवाने में कितना खर्च आता है?](https://ramniwas08.github.io/blog/app-banwane-ka-kharcha/)
+- [स्कूल और कोचिंग के लिए मोबाइल ऐप](https://ramniwas08.github.io/blog/school-app-kaise-banwaye/)
+- [दुकान या बिज़नेस की वेबसाइट कैसे बनवाएं](https://ramniwas08.github.io/blog/business-website-kaise-banwaye/)
+
 ## Contact
 - WhatsApp / phone: +91 74248 91134
 - Email: ramniwassharan902@gmail.com
