@@ -1,48 +1,36 @@
 ---
-title: "School apps for Indian schools: HRJ School Bani and Dream Science School on the App Store"
-description: "Two school apps published on my Apple developer account: what Indian schools need in an app (attendance, homework, fees, exams, notices, transport) and how separate portals for students, parents, teachers and drivers work."
+title: "What parents need from a school app in Rajasthan"
+description: "A look at attendance, homework, fee records and role-based access in two iPhone apps for Indian schools, HRJ School Bani and Dream Science School."
 date: 2026-12-16
 tags: flutter, ios, education, mobile
 ---
 
-Schools in Rajasthan and across India still run a lot of their day on registers, phone calls and WhatsApp groups. A school app replaces most of that with one place that parents actually open. Two of them are live on my Apple developer account: **HRJ School Bani** and **Dream Science School**.
+Did my child reach school this morning? Has the office recorded last week's fee payment? What homework is due tomorrow?
 
-## HRJ School Bani
+Those three questions make a useful test for a school app. A parent should be able to answer each one without calling the office or searching a long WhatsApp conversation. For a family with two children at the same school, there's a fourth question that matters just as much. Whose record am I looking at?
 
-[HRJ School Bani on the App Store](https://apps.apple.com/in/app/hrj-school-bani/id6775130586) is the app for Ch. HRJ Sr. Sec. School, Bani. It connects students, parents and staff with:
+Two apps on my Apple developer account show how the scope changes as a school brings more of its daily work onto a phone.
 
-- Attendance
-- Homework and learning resources
-- Fee information and payment history
-- Online exams and results
-- Notices and school updates
+## HRJ School Bani keeps the school day together
 
-Only registered students, parents and staff can use it, with logins the school issues.
+[HRJ School Bani](https://apps.apple.com/in/app/hrj-school-bani/id6775130586) serves Ch. HRJ Sr. Sec. School, Bani. The school issues logins to registered students, parents and staff.
 
-## Dream Science School
+Attendance is the first record I'd put within a parent's reach. Its value depends on timing. A parent checking this morning's attendance needs to see today's date clearly, especially if the last entry still belongs to yesterday.
 
-[Dream Science School on the App Store](https://apps.apple.com/in/app/dream-science-school/id6777655450) goes further into school management, with **separate portals for students, parents, teachers and drivers**:
+Other records have a longer useful life. HRJ School Bani includes fee information and payment history, so a family can look back at an earlier payment. Students can find homework and learning resources, take online exams and check results. School notices have a place of their own.
 
-- Attendance, including QR-based check-in
-- Homework and online examinations
-- Fee information
-- Notices and messaging
-- Transport, library and hostel information
+## Dream Science School adds a fourth audience
 
-## What a school app actually needs
+[Dream Science School](https://apps.apple.com/in/app/dream-science-school/id6777655450) has separate portals for students, parents, teachers and drivers. It includes QR attendance check-in, homework, online examinations, fee information, notices and messaging. Transport, library and hostel information extend its reach beyond the classroom.
 
-From working on these, the features schools ask for first are always the same:
+The driver portal is a good reason to draw up an access plan early. A driver may need transport information. A child's exam results and family payment history belong elsewhere. I'd ask the school to review each role against a sample student record and mark what the person can read, what they can change and what should stay private.
 
-1. **Attendance parents can see the same day.** It is the main reason parents install the app at all.
-2. **Fees and receipts.** Fewer "has my payment reached?" calls to the office.
-3. **Notices that replace WhatsApp groups**, so important messages don't get lost between forwards.
-4. **Homework and results** in one place for each child, even when a parent has two children in the school.
-5. **Role-based access.** A teacher, a parent and a bus driver need different screens, and none of them should see another family's data.
+## Before submitting a school app for review
 
-## Getting a school app through Apple review
+A school-issued login presents a practical problem for an App Store reviewer. Without an account, the reviewer can reach the sign-in screen and little else.
 
-School apps need a login, so Apple's reviewers can't see anything without test credentials. Every submission needs a working demo account in the review notes, a clear privacy policy that covers children's data, and an explanation of who the app is for. Leave any of those out and the app is rejected even if the app itself is fine.
+My submission checklist includes working demo credentials, review notes explaining who uses each portal and a privacy policy covering children's data. I'd also walk through the demo as a parent and a staff member before submission, checking which records each account can open.
 
-If you run a school or coaching institute and want your own app on Android and iPhone, I build these in Flutter so one codebase covers both stores.
+If you're planning an app for a school or coaching institute, start with the questions your office answers every morning. Those answers make a useful first brief for an Android and iPhone app built from one Flutter codebase.
 
-*I'm Ramniwas Saharan, an app developer from Sardarshahar, Churu (Rajasthan). [See my school and business apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+I'm Ramniwas Saharan, an app developer from Sardarshahar in Churu, Rajasthan. [Browse my school and business apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).

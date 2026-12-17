@@ -124,6 +124,7 @@ export default function HindiDeveloper() {
       </section>
     </main>
     <section className="app-detail-body wrap"><div><p className="eyebrow">लेख</p><h2>ऐप और वेबसाइट <span className="serif">गाइड</span></h2></div><div className="detail-features"><ul>
+      <li><a href="/hi/blog/">सभी हिन्दी लेख</a></li>
       <li><a href="/blog/app-banwane-ka-kharcha/">मोबाइल ऐप बनवाने में कितना खर्च आता है?</a></li>
       <li><a href="/blog/school-app-kaise-banwaye/">स्कूल और कोचिंग के लिए मोबाइल ऐप</a></li>
       <li><a href="/blog/business-website-kaise-banwaye/">दुकान या बिज़नेस की वेबसाइट कैसे बनवाएं</a></li>

@@ -1,45 +1,39 @@
 ---
-title: "WatchCoins and Loot Hub: two small Android apps, and why rewards belong in Cloud Functions"
-description: "Two of my Google Play apps, WatchCoins and Loot Hub: what they do, how Loot Hub hands out daily rewards, spins and scratch cards through callable Cloud Functions, and how it serves HTML5 mini-games from Firebase Hosting."
+title: "Who decides what a spin pays in Loot Hub?"
+description: "How WatchCoins explains a coin balance, how Loot Hub awards prizes through Firebase callable functions and how a JSON catalog delivers HTML5 games."
 date: 2026-12-16
 tags: android, firebase, flutter, gamedev
 ---
 
-Besides [TapCardo](https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/), I publish two smaller apps on Google Play: **WatchCoins** and **Loot Hub**. Both use virtual coins, and both taught me something about where reward logic should live.
+A player looking at a coin balance wants to know where the coins came from. As a developer, I have a second question. Which part of the system had permission to put them there?
 
-## WatchCoins
+Alongside [TapCardo](https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/), I publish two smaller Android apps that illustrate those questions from different angles.
 
-[WatchCoins on Google Play](https://play.google.com/store/apps/details?id=com.watchcoins.watchcoins) puts several everyday activities into one coin balance:
+## WatchCoins gives the player a history
 
-- Rewarded videos
-- A daily spin
-- Offerwall tasks and surveys
-- Referral bonuses
-- A coin history, so users can see where every coin came from
+[WatchCoins](https://play.google.com/store/apps/details?id=com.watchcoins.watchcoins) brings rewarded videos, a daily spin, offerwall tasks, surveys and referral bonuses into one balance. The listing describes the coins as entertainment rewards with no cash value.
 
-The listing says plainly that the coins are entertainment rewards with no cash value. Saying that clearly is part of getting a rewards app through Play review.
+Imagine completing a survey and inviting a friend on the same day. A higher balance alone tells you very little about which activity earned a reward. The coin history lets you trace the credits back to their source.
 
-## Loot Hub
+## Loot Hub gives the server the decision
 
-[Loot Hub on Google Play](https://play.google.com/store/apps/details?id=com.loot_hub.loot_hub) mixes casual mini-games with daily tasks and bonuses. Users sign in with Google, and a dashboard shows their progress.
+[Loot Hub](https://play.google.com/store/apps/details?id=com.loot_hub.loot_hub) combines casual games with daily tasks and bonuses. Players sign in with Google and follow their progress on a dashboard.
 
-### Rewards are decided on the server
+Consider what happens when someone taps Spin. If the phone could choose a prize and write the new balance directly to Firestore, a modified client could simply claim 500 coins. A check inside the spin animation would offer little protection.
 
-Every action that grants coins in Loot Hub is a **callable Cloud Function**, not a Firestore write from the app:
+In Loot Hub, the app calls `performSpin`. The server decides the prize, checks eligibility and applies the credit. Firestore rules can then deny direct client writes to the balance.
 
-| Function | What it does |
-|---|---|
-| `claimDailyReward` | Grants the daily bonus once per day |
-| `performSpin` | Runs the spin and decides the prize on the server |
-| `claimScratchReward` | Grants a scratch-card prize |
-| `handleReferral` | Credits a referral once, to the right accounts |
-| `dailyNotification` | Scheduled daily reminder |
+Three other callable Cloud Functions handle the remaining reward actions.
 
-The reason is simple. Anything the app can write, a modified app can write too. If the client decides "you won 500 coins" and writes it to Firestore, someone will eventually send 500 coins without spinning. When the server picks the prize, checks the daily limit and writes the balance, the app can only *ask*. Firestore rules can then block direct balance writes from clients completely.
+- `claimDailyReward` checks whether the player has already claimed today's bonus.
+- `claimScratchReward` credits a scratch-card prize.
+- `handleReferral` credits the correct accounts once for a referral.
 
-### Mini-games from Firebase Hosting
+The daily reminder, `dailyNotification`, runs on a schedule. It has a different job from the functions a player calls to collect coins.
 
-The games are plain HTML5 games served from Firebase Hosting, listed in a small `games.json` catalog:
+## A small catalog for the games
+
+The games themselves are HTML5 files on Firebase Hosting. A file called `games.json` tells the app how to display and open each one. Here's an example entry from the catalog.
 
 ```json
 [
@@ -52,12 +46,10 @@ The games are plain HTML5 games served from Firebase Hosting, listed in a small 
 ]
 ```
 
-Adding a game means dropping its folder next to the catalog and adding one entry, with no app release and no store review. The same hosting serves `app-ads.txt`, which AdMob uses to verify that the app is allowed to show ads.
+The two paths serve different moments. The dashboard needs the thumbnail while a player browses. Once the player chooses a game, the app opens the HTML page. To add another game that fits this format, I upload its folder and add one catalog entry. The Android client already knows how to read those fields.
 
-## What carried over to client work
+Firebase Hosting also serves `app-ads.txt` for AdMob verification.
 
-- **Server-side reward and payment logic** is now my default for any app with coins, credits, wallets or referrals.
-- **A JSON catalog on hosting** is a cheap way to change app content without shipping a new build.
-- **Honest store listings** that state clearly what users get save a lot of back and forth with reviewers.
+That division of work carries over to other apps I build. A catalog can describe what a player sees. A callable function can decide whether an action earns a credit. A history gives the player a way to check the result.
 
-*I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See all my published apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See my published apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).

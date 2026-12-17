@@ -19,3 +19,22 @@ for(const route of ['/', '/about/', '/software-developer-sardarshahar/',...servi
  for(const el of $('script[type="application/ld+json"]').toArray())JSON.parse($(el).text());
 }
 console.log(`Checked ${apps.length} app pages, canonical URLs, artwork, structured data and sitemap.`);
+
+// Catch a missing translation or a language switch pointing at the wrong article before deployment.
+import {allPosts, languages, postPath} from '../lib/blog.js';
+for (const post of allPosts) {
+  const path = postPath(post);
+  const page = load(readFileSync('out' + path + 'index.html', 'utf8'));
+  const canonical = 'https://ramniwas08.github.io' + path;
+  if (page('article').attr('lang') !== post.lang || page('h1').text() !== post.title ||
+      page('link[rel=canonical]').attr('href') !== canonical || !sitemap.includes(canonical)) {
+    throw Error('Invalid blog export ' + path);
+  }
+  for (const lang of ['en', 'hi']) {
+    const target = languages(post.slug)[lang];
+    if (!target || !page(`nav a[href="${target}"]`).length ||
+        page(`link[hreflang="${lang}"]`).attr('href') !== 'https://ramniwas08.github.io' + target) {
+      throw Error('Broken translation ' + lang + ' for ' + path);
+    }
+  }
+}

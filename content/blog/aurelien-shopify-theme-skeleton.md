@@ -1,59 +1,35 @@
 ---
-title: "Building Aurelien, a Shopify fashion theme on Skeleton: lessons from 94 design references and 4 QA stores"
-description: "How I'm building Aurelien, an editorial fashion theme for Shopify, on Shopify's Skeleton theme: lean architecture, no app or backend dependencies, honest demo content, and testing across four QA development stores."
+title: "What should a Shopify search page show before the first search?"
+description: "Two empty search screens, an optional gift card form and the four development stores I use to check the Aurelien fashion theme."
 date: 2026-12-16
 tags: shopify, liquid, webdev, css
 ---
 
-**Aurelien** is an editorial fashion theme for Shopify that I'm building for the Shopify Theme Store: warm ivory backgrounds, dark espresso text, serif headings and plenty of whitespace. It isn't submitted yet, so this is a build log rather than a launch post. There is a [public setup guide](https://ramniwas08.github.io/aurelien-theme-guide/) for merchants.
+Open the search page and leave the box empty. Now type a string that doesn't match a single product. Both screens have zero products. Only one shopper has tried to find anything.
 
-## Starting point: Skeleton, not a big theme
+That distinction ended up in `sections/collection.liquid` in Aurelien. Search and collections share a grid, so a single check for zero results would be tempting. It would also tell a visitor their search failed before they'd touched the keyboard.
 
-My first attempt started from Shopify's Horizon theme. It worked, but a big existing theme comes with a lot of features, settings and files you then have to understand, keep or remove. I threw that version out and started again from **Shopify's Skeleton theme**, a minimal base that follows Shopify's theme architecture and nothing else.
+## The first five collections
 
-The rule for the code is to add a file only when Shopify's architecture needs one:
+At the start of a search I give the visitor collections to explore. After an unsuccessful query I give them suggestions for trying again. The first screen has its own state, `search_start`.
 
-- Templates are JSON and only arrange sections.
-- Each section a merchant can configure is one section file, as Shopify expects.
-- Snippets are only for markup reused in more than one place.
-- Shared CSS and JavaScript live in the theme assets, not one stylesheet per section.
+Even that small row of collection links needs a rule. A merchant can have several collections set up and only one with products. I check `entry.all_products_count > 0` before counting a link towards the limit of five. Taking the first five collections and then dropping the empty ones could hide the only useful link in position six.
 
-## Designs as the source of truth
+## What the reference images left out
 
-The design set covers desktop pages, mobile pages, drawers and states: **94 AURELIEN reference images**, out of 96 reviewed (two belonged to a different brand and were set aside). The homepage is the master. Its header, colours, type, spacing, buttons and footer carry through every other template.
+I started with Horizon and moved to Skeleton. For the visual direction I kept 94 of 96 references, dropping two from a different brand. They were useful for judging how much space a photograph should take. They couldn't tell me what to submit when someone changes their mind about sending a gift card.
 
-Before writing code I audited every image and wrote down what was missing. The mockups had no designs for things like newsletter success and error states, so those use Shopify-native, accessible behaviour instead of invented screens.
+On the product page the recipient inputs stay disabled until the buyer opts in. Try entering an email and then unticking the option. Hiding the fields with CSS alone would leave the browser free to submit that address.
 
-## Version 1: no apps, no backend
+A size selector has a similar wrinkle. A blue medium that sold out and a blue medium the merchant never made both stop the sale. Only one is a real variant.
 
-To be easy to install and approve, version 1 of Aurelien uses only what Shopify and the theme provide:
+## Four stores, four different questions
 
-- No paid apps, no Shopify Plus-only features, no external backend.
-- No built-in wishlist or product comparison. Those should come from compatible apps the merchant chooses.
-- Gift cards, pickup, customer accounts, cookie consent and forms use Shopify's native features.
+- **Empty** — What can someone do before the merchant adds a catalogue?
+- **Catalog** — Can a shopper reach a populated collection even when earlier ones are empty?
+- **Variants** — Does the size picker distinguish a missing combination from a sold-out one?
+- **Mobile** — With the keyboard open, can someone edit a failed search and try again?
 
-## Demo content must stay honest
+The [Aurelien theme guide](https://ramniwas08.github.io/aurelien-theme-guide/) covers the theme setup. For a different variant problem, [Packly](https://apps.shopify.com/packly-2) lets a shopper choose a colour for each item in a pack.
 
-Mockups are full of sample claims: free shipping over a set amount, 24/7 support, reviews, a founding story. None of that is true for a real store, so the theme reads products, prices, stock, policies and contact details from the merchant's own Shopify data and settings. Unavailable variant combinations are shown differently from variants that are really sold out, and cart totals come from Shopify, not from the theme's own maths.
-
-## Testing on four QA stores
-
-One demo store hides bugs. Aurelien is tested on four development stores, each set up for a different case:
-
-| Store | What it checks |
-|---|---|
-| Empty | No products, no collections: every section needs a graceful empty state |
-| Catalog | A full catalog: collection pages, filters, pagination |
-| Variants | Many options and sold-out combinations |
-| Mobile | Phone layouts and the mobile drawer |
-
-Hosted tests covered country switching, filtering by decimal prices, changing variants, adding to cart and updating the cart. Theme Check runs on every change, and Lighthouse runs on Shopify's hosted preview of the final ZIP, because that is how the Theme Store will judge it.
-
-## What I'd do the same way again
-
-1. **Start from the smallest base** and add only what the designs need.
-2. **Audit the designs before coding**, and list missing states up front.
-3. **Test the empty store first.** It is where most themes break.
-4. **Never hard-code what the store owns:** prices, policies, contact details and claims.
-
-*I'm Ramniwas Saharan, a Shopify theme and app developer from Rajasthan, India, and the creator of [Packly](https://apps.shopify.com/packly-2). Need a custom Shopify theme or store? [Message me on WhatsApp](https://wa.me/917424891134).*
+[Send me a theme question](https://wa.me/917424891134)
