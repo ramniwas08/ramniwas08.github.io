@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:05:09.934Z",
+  "updatedAt": "2026-12-18T18:52:01.908Z",
   "listings": [
     {
       "id": "android:com.loot_hub.loot_hub",
@@ -142,7 +142,7 @@
       "summary": "CH. HRJ SR. SEC. SCHOOL, BANI brings you a state-of-the-art mobile experience to keep students, parents, and staff seamlessly connected. Empower your child's educational journey with our comprehensive, secure, ",
       "description": "CH. HRJ SR. SEC. SCHOOL, BANI brings you a state-of-the-art mobile experience to keep students, parents, and staff seamlessly connected. Empower your child's educational journey with our comprehensive, secure, and user-friendly school management application.\n\nWhether you are a parent tracking your child's progress, a student managing your schedule, or a staff member coordinating daily activities, the app brings everything you need directly to your fingertips.\n\nKey Features for Parents & Students:\n- Instant Attendance: Track daily and monthly classroom attendance with real-time push notifications.\n- Homework & Assignments: View and download daily homework assignments, projects, and learning resources assigned by teachers.\n- Smart Fee Management: View pending fee structures, past payment history, and manage fees securely without visiting the school office.\n- Online Exams & Results: Participate in online exams and view detailed academic performance reports and report cards instantly.\n- School Notice Board: Stay updated with instant alerts on school notices, circulars, holidays, and event announcements.\n- User Profile Control: Fully manage your profile details with modern account preferences, including the secure ability to disable or delete your user account directly from the app.\n\nKey Features for Staff & Teachers:\n- Classroom Attendance: Take attendance on the go with zero paperwork.\n- Homework Distribution: Create, upload, and distribute daily tasks, notes, and study material to students instantly.\n- Secure Authentication: Standardized, secure authentication to keep student data private and protected.\n\nDownload the CH HRJ School app today to join our digital campus!\n\nNote: Access to this application is restricted to registered students, parents, and staff members of CH. HRJ SR. SEC. SCHOOL, BANI. Please contact the school administration for your login credentials.",
       "category": "Education",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/91/eb/6c91ebdc-c813-e320-a6ce-2f67ece1c716/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/5f/4b/805f4ba1-0726-b27a-37a6-0dcad6a5dbb6/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/ac/d4/c3acd4f8-c5df-2abd-90f1-a6d3aa93ee3e/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-05-31_at_12.06.59.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/2d/aa/5c2daa03-fd28-61c8-4f5b-87964a012414/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-05-31_at_12.21.04.png/320x480bb.jpg",
@@ -157,14 +157,14 @@
         ]
       },
       "assetSources": {
-        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/91/eb/6c91ebdc-c813-e320-a6ce-2f67ece1c716/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/5f/4b/805f4ba1-0726-b27a-37a6-0dcad6a5dbb6/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
         "screenshots": [
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/ac/d4/c3acd4f8-c5df-2abd-90f1-a6d3aa93ee3e/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-05-31_at_12.06.59.png/320x480bb.jpg",
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/2d/aa/5c2daa03-fd28-61c8-4f5b-87964a012414/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-05-31_at_12.21.04.png/320x480bb.jpg",
           "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/45/4e/fb454e43-727a-d758-ad63-6c691a05061d/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-05-31_at_12.21.22.png/320x480bb.jpg"
         ]
       },
-      "updatedAt": "2026-12-10T07:04:56.695Z"
+      "updatedAt": "2026-12-18T18:52:01.908Z"
     },
     {
       "id": "ios:6777655450",
