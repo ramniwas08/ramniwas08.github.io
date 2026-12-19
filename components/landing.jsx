@@ -88,6 +88,7 @@ export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, 
           <p className="eyebrow">LOCATIONS</p>
           <nav aria-label="Locations" className="chips">
             <a href="/software-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>Sardarshahar</a>
+            <a href="/app-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>App developer in Sardarshahar</a>
             {cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`} aria-current={current === c.slug ? 'page' : undefined} style={{fontSize: 13, padding: '7px 13px'}}>{c.city}</a>)}
           </nav>
         </div>
