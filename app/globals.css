@@ -229,7 +229,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:44px;position:relative;z-index:2}
 
 /* ── Footer ── */
-.footer{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-top:70px;padding-bottom:40px;border-top:1px solid var(--line)}
+.footer{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;padding-top:70px;padding-bottom:40px;border-top:1px solid var(--line)}
 .footer-brand p{max-width:300px;margin-top:18px;font-size:14px}
 .socials{display:flex;gap:8px;margin-top:22px}
 .socials a{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line2);color:var(--muted);transition:color .2s,border-color .2s,transform .3s var(--ease)}
@@ -285,7 +285,7 @@ main>.faq.section{border-top:1px solid var(--line)}
   .service-grid{grid-template-columns:repeat(2,1fr)}
   .client-list{grid-template-columns:repeat(3,1fr)}
   .catalog-grid{grid-template-columns:repeat(2,1fr)}
-  .footer{grid-template-columns:1fr 1fr 1fr}.footer-brand{grid-column:1/-1}
+  .footer{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}
 }
 @media (max-width:960px){
   .wrap{padding-left:24px;padding-right:24px}.section{padding:100px 24px}
