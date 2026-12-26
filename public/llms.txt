@@ -66,3 +66,10 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - Google Cloud and Firebase development: https://ramniwas.in/services/google-cloud-firebase-developer/
 - AWS cloud hosting and deployment: https://ramniwas.in/services/aws-developer/
 - Cross-platform apps are built in Flutter, not React Native.
+
+## Recent articles
+- How my developer site got named first in Google AI Mode: https://ramniwas.in/blog/ai-search-chatgpt-perplexity-google-ai-mode/
+- Moving a GitHub Pages site to a custom domain without losing Google rankings: https://ramniwas.in/blog/github-pages-custom-domain-without-losing-rankings/
+- Flutter or React Native for your startup app: https://ramniwas.in/blog/flutter-vs-react-native-for-startups/
+- Hiring a remote Flutter developer from India (US, UK, UAE, Canada, Australia): https://ramniwas.in/blog/hire-remote-flutter-developer-india-checklist/
+- Uploading files from a Flutter app to Amazon S3 with AWS Lambda: https://ramniwas.in/blog/flutter-upload-files-amazon-s3-lambda/
