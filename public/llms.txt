@@ -52,3 +52,17 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - Google Play developer page: https://play.google.com/store/apps/dev?id=6815983645397372420
 - App Store developer page: https://apps.apple.com/in/developer/ramniwas-ramniwas/id1872939489
 - Shopify App Store: https://apps.shopify.com/packly-2
+
+## More services
+- Custom mobile app development (Android and iOS): https://ramniwas.in/services/custom-mobile-app-development/
+- Backend engineering: https://ramniwas.in/services/backend-developer/
+- Node.js development: https://ramniwas.in/services/nodejs-developer/
+- Full stack development: https://ramniwas.in/services/full-stack-developer/
+- System architecture and design: https://ramniwas.in/services/system-architect/
+- SEO for business websites: https://ramniwas.in/services/seo-services/
+- AI search ranking (ChatGPT, Gemini, Perplexity, Google AI Overviews): https://ramniwas.in/services/ai-search-optimization/
+- AI development and automation: https://ramniwas.in/services/ai-developer/
+- Claude AI solutions (Claude API, agents, MCP, Claude Code): https://ramniwas.in/services/claude-ai-developer/
+- Google Cloud and Firebase development: https://ramniwas.in/services/google-cloud-firebase-developer/
+- AWS cloud hosting and deployment: https://ramniwas.in/services/aws-developer/
+- Cross-platform apps are built in Flutter, not React Native.

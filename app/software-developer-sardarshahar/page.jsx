@@ -24,7 +24,7 @@ const faqs = [
 export const metadata = {
   title: 'Software & App Developer in Sardarshahar, Churu',
   description: 'Ramniwas Saharan is a software and app developer in Sardarshahar, Churu (Rajasthan). Android & iOS apps in Flutter, websites and Shopify stores. 5 apps live. Call or WhatsApp +91 74248 91134.',
-  keywords: ['software developer in Sardarshahar', 'app developer Sardarshahar', 'software developer Churu', 'software developer in Sardar Shahar', 'web and app developer Sardarshahr', 'website developer Churu', 'Flutter developer Rajasthan', 'Ramniwas Saharan', 'Ramniwas developer', 'सरदारशहर सॉफ्टवेयर डेवलपर', 'चूरू ऐप डेवलपर'],
+  keywords: ['software developer in Sardarshahar', 'app developer Sardarshahar', 'software developer Churu', 'local software development Sardarshahar', 'local software company Churu', 'software developer in Sardar Shahar', 'web and app developer Sardarshahr', 'website developer Churu', 'Flutter developer Rajasthan', 'Ramniwas Saharan', 'Ramniwas developer', 'सरदारशहर सॉफ्टवेयर डेवलपर', 'चूरू ऐप डेवलपर'],
   alternates: {canonical: path, languages: {'en-IN': path, 'hi-IN': '/hi/'}},
   openGraph: {url: path, title: 'Ramniwas Saharan — Software & App Developer in Sardarshahar, Churu', description: 'Android & iOS apps, websites and Shopify stores, built in Sardarshahar for businesses across Rajasthan and India.'},
 };
