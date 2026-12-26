@@ -3,10 +3,10 @@ title: "Building Aurelien, a Shopify fashion theme on Skeleton: lessons from 94 
 published: false
 description: "How I'm building Aurelien, an editorial fashion theme for Shopify, on Shopify's Skeleton theme: lean architecture, no app or backend dependencies, honest demo content, and testing across four QA development stores."
 tags: shopify, liquid, webdev, css
-canonical_url: https://ramniwas08.github.io/blog/aurelien-shopify-theme-skeleton/
+canonical_url: https://ramniwas.in/blog/aurelien-shopify-theme-skeleton/
 ---
 
-**Aurelien** is an editorial fashion theme for Shopify that I'm building for the Shopify Theme Store: warm ivory backgrounds, dark espresso text, serif headings and plenty of whitespace. It isn't submitted yet, so this is a build log rather than a launch post. There is a [public setup guide](https://ramniwas08.github.io/aurelien-theme-guide/) for merchants.
+**Aurelien** is an editorial fashion theme for Shopify that I'm building for the Shopify Theme Store: warm ivory backgrounds, dark espresso text, serif headings and plenty of whitespace. It isn't submitted yet, so this is a build log rather than a launch post. There is a [public setup guide](https://ramniwas.in/aurelien-theme-guide/) for merchants.
 
 ## Starting point: Skeleton, not a big theme
 

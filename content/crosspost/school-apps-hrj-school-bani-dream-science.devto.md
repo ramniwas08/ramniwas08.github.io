@@ -3,7 +3,7 @@ title: "School apps for Indian schools: HRJ School Bani and Dream Science School
 published: false
 description: "Two school apps published on my Apple developer account: what Indian schools need in an app (attendance, homework, fees, exams, notices, transport) and how separate portals for students, parents, teachers and drivers work."
 tags: flutter, ios, education, mobile
-canonical_url: https://ramniwas08.github.io/blog/school-apps-hrj-school-bani-dream-science/
+canonical_url: https://ramniwas.in/blog/school-apps-hrj-school-bani-dream-science/
 ---
 
 Schools in Rajasthan and across India still run a lot of their day on registers, phone calls and WhatsApp groups. A school app replaces most of that with one place that parents actually open. Two of them are live on my Apple developer account: **HRJ School Bani** and **Dream Science School**.
@@ -46,4 +46,4 @@ School apps need a login, so Apple's reviewers can't see anything without test c
 
 If you run a school or coaching institute and want your own app on Android and iPhone, I build these in Flutter so one codebase covers both stores.
 
-*I'm Ramniwas Saharan, an app developer from Sardarshahar, Churu (Rajasthan). [See my school and business apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+*I'm Ramniwas Saharan, an app developer from Sardarshahar, Churu (Rajasthan). [See my school and business apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*

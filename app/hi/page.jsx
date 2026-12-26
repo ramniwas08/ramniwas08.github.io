@@ -1,6 +1,6 @@
 import {ArrowUpRight, Smartphone, ShoppingBag, Code2, Check, MapPin, Plus} from 'lucide-react';
 
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 const path = '/hi/';
 const Arrow = () => <ArrowUpRight size={17} aria-hidden="true"/>;
 

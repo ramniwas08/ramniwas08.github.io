@@ -7,7 +7,7 @@ tags: android, firebase, flutter, gamedev
 
 A player looking at a coin balance wants to know where the coins came from. As a developer, I have a second question. Which part of the system had permission to put them there?
 
-Alongside [TapCardo](https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/), I publish two smaller Android apps that illustrate those questions from different angles.
+Alongside [TapCardo](https://ramniwas.in/blog/tapcardo-flutter-rewards-app/), I publish two smaller Android apps that illustrate those questions from different angles.
 
 ## WatchCoins gives the player a history
 
@@ -52,4 +52,4 @@ Firebase Hosting also serves `app-ads.txt` for AdMob verification.
 
 That division of work carries over to other apps I build. A catalog can describe what a player sees. A callable function can decide whether an action earns a credit. A history gives the player a way to check the result.
 
-I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See my published apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).
+I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See my published apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).

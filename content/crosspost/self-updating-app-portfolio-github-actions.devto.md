@@ -3,7 +3,7 @@ title: "A developer portfolio that updates itself from Google Play, the App Stor
 published: false
 description: "How my static Next.js portfolio checks Google Play, the Apple App Store and the Shopify App Store every 30 minutes with GitHub Actions, keeps the last good data when a store fails, and only redeploys when something changed."
 tags: githubactions, nextjs, flutter, webdev
-canonical_url: https://ramniwas08.github.io/blog/self-updating-app-portfolio-github-actions/
+canonical_url: https://ramniwas.in/blog/self-updating-app-portfolio-github-actions/
 ---
 
 I publish apps in three places: Google Play, the Apple App Store and the Shopify App Store. My portfolio used to list them by hand, so it was always a little out of date: a new screenshot here, a renamed app there, a new release nobody added.
@@ -89,4 +89,4 @@ Yes. When I ship an update, the portfolio shows the new icon, screenshots and de
 
 The pattern works for any site that showcases things that live somewhere else: GitHub repos, YouTube videos, Dribbble shots, npm packages. Fetch on a schedule, keep the last good copy, and redeploy only when something changed.
 
-*I'm Ramniwas Saharan, a Flutter, Shopify and Next.js developer from Rajasthan, India. I build apps and websites for clients worldwide. [See the live catalog](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+*I'm Ramniwas Saharan, a Flutter, Shopify and Next.js developer from Rajasthan, India. I build apps and websites for clients worldwide. [See the live catalog](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*

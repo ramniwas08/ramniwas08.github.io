@@ -42,4 +42,4 @@ There was another boundary to check. The shopper's browser sends the choices in 
 
 For the 20-line cart, Rust used about one seventh as many instructions. My favourite regression case is still the cheap one. Put two ₹100 three-packs in the cart, count six shirts and check that the bill is exactly ₹200.
 
-[How Packly handles mixed colours](https://ramniwas08.github.io/packly/) · [Other projects](https://ramniwas08.github.io/) · [Ask about a cart transform](https://wa.me/917424891134)
+[How Packly handles mixed colours](https://ramniwas.in/packly/) · [Other projects](https://ramniwas.in/) · [Ask about a cart transform](https://wa.me/917424891134)

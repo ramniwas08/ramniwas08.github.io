@@ -1,7 +1,7 @@
 import {ArrowUpRight, Check, Plus} from 'lucide-react';
 import {services, cities} from '../../data/seo-pages';
 
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 const path = '/about/';
 const Arrow = () => <ArrowUpRight size={16} aria-hidden="true"/>;
 

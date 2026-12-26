@@ -10,7 +10,7 @@ const sitemap=readFileSync('out/sitemap.xml','utf8');
 for(const route of ['/', '/about/', '/software-developer-sardarshahar/','/app-developer-sardarshahar/',...services.map(s=>`/services/${s.slug}/`),...cities.map(c=>`/developer/${c.slug}/`), '/apps/',...apps.map(a=>`/apps/${a.slug}/`)]){
  const file='out'+route+'index.html';if(!existsSync(file))throw Error('Missing exported route '+route);
  const $=load(readFileSync(file,'utf8'));if($('h1').length!==1)throw Error('Expected one main heading: '+route);
- const canonical=$('link[rel=canonical]').attr('href');if(canonical!=='https://ramniwas08.github.io'+route)throw Error('Wrong canonical: '+route);
+ const canonical=$('link[rel=canonical]').attr('href');if(canonical!=='https://ramniwas.in'+route)throw Error('Wrong canonical: '+route);
  if(!sitemap.includes(canonical))throw Error('Route missing from sitemap: '+route);
  for(const el of $('img[src],script[src],link[href]').toArray()){
   const value=$(el).attr('src')||$(el).attr('href');if(!value?.startsWith('/')||value.startsWith('//'))continue;
@@ -25,15 +25,15 @@ import {allPosts, languages, postPath} from '../lib/blog.js';
 for (const post of allPosts) {
   const path = postPath(post);
   const page = load(readFileSync('out' + path + 'index.html', 'utf8'));
-  const canonical = 'https://ramniwas08.github.io' + path;
-  if (page('article').attr('lang') !== post.lang || page('h1').text() !== post.title ||
+  const canonical = 'https://ramniwas.in' + path;
+  if (page('article').attr('lang') !== post.lang || page('html').attr('lang') !== post.lang || page('h1').text() !== post.title ||
       page('link[rel=canonical]').attr('href') !== canonical || !sitemap.includes(canonical)) {
     throw Error('Invalid blog export ' + path);
   }
   for (const lang of ['en', 'hi']) {
     const target = languages(post.slug)[lang];
     if (!target || !page(`nav a[href="${target}"]`).length ||
-        page(`link[hreflang="${lang}"]`).attr('href') !== 'https://ramniwas08.github.io' + target) {
+        page(`link[hreflang="${lang}"]`).attr('href') !== 'https://ramniwas.in' + target) {
       throw Error('Broken translation ' + lang + ' for ' + path);
     }
   }

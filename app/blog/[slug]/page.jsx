@@ -1,7 +1,7 @@
 import {notFound} from 'next/navigation';
 import {allPosts, postPath, languages, getPost, renderMarkdown} from '../../../lib/blog';
 
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 export const dynamicParams = false;
 export function generateStaticParams() { return allPosts.filter(p => !p.prefix).map(p => ({slug: p.slug})); }
 

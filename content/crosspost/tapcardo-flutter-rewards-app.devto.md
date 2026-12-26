@@ -3,7 +3,7 @@ title: "Building TapCardo: a Flutter rewards app with Firebase, scratch cards an
 published: false
 description: "How TapCardo (ScratchGo on Android) is built: Flutter, Provider, Firestore, AdMob rewarded ads, Sign in with Apple, timezone-aware push notifications, and the small bugs that quietly give away coins."
 tags: flutter, firebase, mobile, android
-canonical_url: https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/
+canonical_url: https://ramniwas.in/blog/tapcardo-flutter-rewards-app/
 ---
 
 [TapCardo](https://tapcardo.com) is a free rewards app I built and publish myself. It is called **TapCardo: Gift & Rewards** on the [App Store](https://apps.apple.com/app/id6758565065) and **ScratchGo** on [Google Play](https://play.google.com/store/apps/details?id=com.scratchgo.rewards). Users play short daily activities, collect virtual coins and redeem them for gift cards. Both stores' listings describe the current rules.
@@ -60,4 +60,4 @@ Other fixes in the same pass were ordinary: initialise Firebase with `DefaultFir
 
 TapCardo is my own product, and building it is where I learned most of what I now use in client apps: Firebase security rules, ad mediation, scheduled backend jobs and getting through store review.
 
-*I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. Need an Android and iOS app built? [See my apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+*I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. Need an Android and iOS app built? [See my apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*

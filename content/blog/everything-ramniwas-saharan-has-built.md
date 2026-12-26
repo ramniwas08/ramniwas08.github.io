@@ -13,15 +13,15 @@ If you're deciding whether my experience fits your project, start with the part 
 
 With [Packly: Bundle & Pack Builder](https://apps.shopify.com/packly-2), a shopper can assemble a multipack or a pick-your-own box. A shopper chooses one size for the whole pack. A medium three-pack could include two blue shirts and a green one. At checkout, Packly breaks the bundle into its underlying Shopify variants so the right inventory counts change.
 
-I wrote about the engineering behind that step in [moving Packly's checkout functions from JavaScript to Rust](https://ramniwas08.github.io/blog/shopify-functions-javascript-to-rust/). I also built Packly's product, support and privacy pages.
+I wrote about the engineering behind that step in [moving Packly's checkout functions from JavaScript to Rust](https://ramniwas.in/blog/shopify-functions-javascript-to-rust/). I also built Packly's product, support and privacy pages.
 
-**Aurelien** covers the storefront side of my Shopify work. It's an editorial fashion theme based on Shopify's Skeleton theme. Merchants can follow the [setup guide](https://ramniwas08.github.io/aurelien-theme-guide/), and developers can read [how I built Aurelien](https://ramniwas08.github.io/blog/aurelien-shopify-theme-skeleton/).
+**Aurelien** covers the storefront side of my Shopify work. It's an editorial fashion theme based on Shopify's Skeleton theme. Merchants can follow the [setup guide](https://ramniwas.in/aurelien-theme-guide/), and developers can read [how I built Aurelien](https://ramniwas.in/blog/aurelien-shopify-theme-skeleton/).
 
 ## Giving families access to school records
 
 [HRJ School Bani](https://apps.apple.com/in/app/hrj-school-bani/id6775130586) brings attendance, homework, fees, exams and notices together for a school community. [Dream Science School](https://apps.apple.com/in/app/dream-science-school/id6777655450) includes separate portals for students, parents, teachers and drivers.
 
-My [school app write-up](https://ramniwas08.github.io/blog/school-apps-hrj-school-bani-dream-science/) looks at how those roles shape the screens a school needs.
+My [school app write-up](https://ramniwas.in/blog/school-apps-hrj-school-bani-dream-science/) looks at how those roles shape the screens a school needs.
 
 ## Building reward systems for phones
 
@@ -31,7 +31,7 @@ My [school app write-up](https://ramniwas08.github.io/blog/school-apps-hrj-schoo
 | [WatchCoins on Android](https://play.google.com/store/apps/details?id=com.watchcoins.watchcoins) | Rewarded videos, daily spins and offers with a coin history |
 | [Loot Hub on Android](https://play.google.com/store/apps/details?id=com.loot_hub.loot_hub) | Casual mini-games, daily tasks and virtual coins |
 
-I built [tapcardo.com](https://tapcardo.com) as the product site. For a closer look at the code, read [how TapCardo handles daily rewards](https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/) and [how WatchCoins and Loot Hub handle coins and games](https://ramniwas08.github.io/blog/watchcoins-loot-hub-rewards-games/).
+I built [tapcardo.com](https://tapcardo.com) as the product site. For a closer look at the code, read [how TapCardo handles daily rewards](https://ramniwas.in/blog/tapcardo-flutter-rewards-app/) and [how WatchCoins and Loot Hub handle coins and games](https://ramniwas.in/blog/watchcoins-loot-hub-rewards-games/).
 
 ## Client apps at Axis Web Art
 
@@ -39,7 +39,7 @@ I've helped ship more than ten client apps at Axis Web Art. **Heal with Lark** c
 
 ## Keeping this portfolio up to date
 
-[My portfolio](https://ramniwas08.github.io/) is a static Next.js export with GSAP animation, a Three.js hero and local search pages in English and Hindi. The app catalog refreshes from three app stores every 30 minutes. I documented [how GitHub Actions keeps that catalog current](https://ramniwas08.github.io/blog/self-updating-app-portfolio-github-actions/).
+[My portfolio](https://ramniwas.in/) is a static Next.js export with GSAP animation, a Three.js hero and local search pages in English and Hindi. The app catalog refreshes from three app stores every 30 minutes. I documented [how GitHub Actions keeps that catalog current](https://ramniwas.in/blog/self-updating-app-portfolio-github-actions/).
 
 ## Tools I work with
 
@@ -51,4 +51,4 @@ I've helped ship more than ten client apps at Axis Web Art. **Heal with Lark** c
 
 I build Android and iOS apps, Shopify apps and stores, SaaS MVPs, custom ERP systems, school software and websites. I work with clients in Sardarshahar, Churu, Jaipur and across India, and remotely in the USA, UK, UAE, Canada, Australia and Europe.
 
-[WhatsApp](https://wa.me/917424891134) or call [+91 74248 91134](tel:+917424891134). You can also email [ramniwassharan902@gmail.com](mailto:ramniwassharan902@gmail.com), visit [my portfolio](https://ramniwas08.github.io/) or browse [my GitHub profile](https://github.com/ramniwas08).
+[WhatsApp](https://wa.me/917424891134) or call [+91 74248 91134](tel:+917424891134). You can also email [ramniwassharan902@gmail.com](mailto:ramniwassharan902@gmail.com), visit [my portfolio](https://ramniwas.in/) or browse [my GitHub profile](https://github.com/ramniwas08).

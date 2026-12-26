@@ -1,6 +1,6 @@
 import {getPosts, postPath, languages} from '../../lib/blog';
 
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 const path = '/blog/';
 const title = 'Blog — Shopify, Flutter & web engineering notes | Ramniwas Saharan';
 const description = 'Engineering notes by Ramniwas Saharan, a Flutter, Shopify and Next.js developer from Rajasthan, India: Shopify Functions in Rust, GitHub Actions automation, and shipping apps.';

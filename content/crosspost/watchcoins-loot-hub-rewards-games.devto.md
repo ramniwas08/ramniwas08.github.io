@@ -3,10 +3,10 @@ title: "WatchCoins and Loot Hub: two small Android apps, and why rewards belong 
 published: false
 description: "Two of my Google Play apps, WatchCoins and Loot Hub: what they do, how Loot Hub hands out daily rewards, spins and scratch cards through callable Cloud Functions, and how it serves HTML5 mini-games from Firebase Hosting."
 tags: android, firebase, flutter, gamedev
-canonical_url: https://ramniwas08.github.io/blog/watchcoins-loot-hub-rewards-games/
+canonical_url: https://ramniwas.in/blog/watchcoins-loot-hub-rewards-games/
 ---
 
-Besides [TapCardo](https://ramniwas08.github.io/blog/tapcardo-flutter-rewards-app/), I publish two smaller apps on Google Play: **WatchCoins** and **Loot Hub**. Both use virtual coins, and both taught me something about where reward logic should live.
+Besides [TapCardo](https://ramniwas.in/blog/tapcardo-flutter-rewards-app/), I publish two smaller apps on Google Play: **WatchCoins** and **Loot Hub**. Both use virtual coins, and both taught me something about where reward logic should live.
 
 ## WatchCoins
 
@@ -61,4 +61,4 @@ Adding a game means dropping its folder next to the catalog and adding one entry
 - **A JSON catalog on hosting** is a cheap way to change app content without shipping a new build.
 - **Honest store listings** that state clearly what users get save a lot of back and forth with reviewers.
 
-*I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See all my published apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*
+*I'm Ramniwas Saharan, a Flutter and Firebase developer from Rajasthan, India. [See all my published apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).*

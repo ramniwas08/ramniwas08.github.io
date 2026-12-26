@@ -1,6 +1,6 @@
 import {getPosts,postPath} from '../../../lib/blog';
 export const dynamic = 'force-static';
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export function GET() {
   const items = getPosts().map(p => `<item><title>${esc(p.title)}</title><link>${base}${postPath(p)}</link><guid>${base}${postPath(p)}</guid><pubDate>${new Date(p.date + 'T00:00:00Z').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('');

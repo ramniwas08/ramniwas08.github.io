@@ -2,7 +2,7 @@
 
 A light, responsive developer portfolio. Built with Next.js, React, GSAP and Lenis, exported as static HTML and hosted on GitHub Pages.
 
-Live: https://ramniwas08.github.io/
+Live: https://ramniwas.in/
 
 ## Run
 
@@ -20,7 +20,7 @@ Content was checked on 10 December 2026 against Ramniwas's GitHub profile and ex
 - https://tapcardo.com/
 - https://play.google.com/store/apps/details?id=com.scratchgo.rewards
 - https://apps.apple.com/app/id6758565065
-- https://ramniwas08.github.io/aurelien-theme-guide/
+- https://ramniwas.in/aurelien-theme-guide/
 
 ## Contact
 

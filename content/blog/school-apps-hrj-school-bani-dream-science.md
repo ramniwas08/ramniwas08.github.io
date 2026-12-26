@@ -33,4 +33,4 @@ My submission checklist includes working demo credentials, review notes explaini
 
 If you're planning an app for a school or coaching institute, start with the questions your office answers every morning. Those answers make a useful first brief for an Android and iPhone app built from one Flutter codebase.
 
-I'm Ramniwas Saharan, an app developer from Sardarshahar in Churu, Rajasthan. [Browse my school and business apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).
+I'm Ramniwas Saharan, an app developer from Sardarshahar in Churu, Rajasthan. [Browse my school and business apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).

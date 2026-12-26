@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1",
-    "build": "next build",
+    "build": "next build && node scripts/set-html-lang.mjs",
+    "seo:report": "node scripts/gsc-report.mjs",
     "sync:apps": "node scripts/sync-apps.mjs",
     "test": "node --test test/*.test.mjs",
     "check:export": "node scripts/check-export.mjs"

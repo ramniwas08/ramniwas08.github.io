@@ -5,7 +5,7 @@ date: 2026-12-16
 tags: githubactions, nextjs, flutter, webdev
 ---
 
-[Commit 53f217d](https://github.com/ramniwas08/ramniwas08.github.io/commit/53f217d2d1a662161bf451f2acf80d4a515f12b1) has four additions and four deletions. The bot touched one file, `data/store-catalog.json`. On the page, the useful part of that diff was just a few words.
+[Commit 53f217d](https://github.com/ramniwas08/ramniwas.in/commit/53f217d2d1a662161bf451f2acf80d4a515f12b1) has four additions and four deletions. The bot touched one file, `data/store-catalog.json`. On the page, the useful part of that diff was just a few words.
 
 “Sell packs” became “Sell 3-packs, 6-packs and build-your-own boxes”. A shop owner could finally tell what Packly meant by a pack.
 
@@ -13,7 +13,7 @@ Two lines held the summary and description. The other two recorded when the entr
 
 ## The timestamp trap
 
-My [apps page](https://ramniwas08.github.io/apps/) is a static export. GitHub Actions schedules a check at minutes 17 and 47 past each hour. If the script stamped every record with the time it fetched it, every run would have a diff. I'd be rebuilding the entire site to announce that nothing had happened.
+My [apps page](https://ramniwas.in/apps/) is a static export. GitHub Actions schedules a check at minutes 17 and 47 past each hour. If the script stamped every record with the time it fetched it, every run would have a diff. I'd be rebuilding the entire site to announce that nothing had happened.
 
 So the script compares the listing fields first. An unchanged entry keeps its previous timestamp. A scheduled run with no catalogue changes can skip the deployment. The schedule gives the job two chances an hour to start. It doesn't promise a store edit will be live within thirty minutes.
 

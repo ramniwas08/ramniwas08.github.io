@@ -1,7 +1,7 @@
 import {ArrowUpRight, Check, MapPin, Plus} from 'lucide-react';
 import {services, cities, proof} from '../data/seo-pages';
 
-export const base = 'https://ramniwas08.github.io';
+export const base = 'https://ramniwas.in';
 const Arrow = () => <ArrowUpRight size={17} aria-hidden="true"/>;
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to discuss a project');
 

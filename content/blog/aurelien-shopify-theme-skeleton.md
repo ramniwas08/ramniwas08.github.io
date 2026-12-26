@@ -30,6 +30,6 @@ A size selector has a similar wrinkle. A blue medium that sold out and a blue me
 - **Variants** — Does the size picker distinguish a missing combination from a sold-out one?
 - **Mobile** — With the keyboard open, can someone edit a failed search and try again?
 
-The [Aurelien theme guide](https://ramniwas08.github.io/aurelien-theme-guide/) covers the theme setup. For a different variant problem, [Packly](https://apps.shopify.com/packly-2) lets a shopper choose a colour for each item in a pack.
+The [Aurelien theme guide](https://ramniwas.in/aurelien-theme-guide/) covers the theme setup. For a different variant problem, [Packly](https://apps.shopify.com/packly-2) lets a shopper choose a colour for each item in a pack.
 
 [Send me a theme question](https://wa.me/917424891134)

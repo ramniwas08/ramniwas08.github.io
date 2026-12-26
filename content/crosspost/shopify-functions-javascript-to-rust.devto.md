@@ -3,7 +3,7 @@ title: "Our Shopify cart transform failed at 20 bundles in JavaScript. Rust made
 published: false
 description: "How I measured the Shopify Functions instruction budget for Packly's bundle cart transform, why micro-optimising the JavaScript didn't help, and what porting it to Rust changed."
 tags: shopify, rust, webassembly, javascript
-canonical_url: https://ramniwas08.github.io/blog/shopify-functions-javascript-to-rust/
+canonical_url: https://ramniwas.in/blog/shopify-functions-javascript-to-rust/
 ---
 
 [Packly](https://apps.shopify.com/packly-2) is my Shopify app for selling products in packs: fixed 3-packs and 6-packs, and build-your-own boxes where the shopper picks a size and then a colour for every slot. At checkout, a **cart transform** function splits each pack line into the real variants inside it, so every colour and size comes off its own inventory and shows on the order.
@@ -94,4 +94,4 @@ The Wasm modules are bigger (71 KB and 42 KB against 5.6 KB and 3.6 KB for the J
 
 If your Shopify Function is getting close to the instruction limit, measure what drives the cost before you optimise. If it is the interpreter, no amount of clever JavaScript will save you.
 
-*I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. I build Shopify apps, stores and mobile apps for clients worldwide. [See my work](https://ramniwas08.github.io/) or [message me on WhatsApp](https://wa.me/917424891134).*
+*I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. I build Shopify apps, stores and mobile apps for clients worldwide. [See my work](https://ramniwas.in/) or [message me on WhatsApp](https://wa.me/917424891134).*

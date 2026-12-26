@@ -76,7 +76,7 @@ export default function Home() {
             <p className="aurelien-line"><span className="serif">less, but better.</span></p>
             <h3>Aurelien</h3>
             <p>A premium Shopify theme with its own setup guide and merchant support site.</p>
-            <div className="card-links"><a href="https://ramniwas08.github.io/aurelien-theme-guide/">Support site <Arrow size={15}/></a></div>
+            <div className="card-links"><a href="https://ramniwas.in/aurelien-theme-guide/">Support site <Arrow size={15}/></a></div>
           </article>
           <article className="card spot bento-clients">
             <div className="card-top"><span className="tag">Client apps · Axis Web Art</span></div>

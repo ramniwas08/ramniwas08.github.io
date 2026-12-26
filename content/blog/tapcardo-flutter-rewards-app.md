@@ -49,4 +49,4 @@ The mask now accounts for the length of that part of the address. In the same pa
 
 The most useful review question for this app has become “What happens the second time?” It catches a spin that stays unlocked, a picker that keeps coming back and a daily reward that needs to enforce its limit. For current earning and redemption rules, see the listing for your platform.
 
-I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. [Explore my apps](https://ramniwas08.github.io/apps/) or [message me on WhatsApp](https://wa.me/917424891134).
+I'm Ramniwas Saharan, a Flutter and Shopify developer from Rajasthan, India. [Explore my apps](https://ramniwas.in/apps/) or [message me on WhatsApp](https://wa.me/917424891134).

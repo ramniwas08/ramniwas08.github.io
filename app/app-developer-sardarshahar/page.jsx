@@ -1,6 +1,6 @@
 import {ArrowUpRight, Check, MapPin, Plus} from 'lucide-react';
 
-const base = 'https://ramniwas08.github.io';
+const base = 'https://ramniwas.in';
 const path = '/app-developer-sardarshahar/';
 const title = 'App Developer in Sardarshahar — Android & iOS Apps';
 const description = 'Looking for an app developer in Sardarshahar, Churu? Ramniwas Saharan builds Android and iPhone apps for shops, schools and businesses, and publishes them on Google Play and the App Store. WhatsApp +91 74248 91134.';
