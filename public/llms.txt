@@ -54,6 +54,7 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - Shopify App Store: https://apps.shopify.com/packly-2
 
 ## More services
+- Hire a Flutter developer (remote, worldwide): https://ramniwas.in/services/hire-flutter-developer/
 - Custom mobile app development (Android and iOS): https://ramniwas.in/services/custom-mobile-app-development/
 - Backend engineering: https://ramniwas.in/services/backend-developer/
 - Node.js development: https://ramniwas.in/services/nodejs-developer/
