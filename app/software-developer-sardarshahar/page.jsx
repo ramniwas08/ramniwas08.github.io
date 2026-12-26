@@ -24,7 +24,7 @@ const faqs = [
 export const metadata = {
   title: 'Software & App Developer in Sardarshahar, Churu',
   description: 'Ramniwas Saharan is a software and app developer in Sardarshahar, Churu (Rajasthan). Android & iOS apps in Flutter, websites and Shopify stores. 5 apps live. Call or WhatsApp +91 74248 91134.',
-  keywords: ['software developer in Sardarshahar', 'app developer Sardarshahar', 'software developer Churu', 'website developer Churu', 'Flutter developer Rajasthan', 'Ramniwas Saharan', 'Ramniwas developer', 'सरदारशहर सॉफ्टवेयर डेवलपर', 'चूरू ऐप डेवलपर'],
+  keywords: ['software developer in Sardarshahar', 'app developer Sardarshahar', 'software developer Churu', 'software developer in Sardar Shahar', 'web and app developer Sardarshahr', 'website developer Churu', 'Flutter developer Rajasthan', 'Ramniwas Saharan', 'Ramniwas developer', 'सरदारशहर सॉफ्टवेयर डेवलपर', 'चूरू ऐप डेवलपर'],
   alternates: {canonical: path, languages: {'en-IN': path, 'hi-IN': '/hi/'}},
   openGraph: {url: path, title: 'Ramniwas Saharan — Software & App Developer in Sardarshahar, Churu', description: 'Android & iOS apps, websites and Shopify stores, built in Sardarshahar for businesses across Rajasthan and India.'},
 };
@@ -84,7 +84,7 @@ export default function SardarshaharDeveloper() {
         <div>
           <p className="eyebrow"><MapPin size={13}/> SARDARSHAHAR · CHURU · RAJASTHAN</p>
           <h1>Software &amp; app developer in <span className="serif">Sardarshahar, Churu</span></h1>
-          <p className="detail-lead">I’m Ramniwas Saharan, a software developer from Sardarshahar. I build Android and iOS apps in Flutter, websites and Shopify stores for businesses in Sardarshahar, Churu, Jaipur and across India. Five of my apps are live on Google Play and the App Store.</p>
+          <p className="detail-lead">I’m Ramniwas Saharan, a software developer from Sardarshahar (Sardar Shahar / Sardarshahr), Churu. I build Android and iOS apps in Flutter, websites and Shopify stores for businesses in Sardarshahar, Churu, Jaipur and across India. Five of my apps are live on Google Play and the App Store.</p>
           <div className="detail-store-actions">
             <a className="button dark" href="https://wa.me/917424891134?text=Hi%20Ramniwas%2C%20I%20want%20to%20discuss%20a%20project">Chat on WhatsApp <span className="button-arrow"><Arrow/></span></a>
             <a className="text-link" href="tel:+917424891134">Call +91 74248 91134 <Arrow/></a>

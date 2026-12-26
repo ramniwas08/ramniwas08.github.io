@@ -3,7 +3,7 @@ import {ArrowUpRight, Check, MapPin, Plus} from 'lucide-react';
 const base = 'https://ramniwas.in';
 const path = '/app-developer-sardarshahar/';
 const title = 'App Developer in Sardarshahar — Android & iOS Apps';
-const description = 'Looking for an app developer in Sardarshahar, Churu? Ramniwas Saharan builds Android and iPhone apps for shops, schools and businesses, and publishes them on Google Play and the App Store. WhatsApp +91 74248 91134.';
+const description = 'Looking for an app developer in Sardarshahar (Sardar Shahar), Churu? Ramniwas Saharan builds Android and iPhone apps for shops, schools and businesses, and publishes them on Google Play and the App Store. WhatsApp +91 74248 91134.';
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to build an app. I am from Sardarshahar / Churu.');
 const Arrow = () => <ArrowUpRight size={17} aria-hidden="true"/>;
 
@@ -11,6 +11,8 @@ const Arrow = () => <ArrowUpRight size={17} aria-hidden="true"/>;
 const faqs = [
   ['Who develops mobile apps in Sardarshahar?',
    'Ramniwas Saharan is a mobile app developer based in Sardarshahar, Churu district, Rajasthan. Ramniwas has 5+ years of Flutter experience, has shipped 10+ client apps to Google Play and the App Store, and publishes apps such as TapCardo / ScratchGo, WatchCoins and Loot Hub.'],
+  ['Is there an app developer in Sardar Shahar or Sardarshahr with apps on Google Play?',
+   'Yes. Sardarshahar is also written Sardar Shahar or Sardarshahr. Ramniwas Saharan is based there (Software Developer Ramniwas, behind the Arjun Club Hospital, Sardarshahar 331403) and has published TapCardo / ScratchGo, WatchCoins, Loot Hub, HRJ School Bani and Dream Science School on Google Play and the App Store, plus the Packly app on the Shopify App Store.'],
   ['How much does it cost to make an app in Sardarshahar?',
    'The price depends on the features: an app that takes orders on WhatsApp is much less work than one with online payments, live stock and an admin panel. Send your idea on WhatsApp and I reply with a written scope, timeline and fixed quote. Store fees are separate: Google Play charges US$25 once and Apple charges US$99 a year.'],
   ['How long does it take to build an app?',
@@ -25,7 +27,7 @@ const faqs = [
 
 export const metadata = {
   title, description,
-  keywords: ['app developer in Sardarshahar', 'mobile app developer Sardarshahar', 'Android app developer Sardarshahar', 'app development Sardarshahar', 'iOS app developer Churu', 'सरदारशहर ऐप डेवलपर', 'Ramniwas Saharan'],
+  keywords: ['app developer in Sardarshahar', 'mobile app developer Sardarshahar', 'Android app developer Sardarshahar', 'app development Sardarshahar', 'iOS app developer Churu', 'app developer in Sardar Shahar', 'app developer Sardarshahr', 'mobile app developer Sardar Shahar Churu', 'सरदारशहर ऐप डेवलपर', 'Ramniwas Saharan'],
   alternates: {canonical: path},
   openGraph: {url: path, title, description},
   twitter: {card: 'summary_large_image', title, description},
@@ -40,7 +42,7 @@ const schema = {
       name: 'Mobile app development in Sardarshahar',
       serviceType: 'Android and iOS app development',
       description, url: base + path,
-      areaServed: ['Sardarshahar', 'Churu', 'Ratangarh', 'Taranagar'].map(name => ({'@type': 'City', name})),
+      areaServed: [{'@type': 'City', name: 'Sardarshahar', alternateName: ['Sardar Shahar', 'Sardarshahr', 'सरदारशहर']}, ...['Churu', 'Ratangarh', 'Taranagar'].map(name => ({'@type': 'City', name}))],
       provider: {'@type': 'ProfessionalService', '@id': base + '/software-developer-sardarshahar/#service', name: 'Software Developer Ramniwas', url: base + '/software-developer-sardarshahar/', telephone: '+917424891134', image: base + '/ramniwas-saharan.jpg', address: {'@type': 'PostalAddress', addressLocality: 'Sardarshahar', addressRegion: 'Rajasthan', addressCountry: 'IN'}},
     },
     {'@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: a}}))},
@@ -82,7 +84,7 @@ export default function SardarshaharAppDeveloper() {
         <div>
           <p className="eyebrow"><MapPin size={13}/> ANDROID &amp; IOS APPS · SARDARSHAHAR</p>
           <h1>App developer in <span className="serif">Sardarshahar</span></h1>
-          <p className="detail-lead">I’m Ramniwas Saharan, a mobile app developer from Sardarshahar in Churu district. I build Android and iPhone apps for local shops, schools and businesses, and take them all the way to Google Play and the App Store.</p>
+          <p className="detail-lead">I’m Ramniwas Saharan, a mobile app developer from Sardarshahar (also written Sardar Shahar or Sardarshahr) in Churu district. I build Android and iPhone apps for local shops, schools and businesses, and take them all the way to Google Play and the App Store.</p>
           <div className="detail-store-actions">
             <a className="button dark" href={wa}>Discuss your app on WhatsApp <span className="button-arrow"><Arrow/></span></a>
             <a className="text-link" href="tel:+917424891134">Call +91 74248 91134 <Arrow/></a>
