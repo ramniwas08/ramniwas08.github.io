@@ -675,7 +675,9 @@ export const cities = [
     keywords: ['remote Flutter developer', 'remote app developer', 'remote developer India', 'hire remote developer', 'remote mobile app developer', 'remote Shopify developer', 'remote full stack developer India', 'work with a remote developer', 'freelance remote developer', 'offshore app developer India', 'remote software developer', 'hire developer from India'],
     lead: 'Good developers don’t need to sit in your office. I have worked remotely for years: I build Flutter apps, Shopify products and SaaS for clients in any time zone, with written specs, weekly demos and a working build you can install at every milestone.',
     local: 'I write in clear English, work async in Slack, Notion, GitHub or email, and keep a few hours of overlap with UK, Europe, Middle East and Australia, plus early-morning or late-evening calls for US clients. I already publish to the global Google Play, App Store and Shopify App Store, so international payments, store review and privacy rules are familiar ground.',
-    nearby: ['United States', 'United Kingdom', 'Canada', 'Australia', 'UAE & Dubai', 'Saudi Arabia', 'Germany', 'Netherlands', 'Singapore', 'New Zealand'],
+    // Areas served remotely: shown as chips on the page and as areaServed in its schema. Add a place here to list it.
+    nearby: ['United States', 'California', 'Texas', 'New York', 'Florida', 'United Kingdom', 'London', 'Canada', 'Ontario', 'Australia', 'Sydney', 'UAE & Dubai', 'Saudi Arabia', 'Qatar', 'Germany', 'Netherlands', 'Ireland', 'Singapore', 'New Zealand',
+      'Rajasthan', 'Delhi NCR', 'Maharashtra', 'Gujarat', 'Karnataka', 'Telangana', 'Tamil Nadu', 'Haryana', 'Punjab', 'Uttar Pradesh', 'Madhya Pradesh', 'West Bengal'],
     meet: 'All work is remote: video calls on Google Meet or Zoom, async updates in Slack or email, and code in your GitHub. Invoices in USD, GBP or EUR are fine.',
     faqs: [
       ['How does remote work with you run day to day?', 'You get a written scope before work starts, a short update at the end of each working day, a demo build every week and access to the code in your GitHub from day one. Calls happen in your working hours.'],
