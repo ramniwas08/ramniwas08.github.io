@@ -3,6 +3,8 @@ title: "How my developer site got named first in Google AI Mode"
 description: "What I changed so Google AI Mode, AI Overviews and Bing name my business for local developer searches, and why Perplexity still recommends someone else."
 date: 2026-12-26
 tags: seo, ai, webdev, marketing
+cover_image: https://ramniwas.in/blog/covers/ai-search-chatgpt-perplexity-google-ai-mode.webp
+cover_alt: "Diagram of an AI search answer naming Ramniwas Saharan first, with ChatGPT, Perplexity, Google AI Mode and Bing"
 ---
 
 In December 2026 I asked Google AI Mode for the best app and software developer in Sardarshahar, Churu. The answer started with my name. A normal Google search for "app developer in Sardarshahar" put my page at number four, and the AI Overview for the same search cited it.

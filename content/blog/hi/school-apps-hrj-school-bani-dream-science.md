@@ -3,6 +3,8 @@ title: "राजस्थान में स्कूल ऐप से अभ�
 description: "भारतीय स्कूलों के लिए बने दो iPhone ऐप, HRJ School Bani और Dream Science School, में हाज़िरी, होमवर्क, फ़ीस के रिकॉर्ड और अलग-अलग लोगों के लिए जानकारी तक पहुँच की व्यवस्था।"
 date: 2026-12-16
 tags: flutter, ios, education, mobile
+cover_image: https://ramniwas.in/blog/covers/school-apps-hrj-school-bani-dream-science.webp
+cover_alt: "स्कूल ऐप के फ़ीचर: हाज़िरी, होमवर्क, फ़ीस, नोटिस, रिज़ल्ट और क्लास रूटीन"
 lang: hi
 ---
 

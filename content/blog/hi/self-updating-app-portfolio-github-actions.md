@@ -3,6 +3,8 @@ title: "Google Play, App Store और Shopify से अपने आप अप�
 description: "GitHub Actions हर 30 मिनट में मेरे Next.js पोर्टफ़ोलियो की ऐप सूची जाँचता है। स्टोर से जवाब न मिले तो पिछला सही डेटा रखता है और बदलाव मिलने पर साइट दोबारा प्रकाशित करता है।"
 date: 2026-12-16
 tags: githubactions, nextjs, flutter, webdev
+cover_image: https://ramniwas.in/blog/covers/self-updating-app-portfolio-github-actions.webp
+cover_alt: "store-catalog.json का git diff जिसमें Packly का विवरण बदला, साथ में GitHub Actions शेड्यूल"
 lang: hi
 ---
 

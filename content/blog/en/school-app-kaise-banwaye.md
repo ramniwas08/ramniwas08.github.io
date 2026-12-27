@@ -3,6 +3,8 @@ title: "Which features does a mobile app for a school or coaching centre need?"
 description: "How to assess attendance, homework, fees, notices, results and transport features in a school or coaching app in Churu, Sikar, Bikaner and across Rajasthan."
 date: 2026-12-16
 tags: hindi, education, flutter, mobile
+cover_image: https://ramniwas.in/blog/covers/school-app-kaise-banwaye.webp
+cover_alt: "Features of a school and coaching app: attendance, homework, fees, notices, results and transport for parents, teachers and admin"
 lang: en
 ---
 

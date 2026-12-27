@@ -3,6 +3,8 @@ title: "Loot Hub में कौन तय करता है कि एक �
 description: "WatchCoins में कॉइन का हिसाब, Loot Hub में Firebase के कॉल करने योग्य फ़ंक्शन से इनाम बाँटने की प्रक्रिया और JSON कैटलॉग से HTML5 गेम खोलने का तरीका।"
 date: 2026-12-16
 tags: android, firebase, flutter, gamedev
+cover_image: https://ramniwas.in/blog/covers/watchcoins-loot-hub-rewards-games.webp
+cover_alt: "WatchCoins और Loot Hub ऐप की स्क्रीन"
 lang: hi
 ---
 

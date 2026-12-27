@@ -3,6 +3,8 @@ title: "Ramniwas Saharan’s project guide for mobile, Shopify and the web"
 description: "Explore my published Flutter apps, Packly bundle builder, Aurelien fashion theme and websites, with store links and engineering notes for each project."
 date: 2026-12-16
 tags: portfolio, flutter, shopify, career
+cover_image: https://ramniwas.in/blog/covers/everything-ramniwas-saharan-has-built.webp
+cover_alt: "App icons for TapCardo, WatchCoins, Loot Hub, HRJ School and Dream Science, above the Aurelien Shopify theme"
 ---
 
 I'm Ramniwas Saharan, a developer from Sardarshahar in Rajasthan's Churu district. I started in web design in 2019 and moved into Flutter development in 2021. Today I'm a Senior Flutter Developer at Axis Web Art in Jaipur, and I take on freelance projects in India and abroad.

@@ -1,9 +1,9 @@
 // The root layout renders <html lang="en"> for every page. After the static export,
 // mark Hindi pages as lang="hi" so search engines read their language correctly.
 import {readFileSync, writeFileSync, existsSync} from 'node:fs';
-import {allPosts, postPath} from '../lib/blog.js';
+import {allPosts, postPath, pageNumbers, pageHref} from '../lib/blog.js';
 
-const hindi = ['/hi/', '/hi/blog/', ...allPosts.filter(p => p.lang === 'hi').map(postPath)];
+const hindi = ['/hi/', '/hi/blog/', ...pageNumbers('hi').map(n => pageHref('hi', n)), ...allPosts.filter(p => p.lang === 'hi').map(postPath)];
 let changed = 0;
 for (const route of hindi) {
   const file = 'out' + route + 'index.html';

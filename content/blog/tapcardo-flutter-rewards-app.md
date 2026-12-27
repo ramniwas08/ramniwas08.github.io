@@ -3,6 +3,8 @@ title: "One ad, unlimited spins and the Flutter flag behind it"
 description: "Inside TapCardo and ScratchGo, from a missing reset in a rewarded spin to Firebase reminders, country-specific gift cards and daily maths prizes."
 date: 2026-12-16
 tags: flutter, firebase, mobile, android
+cover_image: https://ramniwas.in/blog/covers/tapcardo-flutter-rewards-app.webp
+cover_alt: "Three TapCardo app screens: dashboard, refer and earn, and profile"
 ---
 
 Watching a rewarded ad in my app was supposed to unlock one extra spin. During a review pass, I found that a single ad could keep the wheel spinning indefinitely.

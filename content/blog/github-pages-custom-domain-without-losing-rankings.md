@@ -3,6 +3,8 @@ title: "Moving a GitHub Pages site to a custom domain without losing Google rank
 description: "The exact order I used to move ramniwas08.github.io to ramniwas.in: DNS records, GitHub Pages settings, HTTPS, canonicals, Search Console change of address and Bing."
 date: 2026-12-26
 tags: github, seo, dns, webdev
+cover_image: https://ramniwas.in/blog/covers/github-pages-custom-domain-without-losing-rankings.webp
+cover_alt: "DNS records for GitHub Pages and a 301 redirect from ramniwas08.github.io to ramniwas.in"
 ---
 
 My portfolio ranked on Google as `ramniwas08.github.io`, including the number one result for my own name. I wanted a proper domain, `ramniwas.in`, without throwing that away. The move took one afternoon. The order of the steps mattered more than any single step.

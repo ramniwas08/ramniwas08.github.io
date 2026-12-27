@@ -3,6 +3,8 @@ title: "What should a Shopify search page show before the first search?"
 description: "Two empty search screens, an optional gift card form and the four development stores I use to check the Aurelien fashion theme."
 date: 2026-12-16
 tags: shopify, liquid, webdev, css
+cover_image: https://ramniwas.in/blog/covers/aurelien-shopify-theme-skeleton.webp
+cover_alt: "Wireframe of a Shopify theme search page before the first search, with popular searches and recently viewed products"
 ---
 
 Open the search page and leave the box empty. Now type a string that doesn't match a single product. Both screens have zero products. Only one shopper has tried to find anything.

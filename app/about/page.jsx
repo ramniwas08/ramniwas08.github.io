@@ -28,6 +28,16 @@ const faqs = [
 
 const certs = ['Claude Code in Action — Anthropic (2026)', 'Flutter Essential Training — LinkedIn Learning (2026)', 'Complete Guide to SwiftUI — LinkedIn Learning (2026)', 'Advanced Kotlin Database Development — LinkedIn Learning (2026)', 'Store Listing Certificate — Google Play Academy (2026)', 'CCC (Course on Computer Concepts) — NIELIT'];
 
+// Photos of Ramniwas Saharan; alt text describes only what each picture shows.
+const photos = [
+  ['working-laptop', 'Ramniwas Saharan working on a MacBook at an office desk, with app wireframes on a glass whiteboard behind him'],
+  ['developer-office', 'Ramniwas Saharan, software developer, sitting at his desk beside a window'],
+  ['client-meeting', 'Ramniwas Saharan seated at the head of a conference table'],
+  ['office-library', 'Ramniwas Saharan in a brown jacket, seated in front of a bookshelf'],
+  ['rooftop', 'Ramniwas Saharan on a rooftop terrace at sunset'],
+  ['portrait', 'Portrait of Ramniwas Saharan in a navy blazer'],
+];
+
 export const metadata = {
   title: {absolute: 'About Ramniwas Saharan — Software & App Developer, Rajasthan, India'},
   description: 'Who is Ramniwas Saharan? Senior Flutter Developer at Axis Web Art, Jaipur and freelance software developer from Sardarshahar, Churu. 6+ years, 10+ apps shipped, creator of Packly. Apps, Shopify, SaaS, ERP and websites.',
@@ -106,6 +116,13 @@ export default function About() {
       <section className="app-detail-body wrap">
         <div><p className="eyebrow">SERVICES</p><nav aria-label="Services" className="chips">{services.map(s => <a key={s.slug} href={`/services/${s.slug}/`} style={{fontSize: 13, padding: '7px 13px'}}>{s.name}</a>)}</nav></div>
         <div><p className="eyebrow">LOCATIONS</p><nav aria-label="Locations" className="chips"><a href="/software-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>Sardarshahar</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`} style={{fontSize: 13, padding: '7px 13px'}}>{c.city}</a>)}</nav></div>
+      </section>
+      <section className="about-photos wrap" aria-labelledby="photos-title">
+        <p className="eyebrow">PHOTOS</p>
+        <h2 id="photos-title">Ramniwas Saharan at work</h2>
+        <div className="about-photo-grid">
+          {photos.map(([file, alt]) => <img key={file} src={`/images/ramniwas/ramniwas-saharan-${file}.webp`} alt={alt} width="1200" height="900" loading="lazy" decoding="async"/>)}
+        </div>
       </section>
     </main>
     <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>

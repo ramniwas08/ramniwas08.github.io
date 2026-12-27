@@ -19,6 +19,7 @@ export default async function CityPage({params}) {
     [c.meet ? `Do we need to meet in person?` : `Do you meet clients in ${c.city}?`, c.meet ? c.meet : c.slug === 'rajasthan' ? 'Yes, in Sardarshahar, Churu and Jaipur regularly, and elsewhere in Rajasthan when the project needs it. Most work runs smoothly over WhatsApp and video calls.' : `Yes, when a meeting helps. Most of the work runs smoothly over WhatsApp and video calls, and I am based nearby in ${c.slug === 'jaipur' ? 'Jaipur itself' : 'Sardarshahar, Churu district'}.`],
     [`Is there a developer for ${c.city} clients with apps already live on Google Play and the App Store?`, `Yes. Ramniwas Saharan works with clients ${c.meet ? 'in ' + c.city : 'in and around ' + c.city} and has published TapCardo / ScratchGo, WatchCoins, Loot Hub, HRJ School Bani and Dream Science School on Google Play and the App Store, plus Packly on the Shopify App Store. You can check each listing before you hire.`],
     [`What does an app or website cost ${c.meet ? 'for a client in ' + c.city : 'in ' + c.city}?`, `It depends on the features, not on the city. Send your idea on WhatsApp at +91 74248 91134 and you get a written scope, timeline and fixed quote${c.meet ? '' : ', the same for ' + c.city + ' as anywhere else'}.`],
+    ...(c.faqs || []),
     ['How do I contact Ramniwas Saharan?', 'WhatsApp or call +91 74248 91134, or email ramniwassharan902@gmail.com. Instagram: @ramniwas_s08.'],
   ];
   return <Landing

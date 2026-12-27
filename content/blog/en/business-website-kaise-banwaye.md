@@ -3,6 +3,8 @@ title: "How to build a business website customers can find on Google in Sardarsh
 description: "A practical guide to domains, hosting, WhatsApp buttons, Google Business Profile and local SEO for shops, clinics, hotels and other businesses in Sardarshahar, Churu and Rajasthan."
 date: 2026-12-16
 tags: hindi, webdev, seo, smallbusiness
+cover_image: https://ramniwas.in/blog/covers/business-website-kaise-banwaye.webp
+cover_alt: "Diagram of a local Google search result for a shop in Sardarshahar with map pin, reviews and call buttons"
 lang: en
 ---
 

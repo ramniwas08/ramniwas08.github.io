@@ -3,6 +3,8 @@ title: "What parents need from a school app in Rajasthan"
 description: "A look at attendance, homework, fee records and role-based access in two iPhone apps for Indian schools, HRJ School Bani and Dream Science School."
 date: 2026-12-16
 tags: flutter, ios, education, mobile
+cover_image: https://ramniwas.in/blog/covers/school-apps-hrj-school-bani-dream-science.webp
+cover_alt: "Features of a school app: attendance, homework, fees, notices, results and class routine for parents, teachers and admin"
 ---
 
 Did my child reach school this morning? Has the office recorded last week's fee payment? What homework is due tomorrow?

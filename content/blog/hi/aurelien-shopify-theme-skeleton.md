@@ -3,6 +3,8 @@ title: "Skeleton पर बनी Shopify फ़ैशन थीम Aurelien क
 description: "Aurelien के लिए मैंने Shopify की Skeleton थीम कैसे चुनी, ऐप और अलग बैकएंड पर निर्भरता कैसे हटाई और चार स्टोर पर क्या जाँचा।"
 date: 2026-12-16
 tags: shopify, liquid, webdev, css
+cover_image: https://ramniwas.in/blog/covers/aurelien-shopify-theme-skeleton.webp
+cover_alt: "पहली सर्च से पहले Shopify थीम का सर्च पेज: लोकप्रिय सर्च और हाल में देखे गए प्रोडक्ट"
 lang: hi
 ---
 

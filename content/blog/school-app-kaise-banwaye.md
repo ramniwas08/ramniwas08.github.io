@@ -3,6 +3,8 @@ title: "स्कूल और कोचिंग के लिए मोबा�
 description: "स्कूल या कोचिंग सेंटर के लिए ऐप में attendance, होमवर्क, फ़ीस, नोटिस, रिज़ल्ट और ट्रांसपोर्ट जैसे कौन से फ़ीचर्स चाहिए। चूरू, सीकर, बीकानेर और राजस्थान के स्कूलों के लिए गाइड।"
 date: 2026-12-16
 tags: hindi, education, flutter, mobile
+cover_image: https://ramniwas.in/blog/covers/school-app-kaise-banwaye.webp
+cover_alt: "स्कूल और कोचिंग ऐप के फ़ीचर: हाज़िरी, होमवर्क, फ़ीस, नोटिस, रिज़ल्ट और ट्रांसपोर्ट"
 lang: hi
 ---
 

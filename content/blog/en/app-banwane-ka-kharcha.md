@@ -3,6 +3,8 @@ title: "How much does a mobile app cost? A guide to Android and iPhone developme
 description: "What affects the cost of building an app, how much Google Play and the App Store charge, and what to ask an app developer in Sardarshahar, Churu or anywhere in India."
 date: 2026-12-16
 tags: hindi, flutter, android, ios
+cover_image: https://ramniwas.in/blog/covers/app-banwane-ka-kharcha.webp
+cover_alt: "TapCardo and WatchCoins app screens next to Google Play ($25 once) and App Store ($99 a year) fees"
 lang: en
 ---
 

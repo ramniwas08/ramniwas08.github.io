@@ -3,6 +3,8 @@ title: "20 बंडल पर हमारा JavaScript कार्ट ट्
 description: "Packly के बंडल कार्ट ट्रांसफ़ॉर्म में मैंने Shopify Functions के निर्देश गिने, JavaScript में छोटे बदलाव आज़माए और फिर Rust पर जाने का असर मापा।"
 date: 2026-12-16
 tags: shopify, rust, webassembly, javascript
+cover_image: https://ramniwas.in/blog/covers/shopify-functions-javascript-to-rust.webp
+cover_alt: "20 लाइन वाले कार्ट में JavaScript के 1.23 करोड़ और Rust के 17 लाख instructions का चार्ट"
 lang: hi
 ---
 

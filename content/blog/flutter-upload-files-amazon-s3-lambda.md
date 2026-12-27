@@ -3,6 +3,8 @@ title: "Uploading files from a Flutter app to Amazon S3 with AWS Lambda"
 description: "A safe pattern for Flutter file uploads: AWS Lambda checks the user and returns a short-lived presigned URL, and the app uploads straight to Amazon S3 without storing AWS keys."
 date: 2026-12-26
 tags: flutter, aws, s3, serverless
+cover_image: https://ramniwas.in/blog/covers/flutter-upload-files-amazon-s3-lambda.webp
+cover_alt: "Flow diagram: Flutter app asks AWS Lambda for a presigned URL, then uploads the file straight to Amazon S3"
 ---
 
 I have used Amazon S3 and AWS Lambda in a client meditation and music app, where the app uploads and fetches music, course content and user files. The rule that matters most: never put AWS access keys inside the app. Anyone can extract them from the build.

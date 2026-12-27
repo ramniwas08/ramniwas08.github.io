@@ -3,6 +3,8 @@ title: "Google रैंकिंग खोए बिना GitHub Pages सा�
 description: "ramniwas08.github.io से ramniwas.in पर जाने का मेरा सही क्रम: DNS रिकॉर्ड, GitHub Pages सेटिंग, HTTPS, canonical, Search Console का change of address और Bing।"
 date: 2026-12-26
 tags: github, seo, dns, webdev
+cover_image: https://ramniwas.in/blog/covers/github-pages-custom-domain-without-losing-rankings.webp
+cover_alt: "GitHub Pages के DNS रिकॉर्ड और ramniwas08.github.io से ramniwas.in पर 301 रीडायरेक्ट"
 lang: hi
 ---
 

@@ -3,6 +3,8 @@ title: "The four lines that changed my app portfolio"
 description: "Follow a Packly listing edit through a scheduled GitHub Actions job, a JSON diff and a static Next.js deployment."
 date: 2026-12-16
 tags: githubactions, nextjs, flutter, webdev
+cover_image: https://ramniwas.in/blog/covers/self-updating-app-portfolio-github-actions.webp
+cover_alt: "Git diff of store-catalog.json changing the Packly summary, with the GitHub Actions schedule"
 ---
 
 [Commit 53f217d](https://github.com/ramniwas08/ramniwas.in/commit/53f217d2d1a662161bf451f2acf80d4a515f12b1) has four additions and four deletions. The bot touched one file, `data/store-catalog.json`. On the page, the useful part of that diff was just a few words.

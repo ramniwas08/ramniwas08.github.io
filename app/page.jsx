@@ -1,7 +1,7 @@
 import {ArrowUpRight, ArrowRight, Smartphone, ShoppingBag, Globe, Server, PenTool, Cpu, ChartColumn, Briefcase, Layers, Cloud, Code, Search, Network, Terminal, Sparkles, Bot, MessageCircle, Mail, Phone, Instagram, Github, Linkedin, MapPin, Plus} from 'lucide-react';
-import HeroScene from '../components/hero-scene';
-import AppCatalog from '../components/app-catalog';
 import {services, cities} from '../data/seo-pages';
+import {apps} from '../data/apps';
+import {getPosts, postPath} from '../lib/blog';
 
 const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
   ['What does Ramniwas Saharan build?', 'Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of his own products.'],
@@ -15,7 +15,25 @@ const Arrow = ({size = 18}) => <ArrowUpRight size={size} aria-hidden="true"/>;
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to discuss a project');
 const icons = {'flutter-app-developer': Smartphone, 'hire-flutter-developer': Smartphone, 'android-app-developer': Smartphone, 'ios-app-developer': Smartphone, 'website-developer': Globe, 'nextjs-developer': Code, 'shopify-developer': ShoppingBag, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase, 'backend-developer': Server, 'nodejs-developer': Terminal, 'seo-services': Search, 'system-architect': Network, 'full-stack-developer': Layers, 'ai-developer': Bot, 'ai-search-optimization': Sparkles, 'claude-ai-developer': Bot, 'google-cloud-firebase-developer': Cloud, 'custom-mobile-app-development': Smartphone, 'aws-developer': Cloud};
 const stack = ['Flutter', 'Dart', 'Kotlin', 'SwiftUI', 'Shopify', 'Liquid', 'WordPress', 'WooCommerce', 'Laravel', 'PHP', 'Next.js', 'React', 'Firebase', 'GraphQL', 'MySQL', 'Figma', 'GSAP', 'Three.js', 'SQL', 'Looker Studio'];
-const stats = [[6, '+', 'Years building software'], [10, '+', 'Client apps shipped'], [5, '', 'Own apps live on stores'], [1, '', 'App on the Shopify App Store']];
+const stats = [[6, '+', 'Years in software'], [5, '+', 'Years building Flutter'], [10, '+', 'Client apps shipped'], [5, '', 'Own apps live on the stores']];
+// Homepage groups every service page under six headings, so all of them stay one click away.
+const groups = [
+  ['Mobile apps', Smartphone, 'Android and iOS from one Flutter codebase, published in your own store accounts.', ['flutter-app-developer', 'hire-flutter-developer', 'custom-mobile-app-development', 'android-app-developer', 'ios-app-developer']],
+  ['Shopify', ShoppingBag, 'Stores, themes and apps, from the developer behind Packly on the Shopify App Store.', ['shopify-developer']],
+  ['Websites', Globe, 'Fast business websites that load quickly and show up on Google.', ['website-developer', 'web-designer', 'nextjs-developer', 'wordpress-developer']],
+  ['Backend & cloud', Server, 'APIs, admin panels and the servers behind your app.', ['backend-developer', 'laravel-developer', 'nodejs-developer', 'full-stack-developer', 'system-architect', 'aws-developer', 'google-cloud-firebase-developer']],
+  ['Business software', Layers, 'ERP, SaaS products and dashboards built around how you work.', ['software-developer', 'erp-software-developer', 'saas-developer', 'data-analyst', 'freelance-developer']],
+  ['AI & search', Sparkles, 'AI features that save real time, and SEO for Google and AI answers.', ['ai-developer', 'claude-ai-developer', 'seo-services', 'ai-search-optimization']],
+].map(([title, Icon, text, slugs]) => ({title, Icon, text, items: slugs.map(slug => services.find(s => s.slug === slug) || (() => { throw Error('Unknown service ' + slug); })())}));
+const grouped = new Set(groups.flatMap(g => g.items.map(s => s.slug)));
+const ungrouped = services.filter(s => !grouped.has(s.slug));
+if (ungrouped.length) throw Error('Add these services to a homepage group: ' + ungrouped.map(s => s.slug).join(', '));
+const steps = [
+  ['01', 'A short call', 'On WhatsApp or video. You explain the idea; I ask about users, budget and deadline.'],
+  ['02', 'Written scope', 'Screens, features, timeline and a fixed price in writing, before any payment.'],
+  ['03', 'Weekly builds', 'A working build you can install every week, with code in your GitHub from day one.'],
+  ['04', 'Launch & support', 'Store release in your accounts, then updates, fixes and new features.'],
+];
 const timeline = [
   ['2021 — Now', 'Senior Flutter Developer', 'Axis Web Art Pvt. Ltd., Jaipur', 'Lead the mobile team and own 10+ client apps end-to-end: design, architecture, Laravel / Shopify backends, testing and store release.'],
   ['2021', 'Flutter Developer', 'Vast Web India, Jaipur', 'Moved into mobile: cross-platform Flutter apps with REST API integrations.'],
@@ -29,26 +47,30 @@ export default function Home() {
     <a className="skip" href="#main">Skip to content</a>
     <header className="header">
       <a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a>
-      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#apps">Apps</a><a href="#services">Services</a><a href="#about">About</a><a href="/blog/">Blog</a></nav>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="/apps/">Apps</a><a href="#services">Services</a><a href="#about">About</a><a href="/blog/">Blog</a></nav>
       <a href="#contact" className="nav-cta">Let’s talk <Arrow size={16}/></a>
     </header>
 
     <main id="main">
       <section className="hero">
-        <div className="hero-glow" aria-hidden="true"/>
         <div className="hero-grid-bg" aria-hidden="true"/>
-        <HeroScene/>
-        <div className="wrap hero-inner" data-hero>
-          <p className="pill"><span className="pulse"/> Available for freelance projects</p>
-          <h1><span className="h1-kicker">Ramniwas Saharan — software &amp; app developer</span>Apps, stores &amp; software that <span className="grad">actually ship.</span></h1>
-          <p className="intro">Senior Flutter developer from Sardarshahar, Churu, working in Jaipur. 6+ years building Android &amp; iOS apps, Shopify stores and apps, WordPress &amp; Next.js websites, Laravel backends, ERP &amp; SaaS products — for clients in India and worldwide.</p>
-          <div className="hero-actions">
-            <a className="button primary" href={wa}>Start a project <span className="button-arrow"><Arrow size={17}/></span></a>
-            <a className="button ghost" href="#work">See my work <ArrowRight size={17}/></a>
+        <div className="wrap hero-split">
+          <div className="hero-copy" data-hero>
+            <p className="pill"><span className="pulse"/> Available for freelance &amp; remote projects</p>
+            <h1><span className="h1-kicker">Ramniwas Saharan — software &amp; app developer</span>Apps, stores &amp; software that <span className="grad">actually ship.</span></h1>
+            <p className="intro">Senior Flutter developer from Sardarshahar, Rajasthan. I build Android &amp; iOS apps, Shopify stores and apps, websites and backends for clients in India and worldwide, and take them all the way to the stores.</p>
+            <div className="hero-actions">
+              <a className="button primary" href={wa}>Start a project <span className="button-arrow"><Arrow size={17}/></span></a>
+              <a className="button ghost" href="#work">See my work <ArrowRight size={17}/></a>
+            </div>
+            <dl className="stats">{stats.map(([n, s, label]) => <div key={label}><dt><span data-count={n}>{n}</span>{s}</dt><dd>{label}</dd></div>)}</dl>
           </div>
-          <dl className="stats">{stats.map(([n, s, label]) => <div key={label}><dt><span data-count={n}>{n}</span>{s}</dt><dd>{label}</dd></div>)}</dl>
+          <figure className="hero-portrait">
+            <img src="/images/ramniwas/ramniwas-saharan-working-laptop.webp" alt="Ramniwas Saharan working on a MacBook at an office desk, with app wireframes on a glass whiteboard behind him" width="1200" height="900" fetchPriority="high" decoding="async"/>
+            <figcaption className="hero-badge hero-badge-top"><strong>10+ apps</strong><span>live on Google Play &amp; App Store</span></figcaption>
+            <figcaption className="hero-badge hero-badge-bottom"><img src="/store-assets/shopify-packly-2-icon.jpg" alt="" width="36" height="36"/><span><strong>Packly</strong> on the Shopify App Store</span></figcaption>
+          </figure>
         </div>
-        <a className="scroll-hint" href="#work" aria-label="Scroll to work"><span/></a>
       </section>
 
       <div className="marquee" aria-label="Technologies I work with"><div className="marquee-track">{[...stack, ...stack].map((t, i) => <span key={i} aria-hidden={i >= stack.length}>{t}<i>✦</i></span>)}</div></div>
@@ -86,11 +108,27 @@ export default function Home() {
         </div>
       </section>
 
-      <AppCatalog compact/>
+      <section className="wrap apps-strip" id="apps" data-reveal>
+        <p className="eyebrow">More apps live on the stores</p>
+        <div className="apps-strip-row">
+          {apps.map(app => <a key={app.slug} href={`/apps/${app.slug}/`} className="apps-strip-item"><img src={app.icon} alt={`${app.name} app icon`} width="56" height="56" loading="lazy"/><span>{app.name}</span></a>)}
+          <a href="/apps/" className="apps-strip-all">All apps <ArrowRight size={16}/></a>
+        </div>
+      </section>
 
       <section className="section wrap" id="services">
         <div className="section-heading" data-reveal><div><p className="eyebrow">02 — Services</p><h2>One developer. <span className="serif">The whole stack.</span></h2></div><p>Apps, websites, stores, ERP, SaaS, backends and reports — one person to talk to, in English or Hindi.</p></div>
-        <div className="service-grid" data-stagger>{services.map((s, i) => { const Icon = icons[s.slug]; return <a key={s.slug} href={`/services/${s.slug}/`} className="card spot service-card"><span className="service-icon"><Icon size={22} strokeWidth={1.6}/></span><span className="service-num">{String(i + 1).padStart(2, '0')}</span><h3>{s.name}</h3><p>{s.lead.split('. ')[0]}.</p><div className="chips">{s.stack.slice(0, 4).map(c => <span key={c}>{c}</span>)}</div><span className="service-more">Learn more <ArrowRight size={15}/></span></a>; })}</div>
+        <div className="service-groups" data-stagger>{groups.map(({title, Icon, text, items}) => <article key={title} className="card spot service-group">
+          <span className="service-icon"><Icon size={22} strokeWidth={1.6}/></span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+          <ul>{items.map(s => <li key={s.slug}><a href={`/services/${s.slug}/`}>{s.name}<ArrowUpRight size={15}/></a></li>)}</ul>
+        </article>)}</div>
+      </section>
+
+      <section className="section wrap process" id="process">
+        <div className="section-heading" data-reveal><div><p className="eyebrow">03 — How it works</p><h2>Clear steps. <span className="serif">No surprises.</span></h2></div><p>The same four steps for an app, a Shopify store or a website.</p></div>
+        <ol className="process-steps" data-stagger>{steps.map(([n, t, d]) => <li key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p></li>)}</ol>
       </section>
 
       <section className="section wrap about" id="about">
@@ -99,7 +137,7 @@ export default function Home() {
           <div className="photo-badge"><MapPin size={14}/> Sardarshahar · Jaipur</div>
         </div>
         <div>
-          <div data-reveal><p className="eyebrow">03 — About</p><h2>Design eye. <span className="serif">Engineer’s hands.</span></h2>
+          <div data-reveal><p className="eyebrow">04 — About</p><h2>Design eye. <span className="serif">Engineer’s hands.</span></h2>
             <p className="large-copy">I’m Ramniwas, a developer who likes making complicated things feel simple.</p>
             <p>I started in 2019 as a web designer, moved into Flutter in 2021, and today lead the mobile team at Axis Web Art in Jaipur. Alongside client work I build my own products through Saharan Digital Studio — the same hands-on approach every time: understand the problem, make the interface clear, and carry the details through to launch.</p>
           </div>
@@ -109,14 +147,23 @@ export default function Home() {
       </section>
 
       <section className="section wrap locations" data-reveal>
-        <p className="eyebrow">04 — Where I work</p>
+        <p className="eyebrow">05 — Where I work</p>
         <h2>Based in Rajasthan. <span className="serif">Building for the world.</span></h2>
         <nav className="city-row" aria-label="Locations"><a href="/software-developer-sardarshahar/"><MapPin size={15}/> Sardarshahar</a><a href="/app-developer-sardarshahar/"><MapPin size={15}/> App developer in Sardarshahar</a><a href="/hi/" hrefLang="hi"><MapPin size={15}/> सरदारशहर (हिंदी)</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}><MapPin size={15}/> {c.city}</a>)}<span>· remote clients in USA, UK, UAE, Australia &amp; more</span></nav>
       </section>
 
+      <section className="section wrap latest-posts">
+        <div className="section-heading" data-reveal><div><p className="eyebrow">06 — From the blog</p><h2>Notes from <span className="serif">real projects.</span></h2></div><a className="text-link" href="/blog/">All articles <Arrow size={16}/></a></div>
+        <div className="latest-grid" data-stagger>{getPosts('en').slice(0, 3).map(p => <a key={p.slug} href={postPath(p)} className="latest-card">
+          {p.cover && <img src={p.cover} alt={p.coverAlt} width="1200" height="675" loading="lazy" decoding="async"/>}
+          <time dateTime={p.date}>{p.date}</time>
+          <h3>{p.title}</h3>
+        </a>)}</div>
+      </section>
+
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(faqSchema).replace(/</g, '\\u003c')}}/>
       <section className="faq section wrap">
-        <div data-reveal><p className="eyebrow">05 — Quick answers</p><h2>Good to <span className="serif">know.</span></h2></div>
+        <div data-reveal><p className="eyebrow">07 — Quick answers</p><h2>Good to <span className="serif">know.</span></h2></div>
         <div data-stagger>
           <details><summary>What does Ramniwas Saharan build?<Plus size={18}/></summary><p>Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of my own products.</p></details>
           <details><summary>Is Ramniwas Saharan a freelancer or a software company?<Plus size={18}/></summary><p>I’m a freelance software, app and web developer and run Saharan Digital Studio from Sardarshahar, Churu. I take projects directly from businesses, schools, startups and agencies in India and worldwide, and I also work as a Senior Flutter Developer at Axis Web Art, Jaipur.</p></details>

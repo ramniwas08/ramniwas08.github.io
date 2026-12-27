@@ -3,6 +3,8 @@ title: "एक विज्ञापन, अनगिनत स्पिन औ�
 description: "TapCardo और ScratchGo में स्पिन के बाद फ़्लैग रीसेट करने से लेकर Firebase रिमाइंडर, देश के हिसाब से गिफ़्ट कार्ड और रोज़ की गणित प्रतियोगिता तक का काम कैसे होता है।"
 date: 2026-12-16
 tags: flutter, firebase, mobile, android
+cover_image: https://ramniwas.in/blog/covers/tapcardo-flutter-rewards-app.webp
+cover_alt: "TapCardo ऐप की तीन स्क्रीन: डैशबोर्ड, रेफ़र एंड अर्न और प्रोफ़ाइल"
 lang: hi
 ---
 

@@ -3,6 +3,8 @@ title: "Flutter ऐप से AWS Lambda के ज़रिए Amazon S3 पर
 description: "Flutter फ़ाइल अपलोड का सुरक्षित तरीका: AWS Lambda यूज़र जाँचकर कुछ मिनट चलने वाला presigned URL देता है, और ऐप बिना AWS key रखे सीधे Amazon S3 पर अपलोड करता है।"
 date: 2026-12-26
 tags: flutter, aws, s3, serverless
+cover_image: https://ramniwas.in/blog/covers/flutter-upload-files-amazon-s3-lambda.webp
+cover_alt: "Flutter ऐप AWS Lambda से presigned URL लेता है और फ़ाइल सीधे Amazon S3 पर भेजता है"
 lang: hi
 ---
 

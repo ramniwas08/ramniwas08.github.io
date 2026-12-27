@@ -3,6 +3,8 @@ title: "Who decides what a spin pays in Loot Hub?"
 description: "How WatchCoins explains a coin balance, how Loot Hub awards prizes through Firebase callable functions and how a JSON catalog delivers HTML5 games."
 date: 2026-12-16
 tags: android, firebase, flutter, gamedev
+cover_image: https://ramniwas.in/blog/covers/watchcoins-loot-hub-rewards-games.webp
+cover_alt: "WatchCoins and Loot Hub app screens"
 ---
 
 A player looking at a coin balance wants to know where the coins came from. As a developer, I have a second question. Which part of the system had permission to put them there?

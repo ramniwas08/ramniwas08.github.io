@@ -3,6 +3,8 @@ title: "Why Packly hit the Shopify Functions limit at 20 bundles"
 description: "A cart with 20 pack lines took 12.3 million instructions in JavaScript and 1.7 million in Rust. Here’s what changed and how I checked the prices."
 date: 2026-12-16
 tags: shopify, rust, webassembly, javascript
+cover_image: https://ramniwas.in/blog/covers/shopify-functions-javascript-to-rust.webp
+cover_alt: "Bar chart: 12.3 million instructions in JavaScript versus 1.7 million in Rust for a 20-line cart, against an 11 million limit"
 ---
 
 Three shirts for ₹100. Which one costs ₹33.34?

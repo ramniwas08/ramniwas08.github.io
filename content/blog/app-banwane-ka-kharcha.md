@@ -3,6 +3,8 @@ title: "मोबाइल ऐप बनवाने में कितना �
 description: "ऐप बनवाने का खर्च किन बातों पर निर्भर करता है, Google Play और App Store की फ़ीस कितनी है, और सरदारशहर, चूरू या पूरे भारत में ऐप डेवलपर चुनते समय क्या देखें।"
 date: 2026-12-16
 tags: hindi, flutter, android, ios
+cover_image: https://ramniwas.in/blog/covers/app-banwane-ka-kharcha.webp
+cover_alt: "TapCardo और WatchCoins ऐप की स्क्रीन, साथ में Google Play ($25 एक बार) और App Store ($99 सालाना) फ़ीस"
 lang: hi
 ---
 
