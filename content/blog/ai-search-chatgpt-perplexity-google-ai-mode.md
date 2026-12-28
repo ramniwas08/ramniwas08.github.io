@@ -9,7 +9,7 @@ cover_alt: "Diagram of an AI search answer naming Ramniwas Saharan first, with C
 
 In December 2026 I asked Google AI Mode for the best app and software developer in Sardarshahar, Churu. The answer started with my name. A normal Google search for "app developer in Sardarshahar" put my page at number four, and the AI Overview for the same search cited it.
 
-Perplexity, asked the same question, recommended another local developer. Both results taught me something, so here is what I changed and what I think made the difference.
+Then I asked Perplexity the same thing, and it recommended a different local developer. Not me. That stung a bit, but it was useful. Between the two results I learned a fair amount, so here's what I changed and what I think actually made the difference.
 
 ## AI tools quote what they can crawl and check
 
@@ -34,11 +34,11 @@ My town is written Sardarshahar, Sardar Shahar and Sardarshahr. My pages only us
 
 Google's local and AI results lean heavily on the Google Business Profile. Mine had the right name and address but still linked to my old website, and it had no reviews. I updated the website link, made sure the phone number matches the site, and started asking past clients for honest reviews in their own words.
 
-I also added an `llms.txt` file: a plain summary of who I am, what I build and links to every service page. It costs nothing and gives AI crawlers a clean starting point.
+I also added an `llms.txt` file, which is just a plain text summary of who I am, what I build and where each service page lives. Will every AI tool read it? No idea. It took ten minutes and costs nothing, so it's there.
 
 ## Why Perplexity still prefers someone else
 
-The other developer's site is older and has many interlinked pages, and directories like Justdial already list local businesses. My domain was a few hours old when I checked. AI tools refresh their sources on their own schedule, and they trust names that appear in several independent places. Reviews and directory listings are the next step, not more keywords.
+Honestly, it makes sense. The other developer's site is older, has lots of interlinked pages, and directories like Justdial already list local businesses. My domain was a few hours old when I checked. AI tools refresh their sources on their own schedule, and they trust names that appear in several independent places. Reviews and directory listings are the next step, not more keywords.
 
 ## What I would tell a small business
 

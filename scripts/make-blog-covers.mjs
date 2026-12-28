@@ -153,6 +153,43 @@ const covers = {
     ${phone(230, 115, 200, A + 'tapcardo-1.jpg')}${phone(500, 115, 200, A + 'tapcardo-2.jpg')}${phone(770, 115, 200, A + 'tapcardo-3.jpg')}`],
   'watchcoins-loot-hub-rewards-games': ['amber', 'ANDROID · FIREBASE · WATCHCOINS · LOOT HUB', `
     ${phone(230, 115, 200, A + 'watchcoins-1.jpg')}${phone(500, 115, 200, A + 'loot-hub-1.jpg')}${phone(770, 115, 200, A + 'loot-hub-2.jpg')}`],
+  'flutter-app-release-checklist-google-play-app-store': ['blue', 'FLUTTER · GOOGLE PLAY · APP STORE', `
+    ${[['Google Play', ['App Bundle (.aab) + upload key', 'Closed test: 12 testers, 14 days', 'Data safety form', 'Account deletion link']], ['App Store', ['flutter build ipa + upload', 'App Privacy labels', 'In-app account deletion', 'Demo account for review']]].map(([title, rows], c) =>
+      box(150 + c * 460, 140, 430, 420) + text(185 + c * 460, 200, title, {size: 28, weight: 700}) + rows.map((r, i) =>
+        box(185 + c * 460, 240 + i * 74, 30, 30, {fill: accents.blue, stroke: accents.blue, r: 8}) + `<path d="M${192 + c * 460} ${255 + i * 74} l7 7 l12 -14" fill="none" stroke="#fff" stroke-width="4"/>` + text(232 + c * 460, 262 + i * 74, r, {size: 19})).join('')).join('')}`],
+  'flutter-shopify-storefront-api-cart-checkout': ['green', 'FLUTTER · SHOPIFY STOREFRONT API', `
+    ${box(130, 250, 230, 150)}${text(245, 315, 'Flutter app', {size: 26, weight: 700, anchor: 'middle'})}${text(245, 350, 'products & cart', {size: 18, fill: muted, anchor: 'middle'})}
+    ${box(485, 250, 230, 150)}${text(600, 307, 'Storefront API', {size: 24, weight: 700, anchor: 'middle'})}${text(600, 345, 'GraphQL', {size: 18, family: mono, fill: muted, anchor: 'middle'})}
+    ${box(840, 250, 230, 150, {fill: ink, stroke: ink})}${text(955, 315, 'Shopify', {size: 26, weight: 700, fill: '#fff', anchor: 'middle'})}${text(955, 350, 'checkout', {size: 18, fill: '#c9c9c1', anchor: 'middle'})}
+    ${arrow(365, 300, 478, 300, accents.green)}${text(422, 286, 'query', {size: 15, family: mono, anchor: 'middle'})}
+    ${arrow(720, 300, 833, 300, accents.green)}${text(777, 286, 'checkoutUrl', {size: 15, family: mono, anchor: 'middle'})}
+    ${text(600, 480, 'cartCreate → cartLinesAdd → open checkoutUrl', {size: 20, family: mono, anchor: 'middle'})}`],
+  'laravel-api-for-flutter-app-sanctum': ['amber', 'LARAVEL · SANCTUM · FLUTTER', `
+    ${box(120, 230, 250, 180)}${text(245, 305, 'Flutter app', {size: 26, weight: 700, anchor: 'middle'})}${text(245, 345, 'Bearer token', {size: 18, family: mono, fill: muted, anchor: 'middle'})}
+    ${arrow(375, 320, 518, 320, accents.amber)}
+    ${box(525, 170, 560, 300, {fill: ink, stroke: ink})}
+    ${text(560, 220, 'routes/api.php', {size: 18, family: mono, fill: '#a9a9a1'})}
+    ${text(560, 270, "POST /login → token", {size: 22, family: mono, fill: '#f4f3ee'})}
+    ${text(560, 315, "auth:sanctum", {size: 22, family: mono, fill: '#f0c490'})}
+    ${text(580, 360, "GET /orders?page=2", {size: 22, family: mono, fill: '#f4f3ee'})}
+    ${text(560, 420, '{ data, links, meta }', {size: 20, family: mono, fill: '#9fe0b0'})}`],
+  'nextjs-static-site-seo-checklist': ['grey', 'NEXT.JS · SEO · STATIC EXPORT', `
+    ${box(140, 130, 470, 430)}
+    ${['metadata + canonical', 'sitemap.xml', 'JSON-LD Person', 'hreflang en / hi', 'html lang="hi"', 'IndexNow on deploy'].map((r, i) =>
+      box(175, 165 + i * 64, 30, 30, {fill: ink, stroke: ink, r: 8}) + `<path d="M${182} ${180 + i * 64} l7 7 l12 -14" fill="none" stroke="#fff" stroke-width="4"/>` + text(222, 188 + i * 64, r, {size: 21, family: mono})).join('')}
+    ${box(650, 190, 420, 300)}
+    ${text(685, 240, 'Ramniwas Saharan', {size: 22, family: sans})}
+    ${text(685, 280, 'ramniwas.in', {size: 18, family: mono, fill: accents.green})}
+    ${text(685, 325, 'Flutter, Shopify & web developer', {size: 22, weight: 600, fill: '#1a0dab'})}
+    ${box(685, 350, 340, 14, {fill: '#eeede8', stroke: 'none', r: 7})}${box(685, 378, 290, 14, {fill: '#eeede8', stroke: 'none', r: 7})}
+    ${box(685, 420, 90, 40, {fill: ink, stroke: ink, r: 20})}${text(730, 447, '#1', {size: 20, weight: 700, fill: '#fff', anchor: 'middle'})}`],
+  'flutter-firebase-push-notifications-fcm': ['amber', 'FLUTTER · FIREBASE CLOUD MESSAGING', `
+    ${box(110, 260, 220, 140)}${text(220, 322, 'Your server', {size: 24, weight: 700, anchor: 'middle'})}${text(220, 357, 'Admin SDK', {size: 17, family: mono, fill: muted, anchor: 'middle'})}
+    ${box(470, 260, 230, 140, {fill: ink, stroke: ink})}${text(585, 322, 'FCM', {size: 30, weight: 700, fill: '#fff', anchor: 'middle'})}${text(585, 357, 'HTTP v1', {size: 17, family: mono, fill: '#c9c9c1', anchor: 'middle'})}
+    ${box(850, 150, 240, 120)}${text(970, 205, 'Android', {size: 24, weight: 700, anchor: 'middle'})}${text(970, 240, 'permission 13+', {size: 16, family: mono, fill: muted, anchor: 'middle'})}
+    ${box(850, 390, 240, 120)}${text(970, 445, 'iPhone', {size: 24, weight: 700, anchor: 'middle'})}${text(970, 480, 'via APNs', {size: 16, family: mono, fill: muted, anchor: 'middle'})}
+    ${arrow(335, 330, 463, 330, accents.amber)}
+    ${arrow(705, 300, 843, 220, accents.amber)}${arrow(705, 360, 843, 440, accents.amber)}`],
 };
 
 for (const [slug, [tone, label, body, opts]] of Object.entries(covers)) {

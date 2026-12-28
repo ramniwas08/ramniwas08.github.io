@@ -7,9 +7,11 @@ cover_image: https://ramniwas.in/blog/covers/flutter-upload-files-amazon-s3-lamb
 cover_alt: "Flow diagram: Flutter app asks AWS Lambda for a presigned URL, then uploads the file straight to Amazon S3"
 ---
 
-I have used Amazon S3 and AWS Lambda in a client meditation and music app, where the app uploads and fetches music, course content and user files. The rule that matters most: never put AWS access keys inside the app. Anyone can extract them from the build.
+I used Amazon S3 and AWS Lambda in a client's meditation and music app. The app had to upload and fetch music, course content and user files, so storage was a big part of the job.
 
-The pattern below keeps the keys on the server. A small Lambda function checks who is asking, decides where the file may go, and returns a presigned URL that works for a few minutes. The app then uploads directly to S3.
+If you take one thing from this post, take this: never put AWS access keys inside a mobile app. Anyone with a bit of patience can pull them out of the build, and then your bucket is their bucket.
+
+What I do instead keeps the keys on the server. A small Lambda function checks who's asking, decides where the file is allowed to go, and hands back a presigned URL that only works for a few minutes. The app uploads straight to S3 with it. Simple, and it scales without you thinking about it.
 
 ## How the pieces fit
 
@@ -87,7 +89,7 @@ Future<String> uploadToS3(File file, String contentType, String idToken) async {
 }
 ```
 
-Save the returned `key` in your database next to the user or the course. Do not save the presigned URL; it expires.
+Save the returned `key` in your database next to the user or the course. Not the presigned URL, that one expires in minutes and you'll be confused later about why your links are dead.
 
 ## Fetching files back
 

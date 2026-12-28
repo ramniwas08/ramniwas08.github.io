@@ -7,17 +7,19 @@ cover_image: https://ramniwas.in/blog/covers/hire-remote-flutter-developer-india
 cover_alt: "Checklist for hiring a remote Flutter developer with time zones for India, USA, UK, UAE and Australia"
 ---
 
-I work from Rajasthan with clients in India and abroad. Most of them have never met me in person. Remote work goes well when a few things are settled before the first line of code. This is the checklist I would use if I were hiring a developer myself.
+I work out of Rajasthan, and most of my clients have never met me face to face. That's normal now. What makes remote work go smoothly isn't fancy tools, it's sorting out a handful of things before anyone writes code.
 
-## 1. Look at apps that are live today
+If I were hiring a developer myself, this is what I'd check.
 
-Ask for links to apps on Google Play and the App Store, not only screenshots or a GitHub profile. A live listing shows the developer handled store review, privacy forms and real users. Install one and try it on your own phone.
+## 1. Ask for apps that are live right now
 
-Also ask what exactly they built. "Worked on" can mean anything from one screen to the whole app and backend.
+Not screenshots. Not just a GitHub profile. Links to apps on Google Play and the App Store. A live listing means the developer got through store review, filled in the privacy forms and dealt with real users. Install one and poke around on your own phone.
 
-## 2. Plan the time-zone overlap
+Then ask what *exactly* they built. "Worked on" can mean one settings screen or the entire app plus backend. Big difference.
 
-India is UTC+5:30 and does not change its clocks. That gives a predictable overlap:
+## 2. Work out the time-zone overlap
+
+India is UTC+5:30 all year, no daylight saving, which makes planning easy:
 
 | Client location | India is ahead by | A workable call time |
 |---|---|---|
@@ -27,36 +29,36 @@ India is UTC+5:30 and does not change its clocks. That gives a predictable overl
 | UAE | 1.5 hours | Almost the whole working day |
 | Sydney | India is behind by 5.5 hours (4.5 in winter) | Your afternoon, my late morning |
 
-The real advantage is the handover: you describe a change at the end of your day, and a build is waiting the next morning. Agree on one or two fixed call slots a week and written updates in between.
+People see the time difference as a problem. It's actually handy. You send a change request at the end of your day, and there's a build waiting when you wake up. Fix one or two call slots a week and keep everything else in writing.
 
-## 3. Keep every account in your name
+## 3. Every account stays in your name
 
-This is the point I see go wrong most often. Before work starts:
+Please don't skip this one:
 
-- The **Google Play** and **Apple developer** accounts belong to your company. The developer gets access, not ownership.
-- The **code** lives in a repository you own, such as GitHub or GitLab.
-- **Firebase, AWS, domains and hosting** are in your account, with the developer added as a user.
+- **Google Play** and **Apple developer** accounts belong to your company. The developer gets access, not ownership.
+- **Code** goes in a repository you own, GitHub or GitLab.
+- **Firebase, AWS, domains, hosting**: your account, developer added as a user.
 
-If you part ways later, you still have everything.
+Then if you ever part ways, nothing is held hostage.
 
-## 4. Pay by milestone, not by promise
+## 4. Pay for milestones you can install
 
-Split the project into milestones that each end with something you can install: login and the first screens, the core feature, payments, store release. A small advance to start and payment per milestone protects both sides. Get the scope, timeline and price in writing first.
+Break the project into chunks that each end with something on your phone: login and first screens, the main feature, payments, store release. A small advance, then payment per milestone. It keeps both sides honest. Get the scope, timeline and price written down before anything starts.
 
 ## 5. Ask about native code and the backend
 
-Cross-platform frameworks cover most of an app, but payments, notifications, background audio or hardware features may need Kotlin or Swift. Ask whether the developer writes native code and who builds the backend and admin panel. One person owning both usually means fewer gaps.
+Flutter covers most of an app, but payments, notifications, background audio or hardware stuff can need Kotlin or Swift. Ask if the developer writes that. And ask who's building the backend and admin panel. When one person owns both, fewer things fall through the cracks.
 
-## 6. Agree how you will communicate
+## 6. Decide how you'll talk
 
-Pick the channels upfront: WhatsApp or Slack for quick questions, a shared board for tasks, email for decisions. Ask for a short written update at a fixed time each day or week. Clear writing matters more than a perfect accent.
+Pick it upfront. WhatsApp or Slack for quick questions, a shared board for tasks, email for decisions. Ask for a short written update at a fixed time, daily or weekly. Clear writing beats a perfect accent every time.
 
-## 7. Plan for after launch
+## 7. Think about after launch
 
-Operating system updates and store policy changes arrive every year. Decide early whether you want a monthly maintenance arrangement or pay-as-needed fixes.
+Android and iOS change every year, and so do store policies. Decide early whether you want a monthly maintenance plan or just pay for fixes when they come up.
 
-## A note on cost
+## About cost
 
-Hiring in India is usually cheaper than a local hire in the US or UK, but the cheapest quote is rarely the cheapest project. Missed store requirements, a weak backend or lost account access cost far more than the difference in day rates.
+Yes, hiring in India is usually cheaper than a local hire in the US or UK. But the cheapest quote is rarely the cheapest project. A missed store requirement, a shaky backend or losing access to your own accounts will cost far more than whatever you saved on the day rate.
 
-If you are looking for a remote developer, my pages for [US clients](https://ramniwas.in/developer/usa/), the [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [Canada](https://ramniwas.in/developer/canada/) and [Australia](https://ramniwas.in/developer/australia/) explain how I work with each time zone.
+If you're looking for a remote developer, my pages for [US clients](https://ramniwas.in/developer/usa/), the [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [Canada](https://ramniwas.in/developer/canada/) and [Australia](https://ramniwas.in/developer/australia/) explain how I handle each time zone.

@@ -7,7 +7,9 @@ cover_image: https://ramniwas.in/blog/covers/github-pages-custom-domain-without-
 cover_alt: "DNS records for GitHub Pages and a 301 redirect from ramniwas08.github.io to ramniwas.in"
 ---
 
-My portfolio ranked on Google as `ramniwas08.github.io`, including the number one result for my own name. I wanted a proper domain, `ramniwas.in`, without throwing that away. The move took one afternoon. The order of the steps mattered more than any single step.
+For a long time my portfolio lived at `ramniwas08.github.io`, and it was doing fine on Google, number one for my own name. But a github.io address doesn't look great on a visiting card, so I bought `ramniwas.in`. The scary part was losing the rankings I already had.
+
+It took one afternoon. And honestly, the order of the steps mattered more than any single step, so here they are in the order I did them.
 
 ## 1. Set DNS first, and wait for it
 
@@ -21,7 +23,7 @@ GitHub Pages serves apex domains from four IP addresses. At the registrar I repl
 | A | @ | 185.199.111.153 |
 | CNAME | www | ramniwas08.github.io |
 
-Then I waited until public resolvers answered with those addresses, using `dig +short ramniwas.in A @8.8.8.8`. A brand-new `.in` domain took a few minutes to appear in the registry. If you switch the site before DNS works, GitHub redirects your old URL to a domain that does not open yet, and Google sees errors.
+Then I waited. I kept running `dig +short ramniwas.in A @8.8.8.8` until it came back with those four addresses. A fresh `.in` domain took a few minutes to show up. Don't rush this bit: switch the site before DNS works and GitHub starts redirecting your old URL to a domain that doesn't open yet. Google sees a wall of errors.
 
 ## 2. Change every URL in the code before you switch
 
@@ -50,7 +52,7 @@ Each one landed on the matching `ramniwas.in` page. Keep the old repository and 
 
 ## 5. Tell Google and Bing
 
-- **Google Search Console:** I added `ramniwas.in` as a Domain property and verified it with a DNS TXT record. The first attempt failed because Google's resolver had cached the old records; it passed a few minutes later. Then I submitted the sitemap and ran **Change of address** from the old property. Validation checks the homepage redirect and that you own both sites.
+- **Google Search Console:** I added `ramniwas.in` as a Domain property and verified it with a DNS TXT record. The first try failed, which had me worried for a minute, but it was just Google's resolver holding on to old records. Same button, few minutes later, it passed. Then I submitted the sitemap and ran **Change of address** from the old property. Validation checks the homepage redirect and that you own both sites.
 - **Bing Webmaster Tools:** I added the new site and verified it with the same `BingSiteAuth.xml` file the old site already served, then submitted the sitemap. IndexNow sends every URL to Bing on each deploy.
 - **URL Inspection:** for the most important pages I used **Request indexing**, which Google limits to about ten a day.
 
@@ -60,6 +62,6 @@ Old links still work through the redirect, but direct links are stronger. I chan
 
 ## What to expect
 
-For a few weeks Google shows a mix of old and new URLs. The old ones redirect, so visitors land in the right place either way, and rankings move over to the new domain as Google recrawls.
+For the first couple of days `site:ramniwas.in` showed zero results, which is unnerving. Then Google picked up 99 pages in about two days. Expect a few weeks of old and new URLs mixed together in results. The old ones redirect, so visitors end up in the right place either way, and the rankings shift over as Google recrawls.
 
 If you need the same move for your own site, see my [SEO services](https://ramniwas.in/services/seo-services/).
