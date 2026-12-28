@@ -9,7 +9,7 @@ cover_alt: "Features of a school app: attendance, homework, fees, notices, resul
 
 Did my child reach school this morning? Has the office recorded last week's fee payment? What homework is due tomorrow?
 
-Those three questions make a useful test for a school app. A parent should be able to answer each one without calling the office or searching a long WhatsApp conversation. For a family with two children at the same school, there's a fourth question that matters just as much. Whose record am I looking at?
+Honestly, those three questions are a better test of a school app than any feature list. A parent should be able to answer each one without calling the office or searching a long WhatsApp conversation. For a family with two children at the same school, there's a fourth question that matters just as much. Whose record am I looking at?
 
 Two apps on my Apple developer account show how the scope changes as a school brings more of its daily work onto a phone.
 

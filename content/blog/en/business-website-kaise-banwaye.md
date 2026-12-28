@@ -10,7 +10,7 @@ lang: en
 
 Two people searching for “mobile shop in Sardarshahar” might need very different things. One wants to buy a phone. The other needs a screen replaced today. If you offer both services, visitors should immediately see your opening hours, directions and a way to send their phone model for a quote.
 
-Before commissioning a website, spend a week writing down the questions people ask when they call your shop. Start your homepage with the answers you find yourself repeating.
+Here's a cheap trick before you pay anyone for a website: for one week, write down every question people ask when they call your shop. Start your homepage with the answers you find yourself repeating.
 
 ## What belongs on the first page?
 

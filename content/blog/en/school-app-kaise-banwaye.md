@@ -10,7 +10,7 @@ lang: en
 
 During a school app demo, try a small test. Register two siblings in different classes. Change the time of tomorrow’s Class 5 exam. Now open the notification on the parent’s phone. Can you tell which child’s exam has moved without calling anyone?
 
-That quick check can reveal where an announcement becomes confusing on its way from the school office to a family.
+It sounds like a silly test. It isn't. That one check shows exactly where a simple announcement gets muddled between the school office and a parent's phone.
 
 Two school apps are available through my Apple developer account, [HRJ School Bani](https://apps.apple.com/in/app/hrj-school-bani/id6775130586) and [Dream Science School](https://apps.apple.com/in/app/dream-science-school/id6777655450). When choosing an app for your own school, ask the developer to demonstrate the following tasks.
 

@@ -7,11 +7,11 @@ cover_image: https://ramniwas.in/blog/covers/tapcardo-flutter-rewards-app.webp
 cover_alt: "Three TapCardo app screens: dashboard, refer and earn, and profile"
 ---
 
-Watching a rewarded ad in my app was supposed to unlock one extra spin. During a review pass, I found that a single ad could keep the wheel spinning indefinitely.
+Watching a rewarded ad in my app was supposed to unlock one extra spin. One spin. During a review pass I found that a single ad could keep the wheel going forever. Not my proudest moment.
 
 The ad callback did its job. It set `_adSpinUnlocked = true`. The spin-complete handler never cleared that flag. Every subsequent check found a player who still qualified for an extra turn.
 
-The fix took one line in the completion handler. The regression test I'd want for it takes three steps. Watch an ad, use the extra spin, then try to spin again without watching another ad. That last tap tells you whether the fix holds.
+The fix? One line in the completion handler. Embarrassingly small. The regression test I'd want for it takes three steps. Watch an ad, use the extra spin, then try to spin again without watching another ad. That last tap tells you whether the fix holds.
 
 ## What a spin is worth
 

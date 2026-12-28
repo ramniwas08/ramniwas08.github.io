@@ -9,7 +9,7 @@ cover_alt: "App icons for TapCardo, WatchCoins, Loot Hub, HRJ School and Dream S
 
 I'm Ramniwas Saharan, a developer from Sardarshahar in Rajasthan's Churu district. I started in web design in 2019 and moved into Flutter development in 2021. Today I'm a Senior Flutter Developer at Axis Web Art in Jaipur, and I take on freelance projects in India and abroad.
 
-If you're deciding whether my experience fits your project, start with the part of your product that needs the most care. For a store selling mixed packs, that's often inventory. For a school, it's deciding who gets to see a child's records.
+If you're trying to figure out whether I'm the right fit, don't start with my tech stack. Start with the part of your product that needs the most care. For a store selling mixed packs, that's often inventory. For a school, it's deciding who gets to see a child's records.
 
 ## Selling products with several sizes and colours
 

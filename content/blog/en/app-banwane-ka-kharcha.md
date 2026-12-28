@@ -10,7 +10,7 @@ lang: en
 
 Imagine two apps for a clothing shop. In both, a customer picks a kurta, selects a size and taps “Order.” The first app opens WhatsApp with a photo of the kurta and the chosen size. The shopkeeper checks the stock and replies. In the second app, the customer pays on the spot. If that was the last kurta in that size, nobody else can buy it.
 
-The screens might look almost identical. To understand what the second app costs, ask the developer what happens if the payment goes through but the order never appears. How will the shopkeeper find out? How will the customer get a refund? The answer tells you a lot about what the quote covers.
+On screen they look almost the same. The price won't be. If you want to know why, ask the developer one awkward question: what happens if the payment goes through but the order never shows up? How will the shopkeeper find out? How will the customer get a refund? The answer tells you a lot about what the quote covers.
 
 ## How to budget for the first year
 

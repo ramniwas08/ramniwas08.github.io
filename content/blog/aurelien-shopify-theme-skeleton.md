@@ -7,7 +7,7 @@ cover_image: https://ramniwas.in/blog/covers/aurelien-shopify-theme-skeleton.web
 cover_alt: "Wireframe of a Shopify theme search page before the first search, with popular searches and recently viewed products"
 ---
 
-Open the search page and leave the box empty. Now type a string that doesn't match a single product. Both screens have zero products. Only one shopper has tried to find anything.
+Try this. Open the search page and leave the box empty. Then type something that matches nothing at all. Both screens show zero products. But only one of those shoppers actually tried to find something, and they shouldn't get the same screen.
 
 That distinction ended up in `sections/collection.liquid` in Aurelien. Search and collections share a grid, so a single check for zero results would be tempting. It would also tell a visitor their search failed before they'd touched the keyboard.
 

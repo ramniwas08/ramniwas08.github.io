@@ -9,7 +9,7 @@ cover_alt: "Git diff of store-catalog.json changing the Packly summary, with the
 
 [Commit 53f217d](https://github.com/ramniwas08/ramniwas.in/commit/53f217d2d1a662161bf451f2acf80d4a515f12b1) has four additions and four deletions. The bot touched one file, `data/store-catalog.json`. On the page, the useful part of that diff was just a few words.
 
-“Sell packs” became “Sell 3-packs, 6-packs and build-your-own boxes”. A shop owner could finally tell what Packly meant by a pack.
+“Sell packs” became “Sell 3-packs, 6-packs and build-your-own boxes”. Tiny change. But a shop owner could finally tell what Packly meant by a pack.
 
 Two lines held the summary and description. The other two recorded when the entry and the catalogue changed. Those timestamps are the easiest part of this job to get wrong.
 

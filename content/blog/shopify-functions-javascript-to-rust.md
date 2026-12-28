@@ -13,7 +13,7 @@ That last paisa mattered when I rewrote the cart transform for [Packly](https://
 
 Now change the cart quantity to two. The function should still describe **one** pack. Shopify multiplies the result by two. An earlier version multiplied first, so two packs became four.
 
-Those were the kinds of mistakes I wanted to catch before looking at a faster implementation.
+Those were exactly the kind of bugs I wanted nailed down before I even thought about making it faster.
 
 ## The cart that crossed the line
 

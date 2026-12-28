@@ -7,7 +7,7 @@ cover_image: https://ramniwas.in/blog/covers/watchcoins-loot-hub-rewards-games.w
 cover_alt: "WatchCoins and Loot Hub app screens"
 ---
 
-A player looking at a coin balance wants to know where the coins came from. As a developer, I have a second question. Which part of the system had permission to put them there?
+When a player looks at their coin balance, they want to know where the coins came from. Fair enough. As the developer, I've got a nastier question: which part of the system was allowed to put them there?
 
 Alongside [TapCardo](https://ramniwas.in/blog/tapcardo-flutter-rewards-app/), I publish two smaller Android apps that illustrate those questions from different angles.
 
