@@ -1,5 +1,6 @@
 import {ArrowUpRight, Check, Plus} from 'lucide-react';
 import {services, cities} from '../../data/seo-pages';
+import {photos, portrait} from '../../data/photos';
 
 const base = 'https://ramniwas.in';
 const path = '/about/';
@@ -28,28 +29,18 @@ const faqs = [
 
 const certs = ['Claude Code in Action — Anthropic (2026)', 'Flutter Essential Training — LinkedIn Learning (2026)', 'Complete Guide to SwiftUI — LinkedIn Learning (2026)', 'Advanced Kotlin Database Development — LinkedIn Learning (2026)', 'Store Listing Certificate — Google Play Academy (2026)', 'CCC (Course on Computer Concepts) — NIELIT'];
 
-// Photos of Ramniwas Saharan; alt text describes only what each picture shows.
-const photos = [
-  ['working-laptop', 'Ramniwas Saharan working on a MacBook at an office desk, with app wireframes on a glass whiteboard behind him'],
-  ['developer-office', 'Ramniwas Saharan, software developer, sitting at his desk beside a window'],
-  ['client-meeting', 'Ramniwas Saharan seated at the head of a conference table'],
-  ['office-library', 'Ramniwas Saharan in a brown jacket, seated in front of a bookshelf'],
-  ['rooftop', 'Ramniwas Saharan on a rooftop terrace at sunset'],
-  ['portrait', 'Portrait of Ramniwas Saharan in a navy blazer'],
-];
-
 export const metadata = {
   title: {absolute: 'About Ramniwas Saharan — Software & App Developer, Rajasthan, India'},
   description: 'Who is Ramniwas Saharan? Senior Flutter Developer at Axis Web Art, Jaipur and freelance software developer from Sardarshahar, Churu. 6+ years, 10+ apps shipped, creator of Packly. Apps, Shopify, SaaS, ERP and websites.',
   alternates: {canonical: path},
-  openGraph: {type: 'profile', url: path, title: 'About Ramniwas Saharan', description: 'Software & app developer from Rajasthan, India. Flutter, Shopify, SaaS, ERP and web.'},
-  twitter: {card: 'summary_large_image', title: 'About Ramniwas Saharan — Software & App Developer'},
+  openGraph: {type: 'profile', url: path, title: 'About Ramniwas Saharan', description: 'Software & app developer from Rajasthan, India. Flutter, Shopify, SaaS, ERP and web.', images: [{url: portrait.src, width: portrait.width, height: portrait.height, alt: portrait.alt}]},
+  twitter: {card: 'summary', title: 'About Ramniwas Saharan — Software & App Developer', images: [portrait.src]},
 };
 
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
-    {'@type': 'AboutPage', '@id': base + path, url: base + path, name: 'About Ramniwas Saharan', mainEntity: {'@id': base + '/#person'}, isPartOf: {'@id': base + '/#website'}},
+    {'@type': 'AboutPage', '@id': base + path, url: base + path, name: 'About Ramniwas Saharan', mainEntity: {'@id': base + '/#person'}, isPartOf: {'@id': base + '/#website'}, primaryImageOfPage: {'@id': base + portrait.src}, image: [portrait, ...photos].map(p => ({'@type': 'ImageObject', '@id': base + p.src, contentUrl: base + p.src, url: base + p.src, width: p.width, height: p.height, caption: p.alt, about: {'@id': base + '/#person'}}))},
     {'@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: a}}))},
     {'@type': 'BreadcrumbList', itemListElement: [
       {'@type': 'ListItem', position: 1, name: 'Ramniwas Saharan', item: base + '/'},
@@ -121,7 +112,7 @@ export default function About() {
         <p className="eyebrow">PHOTOS</p>
         <h2 id="photos-title">Ramniwas Saharan at work</h2>
         <div className="about-photo-grid">
-          {photos.map(([file, alt]) => <img key={file} src={`/images/ramniwas/ramniwas-saharan-${file}.webp`} alt={alt} width="1200" height="900" loading="lazy" decoding="async"/>)}
+          {photos.map(p => <img key={p.src} src={p.src} alt={p.alt} width={p.width} height={p.height} loading="lazy" decoding="async"/>)}
         </div>
       </section>
     </main>
