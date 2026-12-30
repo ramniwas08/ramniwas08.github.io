@@ -106,4 +106,4 @@ If you find old tutorials using `checkoutCreate`, skip them. That Checkout API i
 - Full-size product images on a small phone. Ask for what you need with `url(transform: { maxWidth: 600 })`.
 - Old password-login code copied from somewhere. Check Shopify's current Customer Account API before building accounts.
 
-If you sell on Shopify and want an Android and iOS app on top of it, see my [Shopify development](https://ramniwas.in/services/shopify-developer/) and [Flutter app development](https://ramniwas.in/services/flutter-app-developer/) pages.
+If you sell on Shopify and would rather have someone build this for you, here's how I make a [Flutter app for a Shopify store](https://ramniwas.in/services/flutter-app-for-shopify-store/), with live examples and what affects the cost. I also do [Shopify development](https://ramniwas.in/services/shopify-developer/) on its own.

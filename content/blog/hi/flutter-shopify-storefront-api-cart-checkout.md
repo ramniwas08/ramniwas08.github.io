@@ -89,4 +89,4 @@ mutation CartCreate($lines: [CartLineInput!]) {
 - **पूरे साइज़ की इमेज।** क्वेरी में `url(transform: { maxWidth: 600 })` से उतनी ही बड़ी इमेज माँगें जितनी स्क्रीन को चाहिए।
 - **गलत API पर बना लॉगिन।** ग्राहक अकाउंट के लिए पुराना पासवर्ड वाला लॉगिन कोड दोहराने से पहले Shopify का मौजूदा Customer Account API देखें।
 
-अगर आप Shopify पर बेचते हैं और उसके ऊपर Android और iOS ऐप चाहते हैं, तो मेरे [Shopify डेवलपमेंट](https://ramniwas.in/services/shopify-developer/) और [Flutter ऐप डेवलपमेंट](https://ramniwas.in/services/flutter-app-developer/) पेज देखें।
+अगर आप Shopify पर बेचते हैं और उसके ऊपर Android और iOS ऐप चाहते हैं, तो मेरा [Shopify स्टोर के लिए Flutter ऐप](https://ramniwas.in/services/flutter-app-for-shopify-store/) वाला पेज देखें। सिर्फ़ स्टोर का काम हो तो [Shopify डेवलपमेंट](https://ramniwas.in/services/shopify-developer/) पेज देखें।

@@ -32,7 +32,11 @@ export function landingSchema({path, name, description, faqs, crumb, serviceType
   };
 }
 
-export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, workTitle, work, extra, faqs, faqTitle, current}) {
+// List items are plain text or a [text, href] pair.
+const Item = ({item}) => <li><Check size={16}/>{Array.isArray(item) ? <a className="text-link" href={item[1]}>{item[0]}</a> : item}</li>;
+const itemKey = item => Array.isArray(item) ? item[1] : item;
+
+export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, workTitle, work, extra, faqs, faqTitle, current, sections = [], workNote}) {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g, '\\u003c')}}/>
     <header className="detail-header wrap"><a href="/">← Ramniwas Saharan</a><a href="https://wa.me/917424891134">WhatsApp +91 74248 91134 ↗</a></header>
@@ -68,11 +72,16 @@ export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, 
         <div>
           <p className="eyebrow">PROOF OF WORK</p>
           <h2>{workTitle}</h2>
-          <p>Every published app has its own page with screenshots and official store links.</p>
+          <p>{workNote || 'Every published app has its own page with screenshots and official store links.'}</p>
           <div className="detail-store-actions"><a className="button dark" href="/apps/">See all apps <span className="button-arrow"><Arrow/></span></a><a className="text-link" href="/packly/">Packly for Shopify <Arrow/></a></div>
         </div>
-        <div className="detail-features"><h3>Selected work</h3><ul>{[...work, ...proof.slice(0, 2)].map(t => <li key={t}><Check size={16}/>{t}</li>)}</ul></div>
+        <div className="detail-features"><h3>Selected work</h3><ul>{[...work, ...proof.slice(0, 2)].map(t => <Item key={itemKey(t)} item={t}/>)}</ul></div>
       </section>
+
+      {sections.map(s => <section key={s.title} className="app-detail-body wrap">
+        <div><p className="eyebrow">{s.eyebrow}</p><h2>{s.title}</h2><p>{s.text}</p></div>
+        <div className="detail-features"><h3>{s.listTitle}</h3><ul>{s.items.map(t => <Item key={itemKey(t)} item={t}/>)}</ul></div>
+      </section>)}
 
       <section className="faq section wrap">
         <div><p className="eyebrow">QUESTIONS</p><h2>{faqTitle}</h2></div>
