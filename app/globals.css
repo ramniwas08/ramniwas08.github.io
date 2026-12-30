@@ -408,7 +408,9 @@ main>.faq.section{border-top:1px solid var(--line)}
 .author-links{display:flex;gap:16px;flex-wrap:wrap}.author-links a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
 .about-photos{padding-top:40px;padding-bottom:80px}
 .about-photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.about-photo-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;border:1px solid var(--line2)}
+.about-photo-grid figure{margin:0}
+.about-photo-grid figcaption{margin-top:10px;font-size:13px;opacity:.7}
+.about-photo-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 25%;border-radius:20px;border:1px solid var(--line2)}
 @media (max-width:900px){.about-photo-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.author-box{flex-direction:column}.about-photo-grid{grid-template-columns:1fr}}
 

@@ -50,7 +50,7 @@ const schema = {
       name: 'Software Developer Ramniwas',
       alternateName: 'सॉफ्टवेयर डेवलपर रामनिवास',
       url: base + '/software-developer-sardarshahar/',
-      image: base + '/ramniwas-saharan.jpg',
+      image: [base + '/images/ramniwas/ramniwas-saharan-portrait.webp', base + '/ramniwas-saharan.jpg'],
       telephone: '+917424891134',
       email: 'ramniwassharan902@gmail.com',
       hasMap: maps,
@@ -104,7 +104,7 @@ export default function HindiDeveloper() {
           </div>
         </div>
         <div className="detail-icon-stage">
-          <img src="/ramniwas-saharan.jpg" alt="रामनिवास सहारण, सरदारशहर चूरू के सॉफ्टवेयर डेवलपर" width="150" height="150" style={{objectPosition: 'center 25%'}}/>
+          <img src="/images/ramniwas/ramniwas-saharan-portrait.webp" alt="रामनिवास सहारण (Ramniwas Saharan), सरदारशहर चूरू के सॉफ्टवेयर डेवलपर" width="150" height="150" style={{objectPosition: 'center 25%'}}/>
           <span>रामनिवास सहारण · सॉफ्टवेयर डेवलपर</span>
         </div>
       </section>

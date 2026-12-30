@@ -38,7 +38,7 @@ const schema = {
       name: 'Software Developer Ramniwas',
       alternateName: ['Ramniwas Saharan — Software & App Developer', 'Ramniwas Developer', 'Saharan Digital Studio'],
       url: base + path,
-      image: base + '/ramniwas-saharan.jpg',
+      image: [base + '/images/ramniwas/ramniwas-saharan-developer-office.webp', base + '/ramniwas-saharan.jpg'],
       telephone: '+917424891134',
       email: 'ramniwassharan902@gmail.com',
       address: {'@type': 'PostalAddress', streetAddress: 'Behind the Arjun Club Hospital', addressLocality: 'Sardarshahar', addressRegion: 'Rajasthan', postalCode: '331403', addressCountry: 'IN'},
@@ -92,7 +92,7 @@ export default function SardarshaharDeveloper() {
           </div>
         </div>
         <div className="detail-icon-stage">
-          <img src="/ramniwas-saharan.jpg" alt="Ramniwas Saharan, software developer in Sardarshahar" width="150" height="150" style={{objectPosition: 'center 25%'}}/>
+          <img src="/images/ramniwas/ramniwas-saharan-developer-office.webp" alt="Ramniwas Saharan, software developer in Sardarshahar" width="150" height="150" style={{objectPosition: '18% 25%'}}/>
           <span>Software Developer Ramniwas · Sardarshahar</span>
         </div>
       </section>
@@ -133,6 +133,6 @@ export default function SardarshaharDeveloper() {
         <div>{faqs.map(([q, a]) => <details key={q}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
       </section>
     </main>
-    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/app-developer-sardarshahar/">App developer in Sardarshahar</a><a href="/website-developer-sardarshahar/">Website developer in Sardarshahar</a><a href="/hi/" hrefLang="hi">हिंदी में</a><a href="/developer/churu/">App developer in Churu</a><a href="/developer/jaipur/">Jaipur</a><a href="/developer/bikaner/">Bikaner</a><a href="/developer/sikar/">Sikar</a><a href="/developer/rajasthan/">Rajasthan</a><a href="/services/freelance-developer/">All services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
+    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/app-developer-sardarshahar/">App developer in Sardarshahar</a><a href="/website-developer-sardarshahar/">Website developer in Sardarshahar</a><a href="/hi/" hrefLang="hi">हिंदी में</a><a href="/developer/churu/">App developer in Churu</a><a href="/developer/jaipur/">App developer in Jaipur</a><a href="/developer/bikaner/">Bikaner</a><a href="/developer/sikar/">Sikar</a><a href="/developer/rajasthan/">Rajasthan</a><a href="/services/freelance-developer/">All services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </>;
 }

@@ -1,19 +1,20 @@
-import {ArrowUpRight, ArrowRight, Smartphone, ShoppingBag, Globe, Server, PenTool, Cpu, ChartColumn, Briefcase, Layers, Cloud, Code, Search, Network, Terminal, Sparkles, Bot, MessageCircle, Mail, Phone, Instagram, Github, Linkedin, MapPin, Plus} from 'lucide-react';
+import {Megaphone, ArrowUpRight, ArrowRight, Smartphone, ShoppingBag, Globe, Server, PenTool, Cpu, ChartColumn, Briefcase, Layers, Cloud, Code, Search, Network, Terminal, Sparkles, Bot, MessageCircle, Mail, Phone, Instagram, Github, Linkedin, MapPin, Plus} from 'lucide-react';
 import {services, cities} from '../data/seo-pages';
 import {apps} from '../data/apps';
+import {homePhotos} from '../data/photos';
 import {getPosts, postPath} from '../lib/blog';
 
 const faqSchema = {'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
   ['What does Ramniwas Saharan build?', 'Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of his own products.'],
   ['Is Ramniwas Saharan a freelancer or a software company?', 'Ramniwas Saharan is a freelance software, app and web developer who runs Saharan Digital Studio from Sardarshahar, Churu (Rajasthan). He takes projects directly from businesses, schools, startups and agencies in India and worldwide, and also works as a Senior Flutter Developer at Axis Web Art, Jaipur.'],
-  ['Do you work with clients in Sardarshahar, Churu and Jaipur?', 'Yes. Ramniwas is from Sardarshahar in Churu district (Rajasthan, PIN 331001) and works in Jaipur. He builds apps, websites and Shopify stores for businesses and schools in Churu, Jaipur, Bikaner, Sikar and across India.'],
+  ['Do you work with clients in Sardarshahar, Churu and Jaipur?', 'Yes. Ramniwas is from Sardarshahar in Churu district (Rajasthan, PIN 331403) and works in Jaipur. He builds apps, websites and Shopify stores for businesses and schools in Churu, Jaipur, Bikaner, Sikar and across India.'],
   ['How much does an app, website or software cost?', 'It depends on the features. Send the idea on WhatsApp at +91 74248 91134 and Ramniwas replies with a clear scope, timeline and quote.'],
   ['How can we discuss a project?', 'Email ramniwassharan902@gmail.com or WhatsApp / call +91 74248 91134.'],
 ].map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text}}))};
 
 const Arrow = ({size = 18}) => <ArrowUpRight size={size} aria-hidden="true"/>;
 const wa = 'https://wa.me/917424891134?text=' + encodeURIComponent('Hi Ramniwas, I want to discuss a project');
-const icons = {'flutter-app-developer': Smartphone, 'hire-flutter-developer': Smartphone, 'android-app-developer': Smartphone, 'ios-app-developer': Smartphone, 'website-developer': Globe, 'nextjs-developer': Code, 'shopify-developer': ShoppingBag, 'flutter-app-for-shopify-store': Smartphone, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase, 'backend-developer': Server, 'nodejs-developer': Terminal, 'seo-services': Search, 'system-architect': Network, 'full-stack-developer': Layers, 'ai-developer': Bot, 'ai-search-optimization': Sparkles, 'claude-ai-developer': Bot, 'google-cloud-firebase-developer': Cloud, 'custom-mobile-app-development': Smartphone, 'aws-developer': Cloud};
+const icons = {'flutter-app-developer': Smartphone, 'hire-flutter-developer': Smartphone, 'android-app-developer': Smartphone, 'ios-app-developer': Smartphone, 'website-developer': Globe, 'nextjs-developer': Code, 'shopify-developer': ShoppingBag, 'flutter-app-for-shopify-store': Smartphone, 'wordpress-developer': Globe, 'laravel-developer': Server, 'web-designer': PenTool, 'software-developer': Cpu, 'data-analyst': ChartColumn, 'erp-software-developer': Layers, 'saas-developer': Cloud, 'freelance-developer': Briefcase, 'backend-developer': Server, 'nodejs-developer': Terminal, 'seo-services': Search, 'social-media-manager': Megaphone, 'system-architect': Network, 'full-stack-developer': Layers, 'ai-developer': Bot, 'ai-search-optimization': Sparkles, 'claude-ai-developer': Bot, 'google-cloud-firebase-developer': Cloud, 'custom-mobile-app-development': Smartphone, 'aws-developer': Cloud};
 const stack = ['Flutter', 'Dart', 'Kotlin', 'SwiftUI', 'Shopify', 'Liquid', 'WordPress', 'WooCommerce', 'Laravel', 'PHP', 'Next.js', 'React', 'Firebase', 'GraphQL', 'MySQL', 'Figma', 'GSAP', 'Three.js', 'SQL', 'Looker Studio'];
 const stats = [[6, '+', 'Years in software'], [5, '+', 'Years building Flutter'], [10, '+', 'Client apps shipped'], [5, '', 'Own apps live on the stores']];
 // Homepage groups every service page under six headings, so all of them stay one click away.
@@ -23,7 +24,7 @@ const groups = [
   ['Websites', Globe, 'Fast business websites that load quickly and show up on Google.', ['website-developer', 'web-designer', 'nextjs-developer', 'wordpress-developer']],
   ['Backend & cloud', Server, 'APIs, admin panels and the servers behind your app.', ['backend-developer', 'laravel-developer', 'nodejs-developer', 'full-stack-developer', 'system-architect', 'aws-developer', 'google-cloud-firebase-developer']],
   ['Business software', Layers, 'ERP, SaaS products and dashboards built around how you work.', ['software-developer', 'erp-software-developer', 'saas-developer', 'data-analyst', 'freelance-developer']],
-  ['AI & search', Sparkles, 'AI features that save real time, and SEO for Google and AI answers.', ['ai-developer', 'claude-ai-developer', 'seo-services', 'ai-search-optimization']],
+  ['AI, SEO & social', Sparkles, 'AI features that save real time, SEO for Google and AI answers, and social media.', ['ai-developer', 'claude-ai-developer', 'seo-services', 'ai-search-optimization', 'social-media-manager']],
 ].map(([title, Icon, text, slugs]) => ({title, Icon, text, items: slugs.map(slug => services.find(s => s.slug === slug) || (() => { throw Error('Unknown service ' + slug); })())}));
 const grouped = new Set(groups.flatMap(g => g.items.map(s => s.slug)));
 const ungrouped = services.filter(s => !grouped.has(s.slug));
@@ -146,6 +147,12 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="about-photos wrap" aria-label="Photos of Ramniwas Saharan">
+        <div className="about-photo-grid">
+          {homePhotos.map(({caption, ...p}) => <figure key={p.src}><img {...p} loading="lazy" decoding="async"/><figcaption>{caption}</figcaption></figure>)}
+        </div>
+      </section>
+
       <section className="section wrap locations" data-reveal>
         <p className="eyebrow">05 — Where I work</p>
         <h2>Based in Rajasthan. <span className="serif">Building for the world.</span></h2>
@@ -168,7 +175,7 @@ export default function Home() {
           <details><summary>What does Ramniwas Saharan build?<Plus size={18}/></summary><p>Flutter apps for Android and iOS, Shopify stores, themes and apps, WordPress and Next.js websites, Laravel APIs and admin panels, ERP and SaaS software, and data dashboards. Packly and TapCardo are examples of my own products.</p></details>
           <details><summary>Is Ramniwas Saharan a freelancer or a software company?<Plus size={18}/></summary><p>I’m a freelance software, app and web developer and run Saharan Digital Studio from Sardarshahar, Churu. I take projects directly from businesses, schools, startups and agencies in India and worldwide, and I also work as a Senior Flutter Developer at Axis Web Art, Jaipur.</p></details>
           <details><summary>Where can I try your live products?<Plus size={18}/></summary><p><a href="https://apps.shopify.com/packly-2">Packly is on the Shopify App Store</a>. Browse <a href="/apps/">all my published Android and iOS apps</a>, including WatchCoins, Loot Hub, ScratchGo, TapCardo, HRJ School Bani and Dream Science School.</p></details>
-          <details><summary>Do you work with clients in Sardarshahar, Churu and Jaipur?<Plus size={18}/></summary><p>Yes. I’m from Sardarshahar in Churu district (Rajasthan 331001) and work in Jaipur, and I build apps, websites and Shopify stores for businesses and schools in <a href="/developer/churu/">Churu</a>, <a href="/developer/jaipur/">Jaipur</a>, <a href="/developer/bikaner/">Bikaner</a>, <a href="/developer/sikar/">Sikar</a> and across India.</p></details>
+          <details><summary>Do you work with clients in Sardarshahar, Churu and Jaipur?<Plus size={18}/></summary><p>Yes. I’m from Sardarshahar in Churu district (Rajasthan 331403) and work in Jaipur, and I build apps, websites and Shopify stores for businesses and schools in <a href="/developer/churu/">Churu</a>, <a href="/developer/jaipur/">Jaipur</a>, <a href="/developer/bikaner/">Bikaner</a>, <a href="/developer/sikar/">Sikar</a> and across India.</p></details>
           <details><summary>How much does an app, website or software cost?<Plus size={18}/></summary><p>It depends on the features you need. Send your idea on <a href={wa}>WhatsApp (+91 74248 91134)</a> and I’ll reply with a clear scope, timeline and quote.</p></details>
           <details><summary>How can we discuss a project?<Plus size={18}/></summary><p>Email <a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a> or <a href={wa}>message me on WhatsApp</a> with what you’d like to build.</p></details>
         </div>
@@ -189,7 +196,7 @@ export default function Home() {
     </main>
 
     <footer className="footer wrap">
-      <div className="footer-brand"><a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a><p>Freelance software, app &amp; web developer.<br/>Sardarshahar, Churu, Rajasthan 331001 · Jaipur · India &amp; worldwide.</p>
+      <div className="footer-brand"><a className="wordmark" href="/"><span className="monogram">RS</span><span className="brand-name">Ramniwas Saharan</span></a><p>Freelance software, app &amp; web developer.<br/>Sardarshahar, Churu, Rajasthan 331403 · Jaipur · India &amp; worldwide.</p>
         <div className="socials"><a href="https://github.com/ramniwas08" aria-label="GitHub"><Github size={18}/></a><a href="https://www.linkedin.com/in/ramniwas-saharan" aria-label="LinkedIn"><Linkedin size={18}/></a><a href="https://instagram.com/ramniwas_s08" aria-label="Instagram @ramniwas_s08"><Instagram size={18}/></a><a href="mailto:ramniwassharan902@gmail.com" aria-label="Email"><Mail size={18}/></a></div></div>
       <nav aria-label="Services"><h3>Services</h3>{services.map(s => <a key={s.slug} href={`/services/${s.slug}/`}>{s.name}</a>)}</nav>
       <nav aria-label="Work"><h3>Work</h3><a href="/about/">About Ramniwas</a><a href="/apps/">All apps</a><a href="https://apps.shopify.com/packly-2">Packly</a><a href="https://tapcardo.com">TapCardo</a><a href="https://github.com/ramniwas08">GitHub</a></nav>

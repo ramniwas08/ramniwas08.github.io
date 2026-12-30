@@ -8,7 +8,7 @@ const areas = ['Sardarshahar', 'Churu', 'Jaipur', 'Bikaner', 'Sikar', 'Rajasthan
 const lower = t => t.split(' ').map(w => /^[A-Z]{2,}|^SaaS$|^Next\.js$|^Node\.js$|^Claude$|^Shopify$|^WordPress$|^Laravel$|^Firebase$|^Flutter$/.test(w) ? w : w.toLowerCase()).join(' ');
 const article = t => /^([AEIOU]|SEO)/i.test(t) ? 'an' : 'a';
 // Pages whose own copy already targets hiring searches skip the generated hiring block.
-const ownHireCopy = new Set(['hire-flutter-developer', 'freelance-developer']);
+const ownHireCopy = new Set(['hire-flutter-developer', 'freelance-developer', 'social-media-manager']);
 
 // Buyer-intent searches ("need a ... developer", "hire ...") for each service, built from its role name.
 function hireKeywords(s) {
@@ -40,10 +40,10 @@ export default async function ServicePage({params}) {
     schema={landingSchema({path, name: `Ramniwas Saharan — ${s.name}`, description: s.description, faqs: [...s.faqs, ...hireFaqs(s)], crumb: s.name, serviceType: s.name, areas})}
     eyebrow={`${s.short.toUpperCase()} · INDIA · WORLDWIDE`}
     h1={s.h1} lead={s.lead}
-    offersTitle={`What I build as ${article(s.short)} ${lower(s.short)}`}
+    offersTitle={s.offersTitle || `What I build as ${article(s.short)} ${lower(s.short)}`}
     offers={s.offers} chips={s.stack}
     extra={s.extra || `I work from Sardarshahar (Churu) and Jaipur with clients in ${areas.slice(1, 5).join(', ')}, across India and remotely worldwide — USA, UK, UAE, Australia and beyond — in English or Hindi.`}
-    workTitle="Real projects, live today"
+    workTitle={s.workTitle || 'Real projects, live today'}
     work={s.work} workNote={s.workNote} sections={s.sections}
     faqTitle={s.faqTitle || `Hiring ${article(s.short)} ${lower(s.short)}`}
     faqs={[...s.faqs, ...hireFaqs(s), ['How do I contact Ramniwas Saharan?', 'WhatsApp or call +91 74248 91134, or email ramniwassharan902@gmail.com. Instagram: @ramniwas_s08.']]}
