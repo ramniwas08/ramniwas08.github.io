@@ -42,10 +42,10 @@ export default async function ServicePage({params}) {
     h1={s.h1} lead={s.lead}
     offersTitle={`What I build as ${article(s.short)} ${lower(s.short)}`}
     offers={s.offers} chips={s.stack}
-    extra={`I work from Sardarshahar (Churu) and Jaipur with clients in ${areas.slice(1, 5).join(', ')}, across India and remotely worldwide — USA, UK, UAE, Australia and beyond — in English or Hindi.`}
+    extra={s.extra || `I work from Sardarshahar (Churu) and Jaipur with clients in ${areas.slice(1, 5).join(', ')}, across India and remotely worldwide — USA, UK, UAE, Australia and beyond — in English or Hindi.`}
     workTitle="Real projects, live today"
     work={s.work} workNote={s.workNote} sections={s.sections}
-    faqTitle={`Hiring ${article(s.short)} ${lower(s.short)}`}
+    faqTitle={s.faqTitle || `Hiring ${article(s.short)} ${lower(s.short)}`}
     faqs={[...s.faqs, ...hireFaqs(s), ['How do I contact Ramniwas Saharan?', 'WhatsApp or call +91 74248 91134, or email ramniwassharan902@gmail.com. Instagram: @ramniwas_s08.']]}
   />;
 }

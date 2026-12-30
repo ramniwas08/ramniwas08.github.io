@@ -61,4 +61,6 @@ Android and iOS change every year, and so do store policies. Decide early whethe
 
 Yes, hiring in India is usually cheaper than a local hire in the US or UK. But the cheapest quote is rarely the cheapest project. A missed store requirement, a shaky backend or losing access to your own accounts will cost far more than whatever you saved on the day rate.
 
-If you're looking for a remote developer, my pages for [US clients](https://ramniwas.in/developer/usa/), the [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [Canada](https://ramniwas.in/developer/canada/) and [Australia](https://ramniwas.in/developer/australia/) explain how I handle each time zone.
+For actual numbers, I broke down [what a Flutter app costs in hours and dollars](https://ramniwas.in/blog/flutter-app-development-cost/).
+
+If you're looking for someone now, you can [hire me as your Flutter developer](https://ramniwas.in/services/hire-flutter-developer/). My rates and process are on that page. The pages for [US clients](https://ramniwas.in/developer/usa/), the [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [Canada](https://ramniwas.in/developer/canada/) and [Australia](https://ramniwas.in/developer/australia/) explain how I handle each time zone.

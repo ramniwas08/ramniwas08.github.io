@@ -60,4 +60,6 @@ Cross-platform फ़्रेमवर्क ऐप का ज़्याद�
 
 भारत में हायर करना अक्सर अमेरिका या UK में लोकल हायर से सस्ता होता है, पर सबसे सस्ता quote शायद ही सबसे सस्ता प्रोजेक्ट होता है। छूटी स्टोर ज़रूरतें, कमज़ोर बैकएंड या खोया अकाउंट access, रोज़ की दर के फ़र्क से कहीं ज़्यादा महँगे पड़ते हैं।
 
-अगर आप रिमोट डेवलपर ढूँढ रहे हैं, तो मेरे [अमेरिका](https://ramniwas.in/developer/usa/), [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [कनाडा](https://ramniwas.in/developer/canada/) और [ऑस्ट्रेलिया](https://ramniwas.in/developer/australia/) वाले पेज बताते हैं कि मैं हर टाइम-ज़ोन के साथ कैसे काम करता हूँ।
+खर्च के असली आँकड़ों के लिए [Flutter ऐप बनाने की लागत](https://ramniwas.in/hi/blog/flutter-app-development-cost/) वाला लेख देखें।
+
+अगर आप रिमोट डेवलपर ढूँढ रहे हैं, तो [Flutter डेवलपर हायर करने वाले पेज](https://ramniwas.in/services/hire-flutter-developer/) पर मेरे रेट और काम का तरीका लिखा है। मेरे [अमेरिका](https://ramniwas.in/developer/usa/), [UK](https://ramniwas.in/developer/uk/), [UAE](https://ramniwas.in/developer/uae/), [कनाडा](https://ramniwas.in/developer/canada/) और [ऑस्ट्रेलिया](https://ramniwas.in/developer/australia/) वाले पेज बताते हैं कि मैं हर टाइम-ज़ोन के साथ कैसे काम करता हूँ।

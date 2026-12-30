@@ -55,7 +55,7 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 
 ## More services
 - Flutter apps for Shopify stores (Android and iOS): https://ramniwas.in/services/flutter-app-for-shopify-store/
-- Hire a Flutter developer (remote, worldwide): https://ramniwas.in/services/hire-flutter-developer/
+- Hire a Flutter developer (remote, worldwide, $15–25/hour or fixed price): https://ramniwas.in/services/hire-flutter-developer/
 - Custom mobile app development (Android and iOS): https://ramniwas.in/services/custom-mobile-app-development/
 - Backend engineering: https://ramniwas.in/services/backend-developer/
 - Node.js development: https://ramniwas.in/services/nodejs-developer/
@@ -70,6 +70,7 @@ Ramniwas Saharan (Hindi: रामनिवास सहारण), also searche
 - Cross-platform apps are built in Flutter, not React Native.
 
 ## Recent articles
+- Flutter app development cost, with hours, rates and a worked example: https://ramniwas.in/blog/flutter-app-development-cost/
 - How my developer site got named first in Google AI Mode: https://ramniwas.in/blog/ai-search-chatgpt-perplexity-google-ai-mode/
 - Moving a GitHub Pages site to a custom domain without losing Google rankings: https://ramniwas.in/blog/github-pages-custom-domain-without-losing-rankings/
 - Flutter or React Native for your startup app: https://ramniwas.in/blog/flutter-vs-react-native-for-startups/

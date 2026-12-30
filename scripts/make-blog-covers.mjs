@@ -157,6 +157,14 @@ const covers = {
     ${[['Google Play', ['App Bundle (.aab) + upload key', 'Closed test: 12 testers, 14 days', 'Data safety form', 'Account deletion link']], ['App Store', ['flutter build ipa + upload', 'App Privacy labels', 'In-app account deletion', 'Demo account for review']]].map(([title, rows], c) =>
       box(150 + c * 460, 140, 430, 420) + text(185 + c * 460, 200, title, {size: 28, weight: 700}) + rows.map((r, i) =>
         box(185 + c * 460, 240 + i * 74, 30, 30, {fill: accents.blue, stroke: accents.blue, r: 8}) + `<path d="M${192 + c * 460} ${255 + i * 74} l7 7 l12 -14" fill="none" stroke="#fff" stroke-width="4"/>` + text(232 + c * 460, 262 + i * 74, r, {size: 19})).join('')).join('')}`],
+  'flutter-app-development-cost': ['blue', 'FLUTTER · APP COST · 2027', `
+    ${box(150, 130, 540, 440)}
+    ${[['Design and setup', '20–35 h'], ['Login and profile', '12–20 h'], ['Main feature', '50–100 h'], ['Payments', '15–30 h'], ['Push notifications', '8–15 h'], ['Backend and admin', '35–75 h'], ['Testing and release', '20–45 h']].map(([k, v], i) =>
+      text(190, 185 + i * 58, k, {size: 22}) + text(650, 185 + i * 58, v, {size: 20, weight: 600, family: mono, anchor: 'end', fill: accents.blue}) + (i < 6 ? `<line x1="190" y1="${206 + i * 58}" x2="650" y2="${206 + i * 58}" stroke="${line}" stroke-width="2"/>` : '')).join('')}
+    ${box(740, 220, 320, 240, {fill: accents.blue, stroke: accents.blue})}
+    ${text(900, 280, 'First version', {size: 22, fill: '#fff', anchor: 'middle'})}
+    ${text(900, 345, '160–320 h', {size: 42, weight: 700, fill: '#fff', anchor: 'middle'})}
+    ${text(900, 410, '$2,400–8,000', {size: 32, weight: 700, fill: '#fff', anchor: 'middle'})}`],
   'flutter-shopify-storefront-api-cart-checkout': ['green', 'FLUTTER · SHOPIFY STOREFRONT API', `
     ${box(130, 250, 230, 150)}${text(245, 315, 'Flutter app', {size: 26, weight: 700, anchor: 'middle'})}${text(245, 350, 'products & cart', {size: 18, fill: muted, anchor: 'middle'})}
     ${box(485, 250, 230, 150)}${text(600, 307, 'Storefront API', {size: 24, weight: 700, anchor: 'middle'})}${text(600, 345, 'GraphQL', {size: 18, family: mono, fill: muted, anchor: 'middle'})}
@@ -193,6 +201,7 @@ const covers = {
 };
 
 for (const [slug, [tone, label, body, opts]] of Object.entries(covers)) {
+  if (process.argv[2] && process.argv[2] !== slug) continue; // optional: build one cover by slug
   clipId = 0;
   await sharp(Buffer.from(frame(tone, label, body, opts))).webp({quality: 82}).toFile(out + slug + '.webp');
   console.log('cover', slug);

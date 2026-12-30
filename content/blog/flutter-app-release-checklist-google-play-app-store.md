@@ -73,4 +73,4 @@ Also delete the test screens and the lorem ipsum. Apple rejects apps that look h
 
 On Play I almost always start with a staged rollout, around 20%, and watch the crash reports for a day before going to everyone. And I keep a small release log: version, build number, date, what changed. You'll thank yourself the next time a reviewer asks "what's new in this build?"
 
-If you'd rather hand the whole release to someone who's done it a lot, have a look at my [Flutter app development](https://ramniwas.in/services/flutter-app-developer/), [Android](https://ramniwas.in/services/android-app-developer/) and [iOS](https://ramniwas.in/services/ios-app-developer/) pages.
+If you'd rather hand the whole release to someone who's done it a lot, you can [hire me for just that part](https://ramniwas.in/services/hire-flutter-developer/), or have a look at my [Flutter app development](https://ramniwas.in/services/flutter-app-developer/), [Android](https://ramniwas.in/services/android-app-developer/) and [iOS](https://ramniwas.in/services/ios-app-developer/) pages.

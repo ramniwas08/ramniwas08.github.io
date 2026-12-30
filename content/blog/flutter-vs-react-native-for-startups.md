@@ -51,4 +51,4 @@ Then you probably don't need to rewrite it. A working app is worth a lot. A rewr
 
 Team lives in React? React Native. You're a founder or business owner hiring outside help for an Android and iOS app? Flutter will give you one codebase, an app that looks the same everywhere, and a simpler road from design to the stores.
 
-I build [custom Android and iOS apps in Flutter](https://ramniwas.in/services/custom-mobile-app-development/) for clients in India and abroad, and you can see what I've published on my [Flutter developer page](https://ramniwas.in/services/flutter-app-developer/).
+I build [custom Android and iOS apps in Flutter](https://ramniwas.in/services/custom-mobile-app-development/) for clients in India and abroad, and you can see what I've published on my [Flutter developer page](https://ramniwas.in/services/flutter-app-developer/). Already decided on Flutter? Here's how to [hire a Flutter developer](https://ramniwas.in/services/hire-flutter-developer/), with rates.

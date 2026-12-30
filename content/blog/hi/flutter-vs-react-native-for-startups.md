@@ -50,4 +50,4 @@ lang: hi
 
 अगर आपकी टीम React में काम करती है, तो React Native लें। अगर आप फ़ाउंडर या बिज़नेस मालिक हैं और Android और iOS ऐप के लिए बाहर से मदद ले रहे हैं, तो Flutter से एक जैसा ऐप, एक कोड और डिज़ाइन से स्टोर तक का आसान रास्ता मिलता है।
 
-मैं भारत और विदेश के क्लाइंट्स के लिए [Flutter में कस्टम Android और iOS ऐप](https://ramniwas.in/services/custom-mobile-app-development/) बनाता हूँ। मेरे प्रकाशित ऐप्स मेरे [Flutter डेवलपर पेज](https://ramniwas.in/services/flutter-app-developer/) पर देख सकते हैं।
+मैं भारत और विदेश के क्लाइंट्स के लिए [Flutter में कस्टम Android और iOS ऐप](https://ramniwas.in/services/custom-mobile-app-development/) बनाता हूँ। मेरे प्रकाशित ऐप्स मेरे [Flutter डेवलपर पेज](https://ramniwas.in/services/flutter-app-developer/) पर देख सकते हैं। Flutter चुन लिया है, तो [Flutter डेवलपर हायर करने का तरीका और रेट](https://ramniwas.in/services/hire-flutter-developer/) यहाँ हैं।

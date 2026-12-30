@@ -101,4 +101,4 @@ Run down this list:
 - Aggressive battery savers on some Android phones killing background delivery. If timing matters, ask users to exclude your app.
 - Stale tokens on the server after a reinstall.
 
-If you want an app with dependable notifications, reminders and a Firebase backend behind it, see my [Firebase and Google Cloud](https://ramniwas.in/services/google-cloud-firebase-developer/) and [Flutter app development](https://ramniwas.in/services/flutter-app-developer/) pages.
+If you want an app with dependable notifications, reminders and a Firebase backend behind it, see my [Firebase and Google Cloud](https://ramniwas.in/services/google-cloud-firebase-developer/) and [Flutter app development](https://ramniwas.in/services/flutter-app-developer/) pages. For a single feature like this in an existing app, you can also [hire me by the hour](https://ramniwas.in/services/hire-flutter-developer/).
