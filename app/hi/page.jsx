@@ -165,6 +165,6 @@ export default function HindiDeveloper() {
       <li><a href="/blog/school-app-kaise-banwaye/">स्कूल और कोचिंग के लिए मोबाइल ऐप</a></li>
       <li><a href="/blog/business-website-kaise-banwaye/">दुकान या बिज़नेस की वेबसाइट कैसे बनवाएं</a></li>
     </ul></div></section>
-    <footer className="detail-footer wrap"><a href="/">पोर्टफोलियो</a><a href="/software-developer-sardarshahar/">English</a><a href="/app-developer-sardarshahar/">App developer</a><a href="/website-developer-sardarshahar/">Website developer</a><a href="/developer/churu/">Churu</a><a href="/developer/jaipur/">Jaipur</a><a href="/about/">About</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
+    <footer className="detail-footer wrap"><a href="/">पोर्टफोलियो</a><a href="/software-developer-sardarshahar/">English</a><a href="/app-developer-sardarshahar/">App developer</a><a href="/website-developer-sardarshahar/">Website developer</a><a href="/developer/churu/">चूरू में ऐप डेवलपर</a><a href="/developer/jaipur/">Jaipur</a><a href="/about/">About</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </div>;
 }

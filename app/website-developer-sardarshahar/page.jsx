@@ -144,6 +144,6 @@ export default function SardarshaharWebsiteDeveloper() {
         <div>{faqs.map(([q, a, lang]) => <details key={q} lang={lang}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
       </section>
     </main>
-    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/app-developer-sardarshahar/">App developer in Sardarshahar</a><a href="/software-developer-sardarshahar/">Software in Sardarshahar</a><a href="/hi/" hrefLang="hi">हिंदी में</a><a href="/services/website-developer/">Website services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
+    <footer className="detail-footer wrap"><a href="/">Back to portfolio</a><a href="/app-developer-sardarshahar/">App developer in Sardarshahar</a><a href="/developer/churu/">App developer in Churu</a><a href="/software-developer-sardarshahar/">Software in Sardarshahar</a><a href="/hi/" hrefLang="hi">हिंदी में</a><a href="/services/website-developer/">Website services</a><a href="tel:+917424891134">+91 74248 91134</a><a href="mailto:ramniwassharan902@gmail.com">ramniwassharan902@gmail.com</a></footer>
   </>;
 }

@@ -45,6 +45,6 @@ I use Flutter to share much of the code between Android and iPhone. Payments, ca
 
 ## Getting an estimate for your app
 
-I’m Ramniwas Saharan, a Flutter developer based in Sardarshahar, Churu, Rajasthan. In over six years I’ve published more than ten apps. You can see TapCardo, WatchCoins, Loot Hub and school apps in [my Google Play and App Store portfolio](https://ramniwas.in/apps/).
+I’m Ramniwas Saharan, an [app developer in Churu district](https://ramniwas.in/developer/churu/), based in Sardarshahar, Rajasthan. In over six years I’ve published more than ten apps. You can see TapCardo, WatchCoins, Loot Hub and school apps in [my Google Play and App Store portfolio](https://ramniwas.in/apps/).
 
 Send me three details on [WhatsApp at +91 74248 91134](https://wa.me/917424891134). What should customers be able to do? What do you want to manage yourself? Which phones should the app support? I’ll send a written scope, timeline and price. [Read about my Flutter app development services](https://ramniwas.in/services/flutter-app-developer/).

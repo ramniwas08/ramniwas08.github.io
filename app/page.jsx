@@ -149,7 +149,7 @@ export default function Home() {
       <section className="section wrap locations" data-reveal>
         <p className="eyebrow">05 — Where I work</p>
         <h2>Based in Rajasthan. <span className="serif">Building for the world.</span></h2>
-        <nav className="city-row" aria-label="Locations"><a href="/software-developer-sardarshahar/"><MapPin size={15}/> Sardarshahar</a><a href="/website-developer-sardarshahar/"><MapPin size={15}/> Website developer in Sardarshahar</a><a href="/app-developer-sardarshahar/"><MapPin size={15}/> App developer in Sardarshahar</a><a href="/hi/" hrefLang="hi"><MapPin size={15}/> सरदारशहर (हिंदी)</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}><MapPin size={15}/> {c.city}</a>)}<span>· remote clients in USA, UK, UAE, Australia &amp; more</span></nav>
+        <nav className="city-row" aria-label="Locations"><a href="/software-developer-sardarshahar/"><MapPin size={15}/> Sardarshahar</a><a href="/website-developer-sardarshahar/"><MapPin size={15}/> Website developer in Sardarshahar</a><a href="/app-developer-sardarshahar/"><MapPin size={15}/> App developer in Sardarshahar</a><a href="/hi/" hrefLang="hi"><MapPin size={15}/> सरदारशहर (हिंदी)</a>{cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`}><MapPin size={15}/> {c.linkText || c.city}</a>)}<span>· remote clients in USA, UK, UAE, Australia &amp; more</span></nav>
       </section>
 
       <section className="section wrap latest-posts">

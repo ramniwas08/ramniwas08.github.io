@@ -85,7 +85,7 @@ export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, 
 
       <section className="faq section wrap">
         <div><p className="eyebrow">QUESTIONS</p><h2>{faqTitle}</h2></div>
-        <div>{faqs.map(([q, a]) => <details key={q}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
+        <div>{faqs.map(([q, a, lang]) => <details key={q} lang={lang}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div>
       </section>
 
       <section className="app-detail-body wrap">
@@ -99,7 +99,7 @@ export function Landing({schema, eyebrow, h1, lead, offersTitle, offers, chips, 
             <a href="/software-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>Sardarshahar</a>
             <a href="/website-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>Website developer in Sardarshahar</a>
             <a href="/app-developer-sardarshahar/" style={{fontSize: 13, padding: '7px 13px'}}>App developer in Sardarshahar</a>
-            {cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`} aria-current={current === c.slug ? 'page' : undefined} style={{fontSize: 13, padding: '7px 13px'}}>{c.city}</a>)}
+            {cities.map(c => <a key={c.slug} href={`/developer/${c.slug}/`} aria-current={current === c.slug ? 'page' : undefined} style={{fontSize: 13, padding: '7px 13px'}}>{c.linkText || c.city}</a>)}
           </nav>
         </div>
       </section>
